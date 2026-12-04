@@ -146,7 +146,7 @@
 	{
 		"Command": "ResetActionTips",
 		"TranslatedCommand": "ResetActionTips",
-		"Description": "Resets all your action tips (messages that show when needed",
+		"Description": "Resets all your action tips (messages that show when needed)",
 		"SyntaxString": ""
 	},
 	{
@@ -1487,7 +1487,7 @@
 	{
 		"Command": "PassiveIncome",
 		"TranslatedCommand": "PassiveIncome",
-		"Description": "Sets the base upkeep cost of a vehicle",
+		"Description": "Shows or sets the passive income added on each payday",
 		"SyntaxString": "<amount>"
 	},
 	{
@@ -2033,7 +2033,7 @@
 	{
 		"Command": "ItemTypeOrderPrice",
 		"TranslatedCommand": "ItemTypeOrderPrice",
-		"Description": "Sets an item type's order price (base price when ordering for a business",
+		"Description": "Sets an item type's order price (base price when ordering for a business)",
 		"SyntaxString": "<item type> <order price>"
 	},
 	{
@@ -2855,13 +2855,13 @@
 	{
 		"Command": "LocEventLimit",
 		"TranslatedCommand": "LocEventLimit",
-		"Description": "Sets how many player events (/event) started from an event location can run at once",
+		"Description": "Sets how many player events (/EventHost) started from an event location can run at once",
 		"SyntaxString": "<location name/id> <amount> (0 for no limit)"
 	},
 	{
 		"Command": "LocEventTask",
 		"TranslatedCommand": "LocEventTask",
-		"Description": "Toggles whether players host a task (/event) from the event location you're at, instead of the one closest to its first step",
+		"Description": "Toggles whether players host a task (/EventHost) from the event location you're at, instead of the one closest to its first step",
 		"SyntaxString": "<task name/id>"
 	},
 	{
@@ -3227,7 +3227,7 @@
 	{
 		"Command": "Call",
 		"TranslatedCommand": "Call",
-		"Description": "Calls the player (nearest payphone or their cellphone if applicable",
+		"Description": "Calls the player (nearest payphone or their cellphone if applicable)",
 		"SyntaxString": "<player name/id>"
 	},
 	{
@@ -3850,7 +3850,7 @@
 		"Command": "Health",
 		"TranslatedCommand": "Health",
 		"Description": "Sets a player's health",
-		"SyntaxString": "<player name/id> <health"
+		"SyntaxString": "<player name/id> <health>"
 	},
 	{
 		"Command": "Armour",
@@ -3862,7 +3862,7 @@
 		"Command": "SetHealth",
 		"TranslatedCommand": "SetHealth",
 		"Description": "Sets a player's health",
-		"SyntaxString": "<player name/id> <health"
+		"SyntaxString": "<player name/id> <health>"
 	},
 	{
 		"Command": "SetArmour",
@@ -3926,7 +3926,7 @@
 	{
 		"Command": "VehEngineAll",
 		"TranslatedCommand": "VehEngineAll",
-		"Description": "Sets the normal chat type for the server",
+		"Description": "Forces all vehicle engines on or off (0 = not forced, 1 = off, 2 = on)",
 		"SyntaxString": "<state 0/1/2>"
 	},
 	{
@@ -4449,13 +4449,13 @@
 		"Command": "VehRentprice",
 		"TranslatedCommand": "VehRentprice",
 		"Description": "Sets your vehicle's rent price",
-		"SyntaxString": ""
+		"SyntaxString": "<amount>"
 	},
 	{
 		"Command": "VehBuyprice",
 		"TranslatedCommand": "VehBuyprice",
-		"Description": "Sets your vehicle's rent price",
-		"SyntaxString": ""
+		"Description": "Sets the buy price of the dealership vehicle you're in",
+		"SyntaxString": "<amount>"
 	},
 	{
 		"Command": "VehicleBuyprice",
@@ -4772,20 +4772,68 @@
 	{
 		"Command": "TaskFlags",
 		"TranslatedCommand": "TaskFlags",
-		"Description": "Sets the flags of a task (StartableByPlayers lets players host it with /event)",
+		"Description": "Sets the flags of a task (StartableByPlayers lets players host it with /EventHost)",
 		"SyntaxString": "[flag name]"
 	},
 	{
-		"Command": "Event",
-		"TranslatedCommand": "Event",
-		"Description": "Hosts, joins, or starts a player event (races, etc) at an event location. The host uses go to start the race countdown, and kick to remove somebody",
-		"SyntaxString": "[list | host <name> | join | leave | start | go | kick <player> | cancel]"
+		"Command": "TaskOwnVehTypes",
+		"TranslatedCommand": "TaskOwnVehTypes",
+		"Description": "Toggles a vehicle type players can bring as their own for a task (needs the AllowOwnVehicle task flag). No types allows any vehicle",
+		"SyntaxString": "[vehicle type name/id | clear]"
+	},
+	{
+		"Command": "TaskRequireBizType",
+		"TranslatedCommand": "TaskRequireBizType",
+		"Description": "Toggles a business type players need to own (or their clan) to start a task (needs the RequireBusiness task flag). No types allows any business",
+		"SyntaxString": "[business type | clear]"
+	},
+	{
+		"Command": "EventList",
+		"TranslatedCommand": "EventList",
+		"Description": "Shows the events being hosted at the event location you're at",
+		"SyntaxString": ""
+	},
+	{
+		"Command": "EventHost",
+		"TranslatedCommand": "EventHost",
+		"Description": "Hosts a player event (races, etc) at the event location you're at",
+		"SyntaxString": "<name>"
+	},
+	{
+		"Command": "EventJoin",
+		"TranslatedCommand": "EventJoin",
+		"Description": "Joins the event being hosted at the event location you're at",
+		"SyntaxString": ""
+	},
+	{
+		"Command": "EventLeave",
+		"TranslatedCommand": "EventLeave",
+		"Description": "Leaves the event you're in",
+		"SyntaxString": ""
+	},
+	{
+		"Command": "EventStart",
+		"TranslatedCommand": "EventStart",
+		"Description": "Starts the event you're hosting for everyone who joined",
+		"SyntaxString": ""
+	},
+	{
+		"Command": "EventGo",
+		"TranslatedCommand": "EventGo",
+		"Description": "Starts the race countdown for the event you're hosting",
+		"SyntaxString": ""
 	},
 	{
 		"Command": "EventKick",
 		"TranslatedCommand": "EventKick",
-		"Description": "Kicks a player out of the event they're in (kicking a lobby's host cancels it)",
+		"Description": "Kicks a player out of the event you're hosting (kicking a lobby's host cancels it)",
 		"SyntaxString": "<player name/id> [reason]"
+	},
+	{
+		"Command": "EventCancel",
+		"TranslatedCommand": "EventCancel",
+		"Description": "Cancels the event you're hosting",
+		"SyntaxString": ""
 	},
 	{
 		"Command": "TaskStepDistance",

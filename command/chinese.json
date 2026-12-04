@@ -2,1417 +2,1417 @@
 	{
 		"Command": "Accent",
 		"TranslatedCommand": "Accent",
-		"Description": "Sets your character's accent",
-		"SyntaxString": "<accent name/id>"
+		"Description": "设置你角色的口音",
+		"SyntaxString": "<口音名称/ID>"
 	},
 	{
 		"Command": "Accents",
 		"TranslatedCommand": "Accents",
-		"Description": "Shows a list of all available accents",
+		"Description": "显示所有可用口音的列表",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "AccentList",
 		"TranslatedCommand": "AccentList",
-		"Description": "Shows a list of all available accents",
+		"Description": "显示所有可用口音的列表",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Login",
 		"TranslatedCommand": "Login",
-		"Description": "Login to an account",
-		"SyntaxString": "<password>"
+		"Description": "登录账户",
+		"SyntaxString": "<密码>"
 	},
 	{
 		"Command": "Register",
 		"TranslatedCommand": "Register",
-		"Description": "Creates an account",
-		"SyntaxString": "<password>"
+		"Description": "创建账户",
+		"SyntaxString": "<密码>"
 	},
 	{
 		"Command": "ChangePass",
 		"TranslatedCommand": "ChangePass",
-		"Description": "Change an account password",
-		"SyntaxString": "<old password> <new password>"
+		"Description": "修改账户密码",
+		"SyntaxString": "<旧密码> <新密码>"
 	},
 	{
 		"Command": "IPLogin",
 		"TranslatedCommand": "IPLogin",
-		"Description": "Toggle whether to automatically login if you join with the same IP as your last join",
+		"Description": "切换当你使用与上次相同的 IP 加入时是否自动登录",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "GUI",
 		"TranslatedCommand": "GUI",
-		"Description": "Toggle whether to use GUI. If GUI is disabled on the server, it won't show even if you have GUI enabled.",
+		"Description": "切换是否使用 GUI。如果服务器禁用了 GUI，即使你启用了 GUI 也不会显示。",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "2FA",
 		"TranslatedCommand": "2FA",
-		"Description": "Set up and use two-factor authentication.",
+		"Description": "设置并使用双重验证 (2FA)。",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "SetEmail",
 		"TranslatedCommand": "SetEmail",
-		"Description": "Sets your email. To reset your password, you must have a valid email set and verified.",
-		"SyntaxString": "<email address>"
+		"Description": "设置你的邮箱。要重置密码，你必须设置并验证一个有效的邮箱。",
+		"SyntaxString": "<邮箱地址>"
 	},
 	{
 		"Command": "VerifyEmail",
 		"TranslatedCommand": "VerifyEmail",
-		"Description": "Confirms/verifies your email.",
-		"SyntaxString": "<verification code>"
+		"Description": "确认/验证你的邮箱。",
+		"SyntaxString": "<验证码>"
 	},
 	{
 		"Command": "NoTips",
 		"TranslatedCommand": "NoTips",
-		"Description": "Turn on and off random tips",
+		"Description": "开启或关闭随机提示",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "LoginAlert",
 		"TranslatedCommand": "LoginAlert",
-		"Description": "Turn on and off email notifications for attempts to login to your account",
+		"Description": "开启或关闭账户登录尝试的邮件通知",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ScrollLines",
 		"TranslatedCommand": "ScrollLines",
-		"Description": "Sets how many chatbox lines to scroll at a time when using pageup/pagedown",
-		"SyntaxString": "<number of lines>"
+		"Description": "设置使用 PageUp/PageDown 时聊天框每次滚动的行数",
+		"SyntaxString": "<行数>"
 	},
 	{
 		"Command": "ChatScrollLines",
 		"TranslatedCommand": "ChatScrollLines",
-		"Description": "Sets how many chatbox lines to scroll at a time when using pageup/pagedown",
-		"SyntaxString": "<number of lines>"
+		"Description": "设置使用 PageUp/PageDown 时聊天框每次滚动的行数",
+		"SyntaxString": "<行数>"
 	},
 	{
 		"Command": "ChatScroll",
 		"TranslatedCommand": "ChatScroll",
-		"Description": "Sets how many chatbox lines to scroll at a time when using pageup/pagedown",
-		"SyntaxString": "<number of lines>"
+		"Description": "设置使用 PageUp/PageDown 时聊天框每次滚动的行数",
+		"SyntaxString": "<行数>"
 	},
 	{
 		"Command": "ChatAutoHide",
 		"TranslatedCommand": "ChatAutoHide",
-		"Description": "Sets how long to wait to hide the chatbox after last use (in seconds)",
-		"SyntaxString": "<time in seconds>"
+		"Description": "设置聊天框在最后一次使用后多久自动隐藏（单位：秒）",
+		"SyntaxString": "<时间（秒）>"
 	},
 	{
 		"Command": "ChatTimeStamp",
 		"TranslatedCommand": "ChatTimeStamp",
-		"Description": "Turns on/off timestamps in the chatbox",
+		"Description": "开启/关闭聊天框中的时间戳",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ChatTimeStamps",
 		"TranslatedCommand": "ChatTimeStamps",
-		"Description": "Turns on/off timestamps in the chatbox",
+		"Description": "开启/关闭聊天框中的时间戳",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ChatTime",
 		"TranslatedCommand": "ChatTime",
-		"Description": "Turns on/off timestamps in the chatbox",
+		"Description": "开启/关闭聊天框中的时间戳",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ChatTimes",
 		"TranslatedCommand": "ChatTimes",
-		"Description": "Turns on/off timestamps in the chatbox",
+		"Description": "开启/关闭聊天框中的时间戳",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ChatFilter",
 		"TranslatedCommand": "ChatFilter",
-		"Description": "Turns on/off profanity filter",
+		"Description": "开启/关闭脏话过滤",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ChatEmoji",
 		"TranslatedCommand": "ChatEmoji",
-		"Description": "Turns on/off automatic emoji",
+		"Description": "开启/关闭自动表情符号",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Emoji",
 		"TranslatedCommand": "Emoji",
-		"Description": "Turns on/off automatic emoji",
+		"Description": "开启/关闭自动表情符号",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ResetActionTips",
 		"TranslatedCommand": "ResetActionTips",
-		"Description": "Resets all your action tips (messages that show when needed",
+		"Description": "重置你的所有操作提示（在需要时显示的消息）",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "HUD",
 		"TranslatedCommand": "HUD",
-		"Description": "Toggles whether to use custom HUD or not",
+		"Description": "切换是否使用自定义 HUD",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Screenshot",
 		"TranslatedCommand": "Screenshot",
-		"Description": "Toggles screenshot mode on or off (hides HUD and chat)",
+		"Description": "开启或关闭截图模式（隐藏 HUD 和聊天）",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Settings",
 		"TranslatedCommand": "Settings",
-		"Description": "Shows account settings or toggles them on and off",
-		"SyntaxString": "[setting name]"
+		"Description": "显示账户设置或开关某项设置",
+		"SyntaxString": "[设置名称]"
 	},
 	{
 		"Command": "ResetKeyBinds",
 		"TranslatedCommand": "ResetKeyBinds",
-		"Description": "Resets all your keybinds to default",
+		"Description": "将你的所有按键绑定重置为默认",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "AddActivity",
 		"TranslatedCommand": "AddActivity",
-		"Description": "Creates a activity",
-		"SyntaxString": "<activity name>"
+		"Description": "创建一个活动",
+		"SyntaxString": "<活动名称>"
 	},
 	{
 		"Command": "DelActivity",
 		"TranslatedCommand": "DelActivity",
-		"Description": "Deletes a activity",
-		"SyntaxString": "<activity name>"
+		"Description": "删除一个活动",
+		"SyntaxString": "<活动名称>"
 	},
 	{
 		"Command": "ActivityEnable",
 		"TranslatedCommand": "ActivityEnable",
-		"Description": "Enables a activity",
-		"SyntaxString": "<activity name>"
+		"Description": "启用一个活动",
+		"SyntaxString": "<活动名称>"
 	},
 	{
 		"Command": "ActivityDisable",
 		"TranslatedCommand": "ActivityDisable",
-		"Description": "Disables a activity",
-		"SyntaxString": "<activity name>"
+		"Description": "禁用一个活动",
+		"SyntaxString": "<活动名称>"
 	},
 	{
 		"Command": "ActivityChance",
 		"TranslatedCommand": "ActivityChance",
-		"Description": "Sets the chance of a activity being enabled when randomization is on",
-		"SyntaxString": "<activity name> <0-100 percent>"
+		"Description": "设置开启随机化时活动被启用的几率",
+		"SyntaxString": "<活动名称> <0-100 百分比>"
 	},
 	{
 		"Command": "ActivityRandom",
 		"TranslatedCommand": "ActivityRandom",
-		"Description": "Sets whether a activities can be randomly turned on or off",
-		"SyntaxString": "<activity name>"
+		"Description": "设置活动是否可以被随机开启或关闭",
+		"SyntaxString": "<活动名称>"
 	},
 	{
 		"Command": "ActivityRandomall",
 		"TranslatedCommand": "ActivityRandomall",
-		"Description": "Sets whether all activities can be randomly turned on or off",
+		"Description": "设置所有活动是否可以被随机开启或关闭",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ActivityInfo",
 		"TranslatedCommand": "ActivityInfo",
-		"Description": "Shows the information for a activity",
-		"SyntaxString": "<activity name>"
+		"Description": "显示活动的信息",
+		"SyntaxString": "<活动名称>"
 	},
 	{
 		"Command": "ActivityType",
 		"TranslatedCommand": "ActivityType",
-		"Description": "Shows the information for a activity",
-		"SyntaxString": "<activity name>"
+		"Description": "显示活动的信息",
+		"SyntaxString": "<活动名称>"
 	},
 	{
 		"Command": "ActivityPlayerStart",
 		"TranslatedCommand": "ActivityPlayerStart",
-		"Description": "Shows the information for a activity",
-		"SyntaxString": "<activity name>"
+		"Description": "显示活动的信息",
+		"SyntaxString": "<活动名称>"
 	},
 	{
 		"Command": "ActivityStartPos",
 		"TranslatedCommand": "ActivityStartPos",
-		"Description": "Sets the start position for the activity",
-		"SyntaxString": "<activity name>"
+		"Description": "设置活动的起始位置",
+		"SyntaxString": "<活动名称>"
 	},
 	{
 		"Command": "ActivityMaxPlayers",
 		"TranslatedCommand": "ActivityMaxPlayers",
-		"Description": "Sets how many players can join an activity",
-		"SyntaxString": "<activity name> <amount>"
+		"Description": "设置可以加入活动的玩家数量",
+		"SyntaxString": "<活动名称> <数量>"
 	},
 	{
 		"Command": "Anim",
 		"TranslatedCommand": "Anim",
-		"Description": "Makes your player ped use an animation",
-		"SyntaxString": "<animation name>"
+		"Description": "让你的角色播放一个动画",
+		"SyntaxString": "<动画名称>"
 	},
 	{
 		"Command": "An",
 		"TranslatedCommand": "An",
-		"Description": "Makes your player ped use an animation",
-		"SyntaxString": "<animation name>"
+		"Description": "让你的角色播放一个动画",
+		"SyntaxString": "<动画名称>"
 	},
 	{
 		"Command": "E",
 		"TranslatedCommand": "E",
-		"Description": "Makes your player ped use an animation",
-		"SyntaxString": "<animation name>"
+		"Description": "让你的角色播放一个动画",
+		"SyntaxString": "<动画名称>"
 	},
 	{
 		"Command": "Anims",
 		"TranslatedCommand": "Anims",
-		"Description": "Shows a list of animations",
+		"Description": "显示动画列表",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "AnimList",
 		"TranslatedCommand": "AnimList",
-		"Description": "Shows a list of animations",
+		"Description": "显示动画列表",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "StopAnim",
 		"TranslatedCommand": "StopAnim",
-		"Description": "Stops your current animation",
+		"Description": "停止你当前的动画",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ABan",
 		"TranslatedCommand": "ABan",
-		"Description": "Bans a player's account.",
-		"SyntaxString": "<player name/id> <reason>"
+		"Description": "封禁玩家的账户。",
+		"SyntaxString": "<玩家名称/ID> <原因>"
 	},
 	{
 		"Command": "AcctBan",
 		"TranslatedCommand": "AcctBan",
-		"Description": "Bans a player's account.",
-		"SyntaxString": "<player name/id> <reason>"
+		"Description": "封禁玩家的账户。",
+		"SyntaxString": "<玩家名称/ID> <原因>"
 	},
 	{
 		"Command": "CBan",
 		"TranslatedCommand": "CBan",
-		"Description": "Bans a player's character.",
-		"SyntaxString": "<player name/id> <reason>"
+		"Description": "封禁玩家的角色。",
+		"SyntaxString": "<玩家名称/ID> <原因>"
 	},
 	{
 		"Command": "CharBan",
 		"TranslatedCommand": "CharBan",
-		"Description": "Bans a player's character.",
-		"SyntaxString": "<player name/id> <reason>"
+		"Description": "封禁玩家的角色。",
+		"SyntaxString": "<玩家名称/ID> <原因>"
 	},
 	{
 		"Command": "SABan",
 		"TranslatedCommand": "SABan",
-		"Description": "Bans a player's character (subaccount).",
-		"SyntaxString": "<player name/id> <reason>"
+		"Description": "封禁玩家的角色（子账户）。",
+		"SyntaxString": "<玩家名称/ID> <原因>"
 	},
 	{
 		"Command": "IPBan",
 		"TranslatedCommand": "IPBan",
-		"Description": "Bans a player's IP.",
-		"SyntaxString": "<player name/id> <reason>"
+		"Description": "封禁玩家的 IP。",
+		"SyntaxString": "<玩家名称/ID> <原因>"
 	},
 	{
 		"Command": "SubnetBan",
 		"TranslatedCommand": "SubnetBan",
-		"Description": "Bans a player's subnet.",
-		"SyntaxString": "<player name/id> <range> <reason>"
+		"Description": "封禁玩家的子网。",
+		"SyntaxString": "<玩家名称/ID> <范围> <原因>"
 	},
 	{
 		"Command": "BankBalance",
 		"TranslatedCommand": "BankBalance",
-		"Description": "Shows how much money you have in your bank account",
+		"Description": "显示你银行账户中的余额",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BankWithdraw",
 		"TranslatedCommand": "BankWithdraw",
-		"Description": "Takes money from your bank account",
-		"SyntaxString": "<amount>"
+		"Description": "从你的银行账户取款",
+		"SyntaxString": "<金额>"
 	},
 	{
 		"Command": "BankDeposit",
 		"TranslatedCommand": "BankDeposit",
-		"Description": "Puts money into your bank account",
-		"SyntaxString": "<amount>"
+		"Description": "向你的银行账户存款",
+		"SyntaxString": "<金额>"
 	},
 	{
 		"Command": "ClanBankBalance",
 		"TranslatedCommand": "ClanBankBalance",
-		"Description": "Shows how much money you have in your clan's bank account",
+		"Description": "显示你帮派银行账户中的余额",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ClanBankWithdraw",
 		"TranslatedCommand": "ClanBankWithdraw",
-		"Description": "Takes money from your clan's bank account",
-		"SyntaxString": "<amount>"
+		"Description": "从你帮派的银行账户取款",
+		"SyntaxString": "<金额>"
 	},
 	{
 		"Command": "ClanBankDeposit",
 		"TranslatedCommand": "ClanBankDeposit",
-		"Description": "Puts money into your clan's bank account",
-		"SyntaxString": "<amount>"
+		"Description": "向你帮派的银行账户存款",
+		"SyntaxString": "<金额>"
 	},
 	{
 		"Command": "AddBiz",
 		"TranslatedCommand": "AddBiz",
-		"Description": "Creates a business",
-		"SyntaxString": "<name>"
+		"Description": "创建一个产业",
+		"SyntaxString": "<名称>"
 	},
 	{
 		"Command": "DelBiz",
 		"TranslatedCommand": "DelBiz",
-		"Description": "Deletes a business",
-		"SyntaxString": "[id]"
+		"Description": "删除一个产业",
+		"SyntaxString": "[ID]"
 	},
 	{
 		"Command": "BizReloadAll",
 		"TranslatedCommand": "BizReloadAll",
-		"Description": "Reloads all businesses from the database",
+		"Description": "从数据库重新加载所有产业",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizBuy",
 		"TranslatedCommand": "BizBuy",
-		"Description": "Purchases a business",
+		"Description": "购买一个产业",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizFee",
 		"TranslatedCommand": "BizFee",
-		"Description": "Sets a fee to charge players when they enter the business.",
-		"SyntaxString": "<amount>"
+		"Description": "设置玩家进入产业时收取的费用。",
+		"SyntaxString": "<金额>"
 	},
 	{
 		"Command": "BizEntranceFee",
 		"TranslatedCommand": "BizEntranceFee",
-		"Description": "Sets a fee to charge players when they enter the business.",
-		"SyntaxString": "<amount>"
+		"Description": "设置玩家进入产业时收取的费用。",
+		"SyntaxString": "<金额>"
 	},
 	{
 		"Command": "BizTill",
 		"TranslatedCommand": "BizTill",
-		"Description": "Shows the business's till (cash register) amount",
+		"Description": "显示产业钱柜（收银机）中的金额",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizBalance",
 		"TranslatedCommand": "BizBalance",
-		"Description": "Shows the business's till (cash register) amount",
+		"Description": "显示产业钱柜（收银机）中的金额",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizWithdraw",
 		"TranslatedCommand": "BizWithdraw",
-		"Description": "Take money out of the business till (cash register)",
-		"SyntaxString": "<amount>"
+		"Description": "从产业钱柜（收银机）中取钱",
+		"SyntaxString": "<金额>"
 	},
 	{
 		"Command": "BizDeposit",
 		"TranslatedCommand": "BizDeposit",
-		"Description": "Put money into the business till (cash register)",
-		"SyntaxString": "<amount>"
+		"Description": "向产业钱柜（收银机）中存钱",
+		"SyntaxString": "<金额>"
 	},
 	{
 		"Command": "BizStock",
 		"TranslatedCommand": "BizStock",
-		"Description": "Uses storage items to restock the business with.",
-		"SyntaxString": "<item name> <amount> <sell price>"
+		"Description": "使用库存物品为产业补货。",
+		"SyntaxString": "<物品名称> <数量> <售价>"
 	},
 	{
 		"Command": "BizStore",
 		"TranslatedCommand": "BizStore",
-		"Description": "Moves items from the business to the business storage",
-		"SyntaxString": "<item name> <amount>"
+		"Description": "将物品从产业移至产业仓库",
+		"SyntaxString": "<物品名称> <数量>"
 	},
 	{
 		"Command": "BizOrder",
 		"TranslatedCommand": "BizOrder",
-		"Description": "Orders items to sell from a business",
-		"SyntaxString": "<item name> <amount>"
+		"Description": "为产业订购用于出售的物品",
+		"SyntaxString": "<物品名称> <数量>"
 	},
 	{
 		"Command": "BizItemPrice",
 		"TranslatedCommand": "BizItemPrice",
-		"Description": "Sets the purchase price of a business item",
-		"SyntaxString": "<item slot> <sell price>"
+		"Description": "设置产业物品的购买价格",
+		"SyntaxString": "<物品栏位> <售价>"
 	},
 	{
 		"Command": "BizName",
 		"TranslatedCommand": "BizName",
-		"Description": "Changes a business name",
-		"SyntaxString": "<name>"
+		"Description": "修改产业名称",
+		"SyntaxString": "<名称>"
 	},
 	{
 		"Command": "BizOwner",
 		"TranslatedCommand": "BizOwner",
-		"Description": "Changes the owner of a business",
-		"SyntaxString": "<player name/id>"
+		"Description": "更改产业的所有者",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "BizDelOwner",
 		"TranslatedCommand": "BizDelOwner",
-		"Description": "Removes the owner of a business",
+		"Description": "移除产业的所有者",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizPublic",
 		"TranslatedCommand": "BizPublic",
-		"Description": "Changes a business to public (city hall, govt buildings, etc)",
+		"Description": "将产业设为公共（市政厅、政府建筑等）",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizJob",
 		"TranslatedCommand": "BizJob",
-		"Description": "Changes the owner of a business to a job",
+		"Description": "将产业的所有者改为某个职业",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizRank",
 		"TranslatedCommand": "BizRank",
-		"Description": "Changes the job/clan rank required to use the business",
+		"Description": "更改使用该产业所需的职业/帮派等级",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizClan",
 		"TranslatedCommand": "BizClan",
-		"Description": "Changes the owner of a business to a clan",
+		"Description": "将产业的所有者改为某个帮派",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizBuyPrice",
 		"TranslatedCommand": "BizBuyPrice",
-		"Description": "Changes the price to buy the business",
-		"SyntaxString": "<amount>"
+		"Description": "更改产业的购买价格",
+		"SyntaxString": "<金额>"
 	},
 	{
 		"Command": "BizForSale",
 		"TranslatedCommand": "BizForSale",
-		"Description": "Toggles whether the business is for sale",
+		"Description": "切换产业是否出售",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizBlip",
 		"TranslatedCommand": "BizBlip",
-		"Description": "Sets the business blip display",
-		"SyntaxString": "<type name/model id>"
+		"Description": "设置产业的地图图标",
+		"SyntaxString": "<类型名称/模型 ID>"
 	},
 	{
 		"Command": "BizPickup",
 		"TranslatedCommand": "BizPickup",
-		"Description": "Sets the business pickup display",
-		"SyntaxString": "<type name/model id>"
+		"Description": "设置产业的拾取点图标",
+		"SyntaxString": "<类型名称/模型 ID>"
 	},
 	{
 		"Command": "BizInfo",
 		"TranslatedCommand": "BizInfo",
-		"Description": "Shows business information",
-		"SyntaxString": "[business id]"
+		"Description": "显示产业信息",
+		"SyntaxString": "[产业 ID]"
 	},
 	{
 		"Command": "BizFloorItems",
 		"TranslatedCommand": "BizFloorItems",
-		"Description": "Shows all business floor items (for sale) to a player",
-		"SyntaxString": "[business id]"
+		"Description": "向玩家显示产业货架上的所有物品（出售中）",
+		"SyntaxString": "[产业 ID]"
 	},
 	{
 		"Command": "BizStorageItems",
 		"TranslatedCommand": "BizStorageItems",
-		"Description": "Shows all business storage items (i.e. back room) to a player",
-		"SyntaxString": "[business id]"
+		"Description": "向玩家显示产业仓库中的所有物品（即后仓）",
+		"SyntaxString": "[产业 ID]"
 	},
 	{
 		"Command": "BizEntrance",
 		"TranslatedCommand": "BizEntrance",
-		"Description": "Moves the entrance (exterior point) of the business",
+		"Description": "移动产业的入口（外部位置）",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizExit",
 		"TranslatedCommand": "BizExit",
-		"Description": "Moves the exit (interior point) of the business",
+		"Description": "移动产业的出口（内部位置）",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizIntType",
 		"TranslatedCommand": "BizIntType",
-		"Description": "Changes the business interior",
-		"SyntaxString": "<interior template name/business id>"
+		"Description": "更改产业的内部空间",
+		"SyntaxString": "<内部模板名称/产业 ID>"
 	},
 	{
 		"Command": "BizDefaultItems",
 		"TranslatedCommand": "BizDefaultItems",
-		"Description": "Gives the business the default items based on template name",
-		"SyntaxString": "<item template>"
+		"Description": "根据模板名称为产业添加默认物品",
+		"SyntaxString": "<物品模板>"
 	},
 	{
 		"Command": "BizDelFloorItems",
 		"TranslatedCommand": "BizDelFloorItems",
-		"Description": "Destroys all items on the business floor (for-sale items)",
+		"Description": "销毁产业货架上的所有物品（出售中的物品）",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizDelStorageItems",
 		"TranslatedCommand": "BizDelStorageItems",
-		"Description": "Destroys all items in the business's storage",
+		"Description": "销毁产业仓库中的所有物品",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "NearBiz",
 		"TranslatedCommand": "NearBiz",
-		"Description": "Shows all businesses within X meters",
-		"SyntaxString": "[distance]"
+		"Description": "显示 X 米范围内的所有产业",
+		"SyntaxString": "[距离]"
 	},
 	{
 		"Command": "NearBizs",
 		"TranslatedCommand": "NearBizs",
-		"Description": "Shows all businesses within X meters",
-		"SyntaxString": "[distance]"
+		"Description": "显示 X 米范围内的所有产业",
+		"SyntaxString": "[距离]"
 	},
 	{
 		"Command": "NearBusiness",
 		"TranslatedCommand": "NearBusiness",
-		"Description": "Shows all businesses within X meters",
-		"SyntaxString": "[distance]"
+		"Description": "显示 X 米范围内的所有产业",
+		"SyntaxString": "[距离]"
 	},
 	{
 		"Command": "NearBusinesses",
 		"TranslatedCommand": "NearBusinesses",
-		"Description": "Shows all businesses within X meters",
-		"SyntaxString": "[distance]"
+		"Description": "显示 X 米范围内的所有产业",
+		"SyntaxString": "[距离]"
 	},
 	{
 		"Command": "MyBizs",
 		"TranslatedCommand": "MyBizs",
-		"Description": "Shows all businesses you own",
-		"SyntaxString": "[distance]"
+		"Description": "显示你拥有的所有产业",
+		"SyntaxString": "[距离]"
 	},
 	{
 		"Command": "MyBiz",
 		"TranslatedCommand": "MyBiz",
-		"Description": "Shows all businesses you own",
-		"SyntaxString": "[distance]"
+		"Description": "显示你拥有的所有产业",
+		"SyntaxString": "[距离]"
 	},
 	{
 		"Command": "MyBusinesses",
 		"TranslatedCommand": "MyBusinesses",
-		"Description": "Shows all businesses you own",
-		"SyntaxString": "[distance]"
+		"Description": "显示你拥有的所有产业",
+		"SyntaxString": "[距离]"
 	},
 	{
 		"Command": "MyBusiness",
 		"TranslatedCommand": "MyBusiness",
-		"Description": "Shows all businesses you own",
-		"SyntaxString": "[distance]"
+		"Description": "显示你拥有的所有产业",
+		"SyntaxString": "[距离]"
 	},
 	{
 		"Command": "ClanBizs",
 		"TranslatedCommand": "ClanBizs",
-		"Description": "Shows all businesses owned by your clan",
+		"Description": "显示你帮派拥有的所有产业",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ClanBiz",
 		"TranslatedCommand": "ClanBiz",
-		"Description": "Shows all businesses owned by your clan",
+		"Description": "显示你帮派拥有的所有产业",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ClanBusinesses",
 		"TranslatedCommand": "ClanBusinesses",
-		"Description": "Shows all businesses owned by your clan",
+		"Description": "显示你帮派拥有的所有产业",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "JobBizs",
 		"TranslatedCommand": "JobBizs",
-		"Description": "Shows all businesses owned by your job",
+		"Description": "显示你职业拥有的所有产业",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "JobBiz",
 		"TranslatedCommand": "JobBiz",
-		"Description": "Shows all businesses owned by your job",
+		"Description": "显示你职业拥有的所有产业",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "JobBusinesses",
 		"TranslatedCommand": "JobBusinesses",
-		"Description": "Shows all businesses owned by your job",
+		"Description": "显示你职业拥有的所有产业",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizVeh",
 		"TranslatedCommand": "BizVeh",
-		"Description": "Shows all vehicles owned by your business",
+		"Description": "显示你产业拥有的所有载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizVehicles",
 		"TranslatedCommand": "BizVehicles",
-		"Description": "Shows all vehicles owned by your business",
+		"Description": "显示你产业拥有的所有载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizAllowVeh",
 		"TranslatedCommand": "BizAllowVeh",
-		"Description": "Toggles whether vehicles are allowed to enter/exit the business",
+		"Description": "切换是否允许载具进入/离开产业",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizCombineItems",
 		"TranslatedCommand": "BizCombineItems",
-		"Description": "Combines two sets of a for-sale item into one",
-		"SyntaxString": "<item slot 1> <item slot 2>"
+		"Description": "将两组出售中的物品合并为一组",
+		"SyntaxString": "<物品栏位 1> <物品栏位 2>"
 	},
 	{
 		"Command": "BizExitDistance",
 		"TranslatedCommand": "BizExitDistance",
-		"Description": "Sets the max distance the exit location to allow exiting a business",
-		"SyntaxString": "<distance>"
+		"Description": "设置允许离开产业时距出口位置的最大距离",
+		"SyntaxString": "<距离>"
 	},
 	{
 		"Command": "BizEnterDistance",
 		"TranslatedCommand": "BizEnterDistance",
-		"Description": "Sets the max distance from the entrance location to allow entering a business",
-		"SyntaxString": "<distance>"
+		"Description": "设置允许进入产业时距入口位置的最大距离",
+		"SyntaxString": "<距离>"
 	},
 	{
 		"Command": "BizExiticonDistance",
 		"TranslatedCommand": "BizExiticonDistance",
-		"Description": "Sets how far to show the business' exit icon",
-		"SyntaxString": "<distance>"
+		"Description": "设置产业出口图标的显示距离",
+		"SyntaxString": "<距离>"
 	},
 	{
 		"Command": "BizEnterpickupDistance",
 		"TranslatedCommand": "BizEnterpickupDistance",
-		"Description": "Sets how far to show the business' entrance pickup",
-		"SyntaxString": "<distance>"
+		"Description": "设置产业入口拾取点的显示距离",
+		"SyntaxString": "<距离>"
 	},
 	{
 		"Command": "BizEnterblipDistance",
 		"TranslatedCommand": "BizEnterblipDistance",
-		"Description": "Sets how far to show the business' entrance blip",
-		"SyntaxString": "<distance>"
+		"Description": "设置产业入口地图图标的显示距离",
+		"SyntaxString": "<距离>"
 	},
 	{
 		"Command": "BizAutoExit",
 		"TranslatedCommand": "BizAutoExit",
-		"Description": "Sets whether to automatically make a player exit when they get within exit range",
+		"Description": "设置玩家进入出口范围时是否自动离开",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizAutoEnter",
 		"TranslatedCommand": "BizAutoEnter",
-		"Description": "Sets whether to automatically make a player enter when they get within entrance range",
+		"Description": "设置玩家进入入口范围时是否自动进入",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizType",
 		"TranslatedCommand": "BizType",
-		"Description": "Sets a business's type",
-		"SyntaxString": "<type name/id>"
+		"Description": "设置产业的类型",
+		"SyntaxString": "<类型名称/ID>"
 	},
 	{
 		"Command": "BizScene",
 		"TranslatedCommand": "BizScene",
-		"Description": "Sets a business's scene description (shows to player when they enter)",
-		"SyntaxString": "<new scene description>"
+		"Description": "设置产业的场景描述（玩家进入时显示）",
+		"SyntaxString": "<新场景描述>"
 	},
 	{
 		"Command": "DealCard",
 		"TranslatedCommand": "DealCard",
-		"Description": "Deals a card to a player",
+		"Description": "给玩家发一张牌",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Me",
 		"TranslatedCommand": "Me",
-		"Description": "Shows a custom action message in chat",
-		"SyntaxString": "<message>"
+		"Description": "在聊天中显示自定义动作消息",
+		"SyntaxString": "<消息>"
 	},
 	{
 		"Command": "Do",
 		"TranslatedCommand": "Do",
-		"Description": "Shows a custom action description in chat",
-		"SyntaxString": "<message>"
+		"Description": "在聊天中显示自定义动作描述",
+		"SyntaxString": "<消息>"
 	},
 	{
 		"Command": "Try",
 		"TranslatedCommand": "Try",
-		"Description": "Attempts a custom action message in chat",
-		"SyntaxString": "<message>"
+		"Description": "在聊天中尝试一个自定义动作（随机成败）",
+		"SyntaxString": "<消息>"
 	},
 	{
 		"Command": "S",
 		"TranslatedCommand": "S",
-		"Description": "Shout a message to others in the area",
-		"SyntaxString": "<message>"
+		"Description": "向区域内的其他人大喊消息",
+		"SyntaxString": "<消息>"
 	},
 	{
 		"Command": "Shout",
 		"TranslatedCommand": "Shout",
-		"Description": "Shout a message to others in the area",
-		"SyntaxString": "<message>"
+		"Description": "向区域内的其他人大喊消息",
+		"SyntaxString": "<消息>"
 	},
 	{
 		"Command": "Talk",
 		"TranslatedCommand": "Talk",
-		"Description": "Say a message to others nearby",
-		"SyntaxString": "<message>"
+		"Description": "对附近的其他人说话",
+		"SyntaxString": "<消息>"
 	},
 	{
 		"Command": "Local",
 		"TranslatedCommand": "Local",
-		"Description": "Say a message to others nearby",
-		"SyntaxString": "<message>"
+		"Description": "对附近的其他人说话",
+		"SyntaxString": "<消息>"
 	},
 	{
 		"Command": "L",
 		"TranslatedCommand": "L",
-		"Description": "Say a message to others nearby",
-		"SyntaxString": "<message>"
+		"Description": "对附近的其他人说话",
+		"SyntaxString": "<消息>"
 	},
 	{
 		"Command": "W",
 		"TranslatedCommand": "W",
-		"Description": "Whisper a message to players very close to you",
-		"SyntaxString": "<message>"
+		"Description": "对离你很近的玩家低语",
+		"SyntaxString": "<消息>"
 	},
 	{
 		"Command": "Whisper",
 		"TranslatedCommand": "Whisper",
-		"Description": "Whisper a message to players very close to you",
-		"SyntaxString": "<message>"
+		"Description": "对离你很近的玩家低语",
+		"SyntaxString": "<消息>"
 	},
 	{
 		"Command": "Clanchat",
 		"TranslatedCommand": "Clanchat",
-		"Description": "Sends an OOC chat message to members in your clan",
-		"SyntaxString": "<message>"
+		"Description": "向你的帮派成员发送 OOC 聊天消息",
+		"SyntaxString": "<消息>"
 	},
 	{
 		"Command": "Clan",
 		"TranslatedCommand": "Clan",
-		"Description": "Sends an OOC chat message to members in your clan",
-		"SyntaxString": "<message>"
+		"Description": "向你的帮派成员发送 OOC 聊天消息",
+		"SyntaxString": "<消息>"
 	},
 	{
 		"Command": "C",
 		"TranslatedCommand": "C",
-		"Description": "Sends an OOC chat message to members in your clan",
-		"SyntaxString": "<message>"
+		"Description": "向你的帮派成员发送 OOC 聊天消息",
+		"SyntaxString": "<消息>"
 	},
 	{
 		"Command": "M",
 		"TranslatedCommand": "M",
-		"Description": "Shouts a message over a megaphone (portable bullhorn/loudspeaker)",
-		"SyntaxString": "<message>"
+		"Description": "通过扩音器（便携式喇叭/扬声器）喊话",
+		"SyntaxString": "<消息>"
 	},
 	{
 		"Command": "Megaphone",
 		"TranslatedCommand": "Megaphone",
-		"Description": "Shouts a message over a megaphone (portable bullhorn/loudspeaker)",
-		"SyntaxString": "<message>"
+		"Description": "通过扩音器（便携式喇叭/扬声器）喊话",
+		"SyntaxString": "<消息>"
 	},
 	{
 		"Command": "PM",
 		"TranslatedCommand": "PM",
-		"Description": "Sends a private message to a player",
-		"SyntaxString": "<player name/id> <message>"
+		"Description": "向玩家发送私信",
+		"SyntaxString": "<玩家名称/ID> <消息>"
 	},
 	{
 		"Command": "DM",
 		"TranslatedCommand": "DM",
-		"Description": "Sends a private message to a player",
-		"SyntaxString": "<player name/id> <message>"
+		"Description": "向玩家发送私信",
+		"SyntaxString": "<玩家名称/ID> <消息>"
 	},
 	{
 		"Command": "Msg",
 		"TranslatedCommand": "Msg",
-		"Description": "Sends a private message to a player",
-		"SyntaxString": "<player name/id> <message>"
+		"Description": "向玩家发送私信",
+		"SyntaxString": "<玩家名称/ID> <消息>"
 	},
 	{
 		"Command": "Reply",
 		"TranslatedCommand": "Reply",
-		"Description": "Replies to the last private message you received",
-		"SyntaxString": "<message>"
+		"Description": "回复你收到的最后一条私信",
+		"SyntaxString": "<消息>"
 	},
 	{
 		"Command": "B",
 		"TranslatedCommand": "B",
-		"Description": "Local OOC (out of character) chat, shows to players in proximity",
-		"SyntaxString": "<message>"
+		"Description": "本地 OOC（角色外）聊天，显示给附近的玩家",
+		"SyntaxString": "<消息>"
 	},
 	{
 		"Command": "O",
 		"TranslatedCommand": "O",
-		"Description": "Global OOC (out of character) chat, shows to all players",
-		"SyntaxString": "<message>"
+		"Description": "全局 OOC（角色外）聊天，显示给所有玩家",
+		"SyntaxString": "<消息>"
 	},
 	{
 		"Command": "AME",
 		"TranslatedCommand": "AME",
-		"Description": "Shows a custom action message above your head",
-		"SyntaxString": "<message>"
+		"Description": "在你的头顶显示自定义动作消息",
+		"SyntaxString": "<消息>"
 	},
 	{
 		"Command": "AddClan",
 		"TranslatedCommand": "AddClan",
-		"Description": "Creates an new empty, unowned clan.",
-		"SyntaxString": "<name>"
+		"Description": "创建一个新的空帮派（无所有者）。",
+		"SyntaxString": "<名称>"
 	},
 	{
 		"Command": "DelClan",
 		"TranslatedCommand": "DelClan",
-		"Description": "Deletes a clan by ID or name",
-		"SyntaxString": "<clan id>"
+		"Description": "按 ID 或名称删除帮派",
+		"SyntaxString": "<帮派 ID>"
 	},
 	{
 		"Command": "Clans",
 		"TranslatedCommand": "Clans",
-		"Description": "List clans (search by partial name, if provided)",
-		"SyntaxString": "[search text]"
+		"Description": "列出帮派（如提供则按部分名称搜索）",
+		"SyntaxString": "[搜索文本]"
 	},
 	{
 		"Command": "ClanRanks",
 		"TranslatedCommand": "ClanRanks",
-		"Description": "Shows a list of a clan's ranks",
-		"SyntaxString": "[clan name]"
+		"Description": "显示帮派的等级列表",
+		"SyntaxString": "[帮派名称]"
 	},
 	{
 		"Command": "ClanFlags",
 		"TranslatedCommand": "ClanFlags",
-		"Description": "Shows a list of clan permission flags",
+		"Description": "显示帮派权限标志列表",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "AddClanRank",
 		"TranslatedCommand": "AddClanRank",
-		"Description": "Adds a clan rank",
-		"SyntaxString": "<name> <level>"
+		"Description": "添加帮派等级",
+		"SyntaxString": "<名称> <级别>"
 	},
 	{
 		"Command": "DelClanRank",
 		"TranslatedCommand": "DelClanRank",
-		"Description": "Removes a clan rank",
-		"SyntaxString": "<name>"
+		"Description": "移除帮派等级",
+		"SyntaxString": "<名称>"
 	},
 	{
 		"Command": "ClanWebhook",
 		"TranslatedCommand": "ClanWebhook",
-		"Description": "Sets a discord webhook for the clan",
-		"SyntaxString": "<url>"
+		"Description": "为帮派设置 Discord Webhook",
+		"SyntaxString": "<URL>"
 	},
 	{
 		"Command": "ClanWebhookFlags",
 		"TranslatedCommand": "ClanWebhookFlags",
-		"Description": "Sets which events are sent to the clan's discord webhook",
-		"SyntaxString": "<flag name>"
+		"Description": "设置哪些事件会发送到帮派的 Discord Webhook",
+		"SyntaxString": "<标志名称>"
 	},
 	{
 		"Command": "ClanOwner",
 		"TranslatedCommand": "ClanOwner",
-		"Description": "Gives ownership of the clan to a player",
-		"SyntaxString": "<player name/id> <clan name/id>"
+		"Description": "将帮派所有权交给玩家",
+		"SyntaxString": "<玩家名称/ID> <帮派名称/ID>"
 	},
 	{
 		"Command": "ClanTag",
 		"TranslatedCommand": "ClanTag",
-		"Description": "Sets a clan's main tag",
-		"SyntaxString": "<tag>"
+		"Description": "设置帮派的主标签",
+		"SyntaxString": "<标签>"
 	},
 	{
 		"Command": "ClanName",
 		"TranslatedCommand": "ClanName",
-		"Description": "Sets a clan's name",
-		"SyntaxString": "<name>"
+		"Description": "设置帮派的名称",
+		"SyntaxString": "<名称>"
 	},
 	{
 		"Command": "ClanRankTag",
 		"TranslatedCommand": "ClanRankTag",
-		"Description": "Sets a clan rank's custom tag",
-		"SyntaxString": "<rank name/id> <tag>"
+		"Description": "设置帮派等级的自定义标签",
+		"SyntaxString": "<等级名称/ID> <标签>"
 	},
 	{
 		"Command": "ClanRankWage",
 		"TranslatedCommand": "ClanRankWage",
-		"Description": "Sets a clan rank's pay (paid every payday from clan bank)",
-		"SyntaxString": "<rank name/id> <amount per payday>"
+		"Description": "设置帮派等级的薪水（每个发薪日从帮派银行支付）",
+		"SyntaxString": "<等级名称/ID> <每次发薪金额>"
 	},
 	{
 		"Command": "ClanRankPay",
 		"TranslatedCommand": "ClanRankPay",
-		"Description": "Sets a clan rank's pay (paid every payday from clan bank)",
-		"SyntaxString": "<rank name/id> <amount per payday>"
+		"Description": "设置帮派等级的薪水（每个发薪日从帮派银行支付）",
+		"SyntaxString": "<等级名称/ID> <每次发薪金额>"
 	},
 	{
 		"Command": "ClanRankName",
 		"TranslatedCommand": "ClanRankName",
-		"Description": "Sets a clan rank's title",
-		"SyntaxString": "<rank name/id> <new name>"
+		"Description": "设置帮派等级的头衔",
+		"SyntaxString": "<等级名称/ID> <新名称>"
 	},
 	{
 		"Command": "ClanRankLevel",
 		"TranslatedCommand": "ClanRankLevel",
-		"Description": "Sets a clan rank's level",
-		"SyntaxString": "<rank name/id> <new level>"
+		"Description": "设置帮派等级的级别",
+		"SyntaxString": "<等级名称/ID> <新级别>"
 	},
 	{
 		"Command": "AddClanRankFlag",
 		"TranslatedCommand": "AddClanRankFlag",
-		"Description": "Gives a clan rank a clan permission.",
-		"SyntaxString": "<rank name/id> <flag name>"
+		"Description": "给予帮派等级一项帮派权限。",
+		"SyntaxString": "<等级名称/ID> <标志名称>"
 	},
 	{
 		"Command": "ClanRankFlags",
 		"TranslatedCommand": "ClanRankFlags",
-		"Description": "Lists a clan rank's permission flags",
-		"SyntaxString": "<rank name/id>"
+		"Description": "列出帮派等级的权限标志",
+		"SyntaxString": "<等级名称/ID>"
 	},
 	{
 		"Command": "DelClanRankFlag",
 		"TranslatedCommand": "DelClanRankFlag",
-		"Description": "Takes a clan permission from a clan rank",
-		"SyntaxString": "<rank name/id> <flag name>"
+		"Description": "收回帮派等级的一项帮派权限",
+		"SyntaxString": "<等级名称/ID> <标志名称>"
 	},
 	{
 		"Command": "ClanSetRank",
 		"TranslatedCommand": "ClanSetRank",
-		"Description": "Sets the rank of a clan member",
-		"SyntaxString": "<player name/id> <rank name>"
+		"Description": "设置帮派成员的等级",
+		"SyntaxString": "<玩家名称/ID> <等级名称>"
 	},
 	{
 		"Command": "ClanRank",
 		"TranslatedCommand": "ClanRank",
-		"Description": "Sets the rank of a clan member",
-		"SyntaxString": "<player name/id> <rank name>"
+		"Description": "设置帮派成员的等级",
+		"SyntaxString": "<玩家名称/ID> <等级名称>"
 	},
 	{
 		"Command": "ClanInvite",
 		"TranslatedCommand": "ClanInvite",
-		"Description": "Invites a player to a clan",
-		"SyntaxString": "<player name/id>"
+		"Description": "邀请玩家加入帮派",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "ClanHire",
 		"TranslatedCommand": "ClanHire",
-		"Description": "Invites a player to a clan",
-		"SyntaxString": "<player name/id>"
+		"Description": "邀请玩家加入帮派",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "ClanUninvite",
 		"TranslatedCommand": "ClanUninvite",
-		"Description": "Removes a player from their clan",
-		"SyntaxString": "<player name/id>"
+		"Description": "将玩家移出其帮派",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "ClanFire",
 		"TranslatedCommand": "ClanFire",
-		"Description": "Removes a player from their clan",
-		"SyntaxString": "<player name/id>"
+		"Description": "将玩家移出其帮派",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "LeaveClan",
 		"TranslatedCommand": "LeaveClan",
-		"Description": "Removes you from your clan",
+		"Description": "让你退出所在帮派",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "QuitClan",
 		"TranslatedCommand": "QuitClan",
-		"Description": "Removes you from your clan",
+		"Description": "让你退出所在帮派",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ClanLeave",
 		"TranslatedCommand": "ClanLeave",
-		"Description": "Removes you from your clan",
+		"Description": "让你退出所在帮派",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ClanMembers",
 		"TranslatedCommand": "ClanMembers",
-		"Description": "Shows a list of all clan members",
+		"Description": "显示所有帮派成员的列表",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ClanInfo",
 		"TranslatedCommand": "ClanInfo",
-		"Description": "Shows information about a clan",
-		"SyntaxString": "[clan name/id]"
+		"Description": "显示帮派的信息",
+		"SyntaxString": "[帮派名称/ID]"
 	},
 	{
 		"Command": "ClanTax",
 		"TranslatedCommand": "ClanTax",
-		"Description": "Shows your clan's current tax",
+		"Description": "显示你帮派当前的税额",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "CMDTypeEnable",
 		"TranslatedCommand": "CMDTypeEnable",
-		"Description": "Enables all commands by type.",
-		"SyntaxString": "<type>"
+		"Description": "按类型启用所有命令。",
+		"SyntaxString": "<类型>"
 	},
 	{
 		"Command": "CMDTypeDisable",
 		"TranslatedCommand": "CMDTypeDisable",
-		"Description": "Disables all commands by type.",
-		"SyntaxString": "<type>"
+		"Description": "按类型禁用所有命令。",
+		"SyntaxString": "<类型>"
 	},
 	{
 		"Command": "CMDEnable",
 		"TranslatedCommand": "CMDEnable",
-		"Description": "Enable a specific command",
-		"SyntaxString": "<command>"
+		"Description": "启用指定命令",
+		"SyntaxString": "<命令>"
 	},
 	{
 		"Command": "CMDDisable",
 		"TranslatedCommand": "CMDDisable",
-		"Description": "Disables a specific command",
-		"SyntaxString": "<command>"
+		"Description": "禁用指定命令",
+		"SyntaxString": "<命令>"
 	},
 	{
 		"Command": "Time",
 		"TranslatedCommand": "Time",
-		"Description": "Gets or sets the time. If setting, hours are required, minute is optional and will default to 0",
-		"SyntaxString": "<hour> [minute]"
+		"Description": "获取或设置时间。设置时必须提供小时，分钟可选，默认为 0",
+		"SyntaxString": "<小时> [分钟]"
 	},
 	{
 		"Command": "MinuteDuration",
 		"TranslatedCommand": "MinuteDuration",
-		"Description": "Gets or sets how long a minute lasts in milliseconds. 60000 is real time.",
-		"SyntaxString": "<time in ms>"
+		"Description": "获取或设置游戏中一分钟的时长（毫秒）。60000 为现实时间。",
+		"SyntaxString": "<时间（毫秒）>"
 	},
 	{
 		"Command": "Weather",
 		"TranslatedCommand": "Weather",
-		"Description": "Change the weather to specified type.",
-		"SyntaxString": "<weather id/name>"
+		"Description": "将天气更改为指定类型。",
+		"SyntaxString": "<天气 ID/名称>"
 	},
 	{
 		"Command": "Snow",
 		"TranslatedCommand": "Snow",
-		"Description": "Toggles winter/snow",
-		"SyntaxString": "<falling snow> <ground snow>"
+		"Description": "切换冬季/降雪",
+		"SyntaxString": "<降雪> <地面积雪>"
 	},
 	{
 		"Command": "LogoGlobal",
 		"TranslatedCommand": "LogoGlobal",
-		"Description": "Toggles the corner server logo display on/off",
-		"SyntaxString": "<0/1 state>"
+		"Description": "开启/关闭角落的服务器标志显示",
+		"SyntaxString": "<0/1 状态>"
 	},
 	{
 		"Command": "GUIGlobal",
 		"TranslatedCommand": "GUIGlobal",
-		"Description": "Toggles server GUI on/off",
-		"SyntaxString": "<0/1 state>"
+		"Description": "开启/关闭服务器 GUI",
+		"SyntaxString": "<0/1 状态>"
 	},
 	{
 		"Command": "GUIColours",
 		"TranslatedCommand": "GUIColours",
-		"SyntaxString": "<red> <green> <blue>"
+		"SyntaxString": "<红> <绿> <蓝>"
 	},
 	{
 		"Command": "NewCharSpawn",
 		"TranslatedCommand": "NewCharSpawn",
-		"Description": "Sets the starting spawn position for new characters",
+		"Description": "设置新角色的初始出生位置",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "NewCharCash",
 		"TranslatedCommand": "NewCharCash",
-		"Description": "Sets the starting money for new characters",
-		"SyntaxString": "<amount>"
+		"Description": "设置新角色的初始金钱",
+		"SyntaxString": "<金额>"
 	},
 	{
 		"Command": "NewCharSkin",
 		"TranslatedCommand": "NewCharSkin",
-		"Description": "Sets the default skin for new characters",
-		"SyntaxString": "[skin id]"
+		"Description": "设置新角色的默认皮肤",
+		"SyntaxString": "[皮肤 ID]"
 	},
 	{
 		"Command": "ReloadConfig",
 		"TranslatedCommand": "ReloadConfig",
-		"Description": "Loads and applies the server configuration",
+		"Description": "加载并应用服务器配置",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ReloadEmailConfig",
 		"TranslatedCommand": "ReloadEmailConfig",
-		"Description": "Loads and applies the email configuration",
+		"Description": "加载并应用邮件配置",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ReloadDatabaseConfig",
 		"TranslatedCommand": "ReloadDatabaseConfig",
-		"Description": "Loads and applies the database configuration",
+		"Description": "加载并应用数据库配置",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ReloadLocaleConfig",
 		"TranslatedCommand": "ReloadLocaleConfig",
-		"Description": "Loads and applies the locale configuration and texts",
+		"Description": "加载并应用语言区域配置和文本",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ReloadAccentConfig",
 		"TranslatedCommand": "ReloadAccentConfig",
-		"Description": "Loads and applies the accent configuration and texts",
+		"Description": "加载并应用口音配置和文本",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizBlips",
 		"TranslatedCommand": "BizBlips",
-		"Description": "Toggles all business blips on/off",
-		"SyntaxString": "<0/1 state>"
+		"Description": "开启/关闭所有产业地图图标",
+		"SyntaxString": "<0/1 状态>"
 	},
 	{
 		"Command": "BusinessBlips",
 		"TranslatedCommand": "BusinessBlips",
-		"Description": "Toggles all business blips on/off",
-		"SyntaxString": "<0/1 state>"
+		"Description": "开启/关闭所有产业地图图标",
+		"SyntaxString": "<0/1 状态>"
 	},
 	{
 		"Command": "HouseBlips",
 		"TranslatedCommand": "HouseBlips",
-		"Description": "Toggles all house blips on/off",
-		"SyntaxString": "<0/1 state>"
+		"Description": "开启/关闭所有房屋地图图标",
+		"SyntaxString": "<0/1 状态>"
 	},
 	{
 		"Command": "JobBlips",
 		"TranslatedCommand": "JobBlips",
-		"Description": "Toggles all job blips on/off",
-		"SyntaxString": "<0/1 state>"
+		"Description": "开启/关闭所有职业地图图标",
+		"SyntaxString": "<0/1 状态>"
 	},
 	{
 		"Command": "BizPickups",
 		"TranslatedCommand": "BizPickups",
-		"Description": "Toggles all business pickups on/off",
-		"SyntaxString": "<0/1 state>"
+		"Description": "开启/关闭所有产业拾取点",
+		"SyntaxString": "<0/1 状态>"
 	},
 	{
 		"Command": "BusinessPickups",
 		"TranslatedCommand": "BusinessPickups",
-		"Description": "Toggles all business pickups on/off",
-		"SyntaxString": "<0/1 state>"
+		"Description": "开启/关闭所有产业拾取点",
+		"SyntaxString": "<0/1 状态>"
 	},
 	{
 		"Command": "HousePickups",
 		"TranslatedCommand": "HousePickups",
-		"Description": "Toggles all house pickups on/off",
-		"SyntaxString": "<0/1 state>"
+		"Description": "开启/关闭所有房屋拾取点",
+		"SyntaxString": "<0/1 状态>"
 	},
 	{
 		"Command": "JobPickups",
 		"TranslatedCommand": "JobPickups",
-		"Description": "Toggles all job pickups on/off",
-		"SyntaxString": "<0/1 state>"
+		"Description": "开启/关闭所有职业拾取点",
+		"SyntaxString": "<0/1 状态>"
 	},
 	{
 		"Command": "NametagDistance",
 		"TranslatedCommand": "NametagDistance",
-		"Description": "Sets the distance at which name tags are displayed",
-		"SyntaxString": "<distance>"
+		"Description": "设置名称标签的显示距离",
+		"SyntaxString": "<距离>"
 	},
 	{
 		"Command": "Paydays",
 		"TranslatedCommand": "Paydays",
-		"Description": "Turns on/off paydays",
+		"Description": "开启/关闭发薪日",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Timecycle",
 		"TranslatedCommand": "Timecycle",
-		"Description": "Turns on/off time cycle",
+		"Description": "开启/关闭时间循环",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizRobberyCooldown",
 		"TranslatedCommand": "BizRobberyCooldown",
-		"Description": "Sets the business robbery cooldown time (in seconds)",
-		"SyntaxString": "<time in seconds>"
+		"Description": "设置产业抢劫的冷却时间（秒）",
+		"SyntaxString": "<时间（秒）>"
 	},
 	{
 		"Command": "AdvertisementCost",
 		"TranslatedCommand": "AdvertisementCost",
-		"Description": "Sets the cost of an advertisement",
-		"SyntaxString": "<amount per ad>"
+		"Description": "设置广告的费用",
+		"SyntaxString": "<每条广告金额>"
 	},
 	{
 		"Command": "WordOnTheStreet",
 		"TranslatedCommand": "WordOnTheStreet",
-		"Description": "Sets the server's {ALTCOLOUR}Word on the Street{MAINCOLOUR} message",
-		"SyntaxString": "<message> (use 'none' without quotes to remove the message)"
+		"Description": "设置服务器的{ALTCOLOUR}街头传闻{MAINCOLOUR}消息",
+		"SyntaxString": "<消息> (输入不带引号的 'none' 以移除消息)"
 	},
 	{
 		"Command": "WOTS",
 		"TranslatedCommand": "WOTS",
-		"Description": "Sets the server's {ALTCOLOUR}Word on the Street{MAINCOLOUR} message",
-		"SyntaxString": "<message> (use 'none' without quotes to remove the message)"
+		"Description": "设置服务器的{ALTCOLOUR}街头传闻{MAINCOLOUR}消息",
+		"SyntaxString": "<消息> (输入不带引号的 'none' 以移除消息)"
 	},
 	{
 		"Command": "Lottery",
 		"TranslatedCommand": "Lottery",
-		"Description": "Gets or sets the lottery prize amount",
-		"SyntaxString": "[amount]"
+		"Description": "获取或设置彩票奖金金额",
+		"SyntaxString": "[金额]"
 	},
 	{
 		"Command": "LotteryPrize",
 		"TranslatedCommand": "LotteryPrize",
-		"Description": "Gets or sets the lottery prize amount",
-		"SyntaxString": "[amount]"
+		"Description": "获取或设置彩票奖金金额",
+		"SyntaxString": "[金额]"
 	},
 	{
 		"Command": "LotteryPrizeIncrease",
 		"TranslatedCommand": "LotteryPrizeIncrease",
-		"Description": "Gets or sets how much the lottery prize increases each time it's not won",
-		"SyntaxString": "[amount]"
+		"Description": "获取或设置每次无人中奖时彩票奖金的增加额",
+		"SyntaxString": "[金额]"
 	},
 	{
 		"Command": "LotteryPrizeStart",
 		"TranslatedCommand": "LotteryPrizeStart",
-		"Description": "Gets or sets the starting lottery prize (the amount it restarts with after somebody wins it)",
-		"SyntaxString": "[amount]"
+		"Description": "获取或设置彩票初始奖金（有人中奖后重新开始的金额）",
+		"SyntaxString": "[金额]"
 	},
 	{
 		"Command": "LotteryPrizeMax",
 		"TranslatedCommand": "LotteryPrizeMax",
-		"Description": "Gets or sets the maximum lottery prize",
-		"SyntaxString": "[amount]"
+		"Description": "获取或设置彩票奖金上限",
+		"SyntaxString": "[金额]"
 	},
 	{
 		"Command": "DBQuery",
 		"TranslatedCommand": "DBQuery",
-		"Description": "Run a query on the database",
-		"SyntaxString": "<query>"
+		"Description": "在数据库上执行查询",
+		"SyntaxString": "<查询语句>"
 	},
 	{
 		"Command": "SCode",
 		"TranslatedCommand": "SCode",
-		"Description": "Execute server-side code",
-		"SyntaxString": "<code>"
+		"Description": "执行服务端代码",
+		"SyntaxString": "<代码>"
 	},
 	{
 		"Command": "CCode",
 		"TranslatedCommand": "CCode",
-		"Description": "Execute client-side code for a player",
-		"SyntaxString": "<code>"
+		"Description": "为某个玩家执行客户端代码",
+		"SyntaxString": "<代码>"
 	},
 	{
 		"Command": "CCodeAll",
 		"TranslatedCommand": "CCodeAll",
-		"Description": "Execute client-side code for all players",
-		"SyntaxString": "<code>"
+		"Description": "为所有玩家执行客户端代码",
+		"SyntaxString": "<代码>"
 	},
 	{
 		"Command": "GMX",
 		"TranslatedCommand": "GMX",
-		"Description": "Restart the gamemode",
+		"Description": "重启游戏模式",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "SaveAll",
 		"TranslatedCommand": "SaveAll",
-		"Description": "Immediately save all data to database",
+		"Description": "立即将所有数据保存到数据库",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "DoCmd",
 		"TranslatedCommand": "DoCmd",
-		"Description": "Force a player to use a command",
-		"SyntaxString": "<player name/id> <command> [params]"
+		"Description": "强制玩家使用某个命令",
+		"SyntaxString": "<玩家名称/ID> <命令> [参数]"
 	},
 	{
 		"Command": "DoCmdAll",
 		"TranslatedCommand": "DoCmdAll",
-		"Description": "Force all players to use a command",
-		"SyntaxString": "<command> [params]"
+		"Description": "强制所有玩家使用某个命令",
+		"SyntaxString": "<命令> [参数]"
 	},
 	{
 		"Command": "AddLogLevel",
 		"TranslatedCommand": "AddLogLevel",
-		"Description": "Enables a log level",
-		"SyntaxString": "<log level name>"
+		"Description": "启用一个日志级别",
+		"SyntaxString": "<日志级别名称>"
 	},
 	{
 		"Command": "DelLogLevel",
 		"TranslatedCommand": "DelLogLevel",
-		"Description": "Disables a log level",
-		"SyntaxString": "<log level name>"
+		"Description": "禁用一个日志级别",
+		"SyntaxString": "<日志级别名称>"
 	},
 	{
 		"Command": "LogLevel",
 		"TranslatedCommand": "LogLevel",
-		"Description": "Gets the current log level",
+		"Description": "获取当前日志级别",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "NoSave",
 		"TranslatedCommand": "NoSave",
-		"Description": "Pauses saving to database (used for testing)",
+		"Description": "暂停保存到数据库（用于测试）",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "StreamURLAll",
 		"TranslatedCommand": "StreamURLAll",
-		"Description": "Plays a URL radio stream for all players",
-		"SyntaxString": "<url> <volume>"
+		"Description": "为所有玩家播放 URL 电台流",
+		"SyntaxString": "<URL> <音量>"
 	},
 	{
 		"Command": "StreamNameall",
 		"TranslatedCommand": "StreamNameall",
-		"Description": "Plays an audio file stream for all players",
-		"SyntaxString": "<name> <volume>"
+		"Description": "为所有玩家播放音频文件流",
+		"SyntaxString": "<名称> <音量>"
 	},
 	{
 		"Command": "StreamStopAll",
 		"TranslatedCommand": "StreamStopAll",
-		"Description": "Stops the playing radio stream for all players",
+		"Description": "为所有玩家停止正在播放的电台流",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "FixBlips",
 		"TranslatedCommand": "FixBlips",
-		"Description": "Clears and recreates all map blips",
+		"Description": "清除并重新创建所有地图图标",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "FixPickups",
 		"TranslatedCommand": "FixPickups",
-		"Description": "Clears and recreates all pickups",
+		"Description": "清除并重新创建所有拾取点",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ResetAmbience",
 		"TranslatedCommand": "ResetAmbience",
-		"Description": "Clears all current server ambience elements (traffic, peds, etc)",
+		"Description": "清除服务器当前所有环境元素（交通、行人等）",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "TestGUIPrompt",
 		"TranslatedCommand": "TestGUIPrompt",
-		"Description": "Shows a sample prompt GUI (two buttons) to a player for testing",
-		"SyntaxString": "<player name/id>"
+		"Description": "向玩家显示示例提示 GUI（两个按钮）用于测试",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "TestGUIInfo",
 		"TranslatedCommand": "TestGUIInfo",
-		"Description": "Shows a sample info dialog GUI to a player for testing",
-		"SyntaxString": "<player name/id>"
+		"Description": "向玩家显示示例信息对话框 GUI 用于测试",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "TestGUIError",
 		"TranslatedCommand": "TestGUIError",
-		"Description": "Shows a sample error dialog GUI to a player for testing",
-		"SyntaxString": "<player name/id>"
+		"Description": "向玩家显示示例错误对话框 GUI 用于测试",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "Tax",
@@ -1427,3316 +1427,3436 @@
 	{
 		"Command": "AutoDeposit",
 		"TranslatedCommand": "AutoDeposit",
-		"Description": "Sets how much percentage of your paycheck is automatically deposited into your bank account",
-		"SyntaxString": "<percentage of paycheck 0-100>"
+		"Description": "设置你的薪水自动存入银行账户的百分比",
+		"SyntaxString": "<薪水百分比 0-100>"
 	},
 	{
 		"Command": "ForcePayday",
 		"TranslatedCommand": "ForcePayday",
-		"Description": "Gives a player an instant payday.",
-		"SyntaxString": "<player name/id>"
+		"Description": "立即给玩家发放一次薪水。",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "IncomeMultiplier",
 		"TranslatedCommand": "IncomeMultiplier",
-		"Description": "Multiplies gross pay by this amount. 100% adds nothing extra",
-		"SyntaxString": "<amount>"
+		"Description": "将总薪水乘以此数值。100% 表示不额外增加",
+		"SyntaxString": "<金额>"
 	},
 	{
 		"Command": "Inflation",
 		"TranslatedCommand": "Inflation",
-		"Description": "Sets the server inflation (in percent). 100% is no inflation, prices are normal",
-		"SyntaxString": "<amount>"
+		"Description": "设置服务器通货膨胀率（百分比）。100% 为无通胀，价格正常",
+		"SyntaxString": "<金额>"
 	},
 	{
 		"Command": "Incomeinflation",
 		"TranslatedCommand": "Incomeinflation",
-		"Description": "Sets income inflation. 100% is no inflation, payday is normal",
-		"SyntaxString": "<amount>"
+		"Description": "设置收入通胀率。100% 为无通胀，薪水正常",
+		"SyntaxString": "<金额>"
 	},
 	{
 		"Command": "IncomeTax",
 		"TranslatedCommand": "IncomeTax",
-		"Description": "Sets the server income tax (in percent). Players will be taxed this much when getting pay",
-		"SyntaxString": "<amount>"
+		"Description": "设置服务器所得税（百分比）。玩家领取薪水时将按此比例缴税",
+		"SyntaxString": "<金额>"
 	},
 	{
 		"Command": "HouseTaxAmount",
 		"TranslatedCommand": "HouseTaxAmount",
-		"Description": "Sets the base upkeep cost of a house",
-		"SyntaxString": "<amount>"
+		"Description": "设置房屋的基础维护费用",
+		"SyntaxString": "<金额>"
 	},
 	{
 		"Command": "BizTaxAmount",
 		"TranslatedCommand": "BizTaxAmount",
-		"Description": "Sets the base upkeep cost of a business",
-		"SyntaxString": "<amount>"
+		"Description": "设置产业的基础维护费用",
+		"SyntaxString": "<金额>"
 	},
 	{
 		"Command": "VehTaxAmount",
 		"TranslatedCommand": "VehTaxAmount",
-		"Description": "Sets the base upkeep cost of a vehicle",
-		"SyntaxString": "<amount>"
+		"Description": "设置载具的基础维护费用",
+		"SyntaxString": "<金额>"
 	},
 	{
 		"Command": "CurrencyString",
 		"TranslatedCommand": "CurrencyString",
-		"Description": "Sets the currency string",
-		"SyntaxString": "<string> MUST INCLUDE {AMOUNT}"
+		"Description": "设置货币显示格式",
+		"SyntaxString": "<字符串> 必须包含 {AMOUNT}"
 	},
 	{
 		"Command": "PassiveIncome",
 		"TranslatedCommand": "PassiveIncome",
-		"Description": "Sets the base upkeep cost of a vehicle",
-		"SyntaxString": "<amount>"
+		"Description": "查看或设置每个发薪日增加的被动收入",
+		"SyntaxString": "<金额>"
 	},
 	{
 		"Command": "PlrVehTax",
 		"TranslatedCommand": "PlrVehTax",
-		"Description": "Toggles tax/upkeep for player vehicles",
+		"Description": "切换玩家载具的税费/维护费",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ClanVehTax",
 		"TranslatedCommand": "ClanVehTax",
-		"Description": "Toggles tax/upkeep for clan vehicles",
+		"Description": "切换帮派载具的税费/维护费",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizVehTax",
 		"TranslatedCommand": "BizVehTax",
-		"Description": "Toggles tax/upkeep for business-owned vehicles",
+		"Description": "切换产业所属载具的税费/维护费",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "PlrHouseTax",
 		"TranslatedCommand": "PlrHouseTax",
-		"Description": "Toggles tax/upkeep for player houses",
+		"Description": "切换玩家房屋的税费/维护费",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ClanHouseTax",
 		"TranslatedCommand": "ClanHouseTax",
-		"Description": "Toggles tax/upkeep for clan houses",
+		"Description": "切换帮派房屋的税费/维护费",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizHouseTax",
 		"TranslatedCommand": "BizHouseTax",
-		"Description": "Toggles tax/upkeep for business-owned houses",
+		"Description": "切换产业所属房屋的税费/维护费",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "PlrBizTax",
 		"TranslatedCommand": "PlrBizTax",
-		"Description": "Toggles tax/upkeep for player businesses",
+		"Description": "切换玩家产业的税费/维护费",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ClanBizTax",
 		"TranslatedCommand": "ClanBizTax",
-		"Description": "Toggles tax/upkeep for clan businesses",
+		"Description": "切换帮派产业的税费/维护费",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizBiztax",
 		"TranslatedCommand": "BizBiztax",
-		"Description": "Toggles tax/upkeep for business-owned businesses",
+		"Description": "切换产业所属产业的税费/维护费",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "PayDay",
 		"TranslatedCommand": "PayDay",
-		"Description": "Shows information on your next pay check",
+		"Description": "显示你下一次薪水的信息",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "PayCheck",
 		"TranslatedCommand": "PayCheck",
-		"Description": "Shows information on your next pay check",
+		"Description": "显示你下一次薪水的信息",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "TestEmail",
 		"TranslatedCommand": "TestEmail",
-		"Description": "Allows a developer to test the email system",
-		"SyntaxString": "<email address>"
+		"Description": "允许开发者测试邮件系统",
+		"SyntaxString": "<邮箱地址>"
 	},
 	{
 		"Command": "Fish",
 		"TranslatedCommand": "Fish",
-		"Description": "Casts your fishing line into the water",
+		"Description": "将你的鱼线抛入水中",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "CastLine",
 		"TranslatedCommand": "CastLine",
-		"Description": "Casts your fishing line into the water",
+		"Description": "将你的鱼线抛入水中",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ResetLine",
 		"TranslatedCommand": "ResetLine",
-		"Description": "Casts your fishing line into the water",
+		"Description": "将你的鱼线抛入水中",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Gate",
 		"TranslatedCommand": "Gate",
-		"Description": "Opens/closes the nearest gate",
+		"Description": "打开/关闭最近的大门",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Door",
 		"TranslatedCommand": "Door",
-		"Description": "Opens/closes the nearest gate",
+		"Description": "打开/关闭最近的大门",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "GateReloadAll",
 		"TranslatedCommand": "GateReloadAll",
-		"Description": "Reloads all gates",
+		"Description": "重新加载所有大门",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Help",
 		"TranslatedCommand": "Help",
-		"Description": "Shows help messages for information",
+		"Description": "显示帮助信息",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Commands",
 		"TranslatedCommand": "Commands",
-		"Description": "Shows help messages for information",
+		"Description": "显示帮助信息",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Cmds",
 		"TranslatedCommand": "Cmds",
-		"Description": "Shows help messages for information",
+		"Description": "显示帮助信息",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Info",
 		"TranslatedCommand": "Info",
-		"Description": "Shows help messages for information",
+		"Description": "显示帮助信息",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Veh",
 		"TranslatedCommand": "Veh",
-		"Description": "Explains how to get/buy a vehicle",
+		"Description": "说明如何获得/购买载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "V",
 		"TranslatedCommand": "V",
-		"Description": "Explains how to get/buy a vehicle",
+		"Description": "说明如何获得/购买载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Car",
 		"TranslatedCommand": "Car",
-		"Description": "Explains how to get/buy a vehicle",
+		"Description": "说明如何获得/购买载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Cars",
 		"TranslatedCommand": "Cars",
-		"Description": "Explains how to get/buy a vehicle",
+		"Description": "说明如何获得/购买载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "SpawnCar",
 		"TranslatedCommand": "SpawnCar",
-		"Description": "Explains how to get/buy a vehicle",
+		"Description": "说明如何获得/购买载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "SpawnVeh",
 		"TranslatedCommand": "SpawnVeh",
-		"Description": "Explains how to get/buy a vehicle",
+		"Description": "说明如何获得/购买载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Skin",
 		"TranslatedCommand": "Skin",
-		"Description": "Explains how to change your skin",
+		"Description": "说明如何更换你的皮肤",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Skins",
 		"TranslatedCommand": "Skins",
-		"Description": "Explains how to change your skin",
+		"Description": "说明如何更换你的皮肤",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Clothes",
 		"TranslatedCommand": "Clothes",
-		"Description": "Explains how to change your skin",
+		"Description": "说明如何更换你的皮肤",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ChangeSkin",
 		"TranslatedCommand": "ChangeSkin",
-		"Description": "Explains how to change your skin",
+		"Description": "说明如何更换你的皮肤",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "AddHouse",
 		"TranslatedCommand": "AddHouse",
-		"Description": "Creates a new house",
-		"SyntaxString": "<description>"
+		"Description": "创建一栋新房屋",
+		"SyntaxString": "<描述>"
 	},
 	{
 		"Command": "DelHouse",
 		"TranslatedCommand": "DelHouse",
-		"Description": "Deletes a house",
+		"Description": "删除一栋房屋",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "HouseReloadAll",
 		"TranslatedCommand": "HouseReloadAll",
-		"Description": "Reloads all houses from the database",
+		"Description": "从数据库重新加载所有房屋",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "HouseInfo",
 		"TranslatedCommand": "HouseInfo",
-		"Description": "Shows a house's information",
+		"Description": "显示房屋的信息",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "HouseBuy",
 		"TranslatedCommand": "HouseBuy",
-		"Description": "Purchases a house",
+		"Description": "购买一栋房屋",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "HouseClan",
 		"TranslatedCommand": "HouseClan",
-		"Description": "Gives a house to your clan",
+		"Description": "将房屋交给你的帮派",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "HouseDesc",
 		"TranslatedCommand": "HouseDesc",
-		"Description": "Sets a house's description",
+		"Description": "设置房屋的描述",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "HouseDelOwner",
 		"TranslatedCommand": "HouseDelOwner",
-		"Description": "Removes the owner of a house, making the house unowned",
+		"Description": "移除房屋的所有者，使其变为无主房屋",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "HouseOwner",
 		"TranslatedCommand": "HouseOwner",
-		"Description": "Gives a house to a player",
+		"Description": "将房屋交给玩家",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "HouseBuyprice",
 		"TranslatedCommand": "HouseBuyprice",
-		"Description": "Sets the purchase price of a house so people can buy it",
+		"Description": "设置房屋的购买价格，以便他人购买",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "HouseRentprice",
 		"TranslatedCommand": "HouseRentprice",
-		"Description": "Sets the rent price of a house so people can rent it",
+		"Description": "设置房屋的租金，以便他人租用",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "HouseBlip",
 		"TranslatedCommand": "HouseBlip",
-		"Description": "Changes or removes a house's map icon",
-		"SyntaxString": "<type name/model id>"
+		"Description": "更改或移除房屋的地图图标",
+		"SyntaxString": "<类型名称/模型 ID>"
 	},
 	{
 		"Command": "HousePickup",
 		"TranslatedCommand": "HousePickup",
-		"Description": "Changes or removes a house's pickup",
-		"SyntaxString": "<type name/model id>"
+		"Description": "更改或移除房屋的拾取点",
+		"SyntaxString": "<类型名称/模型 ID>"
 	},
 	{
 		"Command": "HouseEntrance",
 		"TranslatedCommand": "HouseEntrance",
-		"Description": "Moves a house's entrance (outside/exterior location to enter the house)",
+		"Description": "移动房屋的入口（进入房屋的外部位置）",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "HouseExit",
 		"TranslatedCommand": "HouseExit",
-		"Description": "Moves a house's exit (inside/interior location to exit the house)",
+		"Description": "移动房屋的出口（离开房屋的内部位置）",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "HouseInttype",
 		"TranslatedCommand": "HouseInttype",
-		"Description": "Sets a house's interior to a pre-defined type",
-		"SyntaxString": "<interior template name/business id>"
+		"Description": "将房屋的内部空间设为预定义类型",
+		"SyntaxString": "<内部模板名称/产业 ID>"
 	},
 	{
 		"Command": "MyHouses",
 		"TranslatedCommand": "MyHouses",
-		"Description": "Shows all houses you own",
+		"Description": "显示你拥有的所有房屋",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "MyHouse",
 		"TranslatedCommand": "MyHouse",
-		"Description": "Shows all houses you own",
+		"Description": "显示你拥有的所有房屋",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ClanHouses",
 		"TranslatedCommand": "ClanHouses",
-		"Description": "Shows all houses owned by your clan",
+		"Description": "显示你帮派拥有的所有房屋",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ClanHouse",
 		"TranslatedCommand": "ClanHouse",
-		"Description": "Shows all houses owned by your clan",
+		"Description": "显示你帮派拥有的所有房屋",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "JobHouses",
 		"TranslatedCommand": "JobHouses",
-		"Description": "Shows all businesses owned by your job",
+		"Description": "显示你职业拥有的所有产业",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "JobHouse",
 		"TranslatedCommand": "JobHouse",
-		"Description": "Shows all businesses owned by your job",
+		"Description": "显示你职业拥有的所有产业",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "HouseScene",
 		"TranslatedCommand": "HouseScene",
-		"Description": "Sets a house's scene description (shows to player when they enter)",
-		"SyntaxString": "<new scene description>"
+		"Description": "设置房屋的场景描述（玩家进入时显示）",
+		"SyntaxString": "<新场景描述>"
 	},
 	{
 		"Command": "HouseEntrancePickupDistance",
 		"TranslatedCommand": "HouseEntrancePickupDistance",
-		"Description": "Sets the distance a house's entrance pickup will be shown",
-		"SyntaxString": "<distance>"
+		"Description": "设置房屋入口拾取点的显示距离",
+		"SyntaxString": "<距离>"
 	},
 	{
 		"Command": "HouseEntranceBlipDistance",
 		"TranslatedCommand": "HouseEntranceBlipDistance",
-		"Description": "Sets the distance a house's entrance blip will be shown",
-		"SyntaxString": "<distance>"
+		"Description": "设置房屋入口地图图标的显示距离",
+		"SyntaxString": "<距离>"
 	},
 	{
 		"Command": "I",
 		"TranslatedCommand": "I",
-		"Description": "Switches to the item in the specified slot of your inventory.",
-		"SyntaxString": "<slot id>"
+		"Description": "切换到你物品栏中指定栏位的物品。",
+		"SyntaxString": "<栏位 ID>"
 	},
 	{
 		"Command": "Item",
 		"TranslatedCommand": "Item",
-		"Description": "Switches to the item in the specified slot of your inventory.",
-		"SyntaxString": "<slot id>"
+		"Description": "切换到你物品栏中指定栏位的物品。",
+		"SyntaxString": "<栏位 ID>"
 	},
 	{
 		"Command": "AddGroundItem",
 		"TranslatedCommand": "AddGroundItem",
-		"Description": "Spawns a new item on the ground at your position.",
-		"SyntaxString": "<item name/id>"
+		"Description": "在你所在位置的地面上生成一个新物品。",
+		"SyntaxString": "<物品名称/ID>"
 	},
 	{
 		"Command": "AddItem",
 		"TranslatedCommand": "AddItem",
-		"Description": "Spawns a new item in your hotbar inventory.",
-		"SyntaxString": "<item name/id>"
+		"Description": "在你的快捷物品栏中生成一个新物品。",
+		"SyntaxString": "<物品名称/ID>"
 	},
 	{
 		"Command": "AddCrateOfItems",
 		"TranslatedCommand": "AddCrateOfItems",
-		"Description": "Spawns a crate filled with items in your inventory.",
-		"SyntaxString": "<item name/id> <value> <amount>"
+		"Description": "在你的物品栏中生成一个装满物品的箱子。",
+		"SyntaxString": "<物品名称/ID> <数值> <数量>"
 	},
 	{
 		"Command": "DelGroundItem",
 		"TranslatedCommand": "DelGroundItem",
-		"Description": "Destroys the nearest item on the ground.",
+		"Description": "销毁地面上最近的物品。",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Pickup",
 		"TranslatedCommand": "Pickup",
-		"Description": "Picks up the nearest item.",
+		"Description": "捡起最近的物品。",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Drop",
 		"TranslatedCommand": "Drop",
-		"Description": "Drops your currently equipped item or the item in the specified slot",
-		"SyntaxString": "[slot]"
+		"Description": "丢弃你当前装备的物品或指定栏位中的物品",
+		"SyntaxString": "[栏位]"
 	},
 	{
 		"Command": "Put",
 		"TranslatedCommand": "Put",
-		"Description": "Puts an item from your inventory into the nearest item place (Vehicle trunk/dash, house, business, etc)",
-		"SyntaxString": "[slot]"
+		"Description": "将物品栏中的物品放入最近的存放处（载具后备箱/仪表台、房屋、产业等）",
+		"SyntaxString": "[栏位]"
 	},
 	{
 		"Command": "Take",
 		"TranslatedCommand": "Take",
-		"Description": "Takes an item from the nearest item place (Vehicle trunk, dash, house, business, etc)",
-		"SyntaxString": "[slot]"
+		"Description": "从最近的存放处取出物品（载具后备箱、仪表台、房屋、产业等）",
+		"SyntaxString": "[栏位]"
 	},
 	{
 		"Command": "Use",
 		"TranslatedCommand": "Use",
-		"Description": "Uses the currently equipped item",
+		"Description": "使用当前装备的物品",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Inv",
 		"TranslatedCommand": "Inv",
-		"Description": "Shows the items in your inventory",
+		"Description": "显示你物品栏中的物品",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Inventory",
 		"TranslatedCommand": "Inventory",
-		"Description": "Shows the items in your inventory",
+		"Description": "显示你物品栏中的物品",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ItemStorage",
 		"TranslatedCommand": "ItemStorage",
-		"Description": "Shows the items stored in a container item",
+		"Description": "显示容器物品中存放的物品",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehTrunk",
 		"TranslatedCommand": "VehTrunk",
-		"Description": "Shows the items in a vehicle's trunk",
+		"Description": "显示载具后备箱中的物品",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehDash",
 		"TranslatedCommand": "VehDash",
-		"Description": "Shows the items in a vehicle's dash compartment (inside)",
+		"Description": "显示载具仪表台储物格（车内）中的物品",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "HouseItems",
 		"TranslatedCommand": "HouseItems",
-		"Description": "Shows the items in the house's storage",
+		"Description": "显示房屋储物处中的物品",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizStorage",
 		"TranslatedCommand": "BizStorage",
-		"Description": "Shows the items in the business's extra storage (not buyable)",
+		"Description": "显示产业额外仓库中的物品（不可购买）",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizFloor",
 		"TranslatedCommand": "BizFloor",
-		"Description": "Shows the items that can be bought from the business",
+		"Description": "显示可从该产业购买的物品",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BusinessStorage",
 		"TranslatedCommand": "BusinessStorage",
-		"Description": "Shows the items in the business's extra storage (not buyable)",
+		"Description": "显示产业额外仓库中的物品（不可购买）",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BusinessFloor",
 		"TranslatedCommand": "BusinessFloor",
-		"Description": "Shows the items that can be bought from the business",
+		"Description": "显示可从该产业购买的物品",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BuyList",
 		"TranslatedCommand": "BuyList",
-		"Description": "Shows the items that can be bought from the business",
+		"Description": "显示可从该产业购买的物品",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Power",
 		"TranslatedCommand": "Power",
-		"Description": "Turns on or off an item",
+		"Description": "开启或关闭物品",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Radio",
 		"TranslatedCommand": "Radio",
-		"Description": "Chat over a radio (Vehicle radio or item)",
+		"Description": "通过无线电聊天（载具无线电或物品）",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "R",
 		"TranslatedCommand": "R",
-		"Description": "Chat over a radio (Vehicle radio or item)",
+		"Description": "通过无线电聊天（载具无线电或物品）",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ItemTypes",
 		"TranslatedCommand": "ItemTypes",
-		"Description": "Shows a list of all item types",
+		"Description": "显示所有物品类型的列表",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "AddItemType",
 		"TranslatedCommand": "AddItemType",
-		"Description": "Adds a new item type",
-		"SyntaxString": "<name>"
+		"Description": "添加新的物品类型",
+		"SyntaxString": "<名称>"
 	},
 	{
 		"Command": "ItemTypeInfo",
 		"TranslatedCommand": "ItemTypeInfo",
-		"Description": "Shows information about a type of item",
-		"SyntaxString": "<item type name/id>"
+		"Description": "显示某种物品类型的信息",
+		"SyntaxString": "<物品类型名称/ID>"
 	},
 	{
 		"Command": "ItemTypeName",
 		"TranslatedCommand": "ItemTypeName",
-		"Description": "Sets an item type's use-type (what kind of action is performed when using it)",
-		"SyntaxString": "<item type> <new name>"
+		"Description": "设置物品类型的使用类型（使用时执行何种动作）",
+		"SyntaxString": "<物品类型> <新名称>"
 	},
 	{
 		"Command": "ItemTypeUseType",
 		"TranslatedCommand": "ItemTypeUseType",
-		"Description": "Sets an item type's use-type (what kind of action is performed when using it)",
-		"SyntaxString": "<item type> <use type>"
+		"Description": "设置物品类型的使用类型（使用时执行何种动作）",
+		"SyntaxString": "<物品类型> <使用类型>"
 	},
 	{
 		"Command": "ItemTypeUseID",
 		"TranslatedCommand": "ItemTypeUseID",
-		"Description": "Sets an item type's use-id. Used for needed numbers like weapon IDs or other item types",
-		"SyntaxString": "<item type> <use id>"
+		"Description": "设置物品类型的使用 ID。用于武器 ID 或其他物品类型等所需编号",
+		"SyntaxString": "<物品类型> <使用 ID>"
 	},
 	{
 		"Command": "ItemTypeUseValue",
 		"TranslatedCommand": "ItemTypeUseValue",
-		"Description": "Sets an item type's use-value (how much gets subtracted when using it)",
-		"SyntaxString": "<item type> <use value>"
+		"Description": "设置物品类型的使用值（每次使用时扣除的量）",
+		"SyntaxString": "<物品类型> <使用值>"
 	},
 	{
 		"Command": "ItemTypeUseVal",
 		"TranslatedCommand": "ItemTypeUseVal",
-		"Description": "Sets an item type's use-value (how much gets subtracted when using it)",
-		"SyntaxString": "<item type> <use value>"
+		"Description": "设置物品类型的使用值（每次使用时扣除的量）",
+		"SyntaxString": "<物品类型> <使用值>"
 	},
 	{
 		"Command": "ItemTypeOrderPrice",
 		"TranslatedCommand": "ItemTypeOrderPrice",
-		"Description": "Sets an item type's order price (base price when ordering for a business",
-		"SyntaxString": "<item type> <order price>"
+		"Description": "设置物品类型的订购价格（为产业订购时的基础价格）",
+		"SyntaxString": "<物品类型> <订购价格>"
 	},
 	{
 		"Command": "ItemTypeOrderValue",
 		"TranslatedCommand": "ItemTypeOrderValue",
-		"Description": "Sets an item type's default value when being ordered by a business",
-		"SyntaxString": "<item type> <default value>"
+		"Description": "设置物品类型被产业订购时的默认值",
+		"SyntaxString": "<物品类型> <默认值>"
 	},
 	{
 		"Command": "ItemTypeOrderVal",
 		"TranslatedCommand": "ItemTypeOrderVal",
-		"Description": "Sets an item type's default value when being ordered by a business",
-		"SyntaxString": "<item type> <default value>"
+		"Description": "设置物品类型被产业订购时的默认值",
+		"SyntaxString": "<物品类型> <默认值>"
 	},
 	{
 		"Command": "ItemTypeRiskMultiplier",
 		"TranslatedCommand": "ItemTypeRiskMultiplier",
-		"Description": "Sets an item type's risk multiplayer (higher value for more dangerous or rare illegal items)",
-		"SyntaxString": "<item type> <risk multiplier>"
+		"Description": "设置物品类型的风险倍率（越危险或越稀有的违禁物品数值越高）",
+		"SyntaxString": "<物品类型> <风险倍率>"
 	},
 	{
 		"Command": "ItemTypeRiskMult",
 		"TranslatedCommand": "ItemTypeRiskMult",
-		"Description": "Sets an item type's risk multiplayer (higher value for more dangerous or rare illegal items)",
-		"SyntaxString": "<item type> <risk multiplier>"
+		"Description": "设置物品类型的风险倍率（越危险或越稀有的违禁物品数值越高）",
+		"SyntaxString": "<物品类型> <风险倍率>"
 	},
 	{
 		"Command": "ItemTypeEnabled",
 		"TranslatedCommand": "ItemTypeEnabled",
-		"Description": "Toggles an item type on or off (if off, any items with that type can't be interacted with)",
-		"SyntaxString": "<item type>"
+		"Description": "开启或关闭物品类型（关闭后，该类型的所有物品都无法交互）",
+		"SyntaxString": "<物品类型>"
 	},
 	{
 		"Command": "ItemTypeDropType",
 		"TranslatedCommand": "ItemTypeDropType",
-		"Description": "Sets an item type's type of drop. When dropping the item, the server creates: none, object, pickup, or destroys the item",
-		"SyntaxString": "<item type> <object name/id>"
+		"Description": "设置物品类型的丢弃方式。丢弃物品时，服务器会创建：none、object、pickup，或销毁该物品",
+		"SyntaxString": "<物品类型> <物体名称/ID>"
 	},
 	{
 		"Command": "ItemTypeDropModel",
 		"TranslatedCommand": "ItemTypeDropModel",
-		"Description": "Sets the drop model for the object of an item type when dropped",
-		"SyntaxString": "<item type> <object name/id>"
+		"Description": "设置物品类型被丢弃时的物体模型",
+		"SyntaxString": "<物品类型> <物体名称/ID>"
 	},
 	{
 		"Command": "ItemTypeDropPosition",
 		"TranslatedCommand": "ItemTypeDropPosition",
-		"Description": "Sets the offset position for the object of an item type when dropped",
-		"SyntaxString": "<item type> [x] [y] [z]"
+		"Description": "设置物品类型被丢弃时物体的位置偏移",
+		"SyntaxString": "<物品类型> [x] [y] [z]"
 	},
 	{
 		"Command": "ItemTypeDropPos",
 		"TranslatedCommand": "ItemTypeDropPos",
-		"Description": "Sets the offset position for the object of an item type when dropped",
-		"SyntaxString": "<item type> [x] [y] [z]"
+		"Description": "设置物品类型被丢弃时物体的位置偏移",
+		"SyntaxString": "<物品类型> [x] [y] [z]"
 	},
 	{
 		"Command": "ItemTypeDropRotation",
 		"TranslatedCommand": "ItemTypeDropRotation",
-		"Description": "Sets the rotation for the object of an item type when dropped",
-		"SyntaxString": "<item type> [x] [y] [z]"
+		"Description": "设置物品类型被丢弃时物体的旋转",
+		"SyntaxString": "<物品类型> [x] [y] [z]"
 	},
 	{
 		"Command": "ItemTypeDropRot",
 		"TranslatedCommand": "ItemTypeDropRot",
-		"Description": "Sets the rotation for the object of an item type when dropped",
-		"SyntaxString": "<item type> [x] [y] [z]"
+		"Description": "设置物品类型被丢弃时物体的旋转",
+		"SyntaxString": "<物品类型> [x] [y] [z]"
 	},
 	{
 		"Command": "ItemTypeDropScale",
 		"TranslatedCommand": "ItemTypeDropScale",
-		"Description": "Sets the scale for the object of an item type when dropped",
-		"SyntaxString": "<item type> [x] [y] [z]"
+		"Description": "设置物品类型被丢弃时物体的缩放",
+		"SyntaxString": "<物品类型> [x] [y] [z]"
 	},
 	{
 		"Command": "ItemTypeDropFrontDistance",
 		"TranslatedCommand": "ItemTypeDropFrontDistance",
-		"Description": "Sets how far in front of a player an item type will be dropped",
-		"SyntaxString": "<item type> <distance>"
+		"Description": "设置物品类型被丢弃在玩家前方多远处",
+		"SyntaxString": "<物品类型> <距离>"
 	},
 	{
 		"Command": "ItemTypeDropFrontDist",
 		"TranslatedCommand": "ItemTypeDropFrontDist",
-		"Description": "Sets how far in front of a player an item type will be dropped",
-		"SyntaxString": "<item type> <distance>"
+		"Description": "设置物品类型被丢弃在玩家前方多远处",
+		"SyntaxString": "<物品类型> <距离>"
 	},
 	{
 		"Command": "ItemTypeMaxValue",
 		"TranslatedCommand": "ItemTypeMaxValue",
-		"Description": "Sets the maximum value an item type can have",
-		"SyntaxString": "<item type> <max value>"
+		"Description": "设置物品类型可拥有的最大值",
+		"SyntaxString": "<物品类型> <最大值>"
 	},
 	{
 		"Command": "ItemTypeMaxVal",
 		"TranslatedCommand": "ItemTypeMaxVal",
-		"Description": "Sets the maximum value an item type can have",
-		"SyntaxString": "<item type> <max value>"
+		"Description": "设置物品类型可拥有的最大值",
+		"SyntaxString": "<物品类型> <最大值>"
 	},
 	{
 		"Command": "ItemTypeMass",
 		"TranslatedCommand": "ItemTypeMass",
-		"Description": "Sets the item type's size",
-		"SyntaxString": "<item type> <mass>"
+		"Description": "设置物品类型的大小",
+		"SyntaxString": "<物品类型> <质量>"
 	},
 	{
 		"Command": "ItemTypeCapacity",
 		"TranslatedCommand": "ItemTypeCapacity",
-		"Description": "Sets an item type's capacity (how much it can hold)",
-		"SyntaxString": "<item type> <capacity>"
+		"Description": "设置物品类型的容量（可容纳多少）",
+		"SyntaxString": "<物品类型> <容量>"
 	},
 	{
 		"Command": "ItemTypeAnimUse",
 		"TranslatedCommand": "ItemTypeAnimUse",
-		"Description": "Sets which animation a player plays when using the item",
-		"SyntaxString": "<item type> <animation name/id>"
+		"Description": "设置玩家使用该物品时播放的动画",
+		"SyntaxString": "<物品类型> <动画名称/ID>"
 	},
 	{
 		"Command": "ItemTypeAnimSwitch",
 		"TranslatedCommand": "ItemTypeAnimSwitch",
-		"Description": "Sets which animation a player plays when switching to the item",
-		"SyntaxString": "<item type> <animation name/id>"
+		"Description": "设置玩家切换到该物品时播放的动画",
+		"SyntaxString": "<物品类型> <动画名称/ID>"
 	},
 	{
 		"Command": "ItemTypeAnimPut",
 		"TranslatedCommand": "ItemTypeAnimPut",
-		"Description": "Sets which animation a player plays when putting the item into something",
-		"SyntaxString": "<item type> <animation name/id>"
+		"Description": "设置玩家将该物品放入某处时播放的动画",
+		"SyntaxString": "<物品类型> <动画名称/ID>"
 	},
 	{
 		"Command": "ItemTypeAnimTake",
 		"TranslatedCommand": "ItemTypeAnimTake",
-		"Description": "Sets which animation a player plays when taking the item out of something",
-		"SyntaxString": "<item type> <animation name/id>"
+		"Description": "设置玩家从某处取出该物品时播放的动画",
+		"SyntaxString": "<物品类型> <动画名称/ID>"
 	},
 	{
 		"Command": "ItemTypeAnimDrop",
 		"TranslatedCommand": "ItemTypeAnimDrop",
-		"Description": "Sets which animation a player plays when dropping the item",
-		"SyntaxString": "<item type> <animation name/id>"
+		"Description": "设置玩家丢弃该物品时播放的动画",
+		"SyntaxString": "<物品类型> <动画名称/ID>"
 	},
 	{
 		"Command": "ItemTypeAnimPickup",
 		"TranslatedCommand": "ItemTypeAnimPickup",
-		"Description": "Sets which animation a player plays when picking up the item",
-		"SyntaxString": "<item type> <animation name/id>"
+		"Description": "设置玩家捡起该物品时播放的动画",
+		"SyntaxString": "<物品类型> <动画名称/ID>"
 	},
 	{
 		"Command": "ItemTypeTimeUse",
 		"TranslatedCommand": "ItemTypeTimeUse",
-		"Description": "Sets how much time to use the item",
-		"SyntaxString": "<item type> <animation name/id>"
+		"Description": "设置使用该物品所需的时间",
+		"SyntaxString": "<物品类型> <动画名称/ID>"
 	},
 	{
 		"Command": "ItemTypeTimeSwitch",
 		"TranslatedCommand": "ItemTypeTimeSwitch",
-		"Description": "Sets how much time to switch to the item",
-		"SyntaxString": "<item type> <animation name/id>"
+		"Description": "设置切换到该物品所需的时间",
+		"SyntaxString": "<物品类型> <动画名称/ID>"
 	},
 	{
 		"Command": "ItemTypeTimePut",
 		"TranslatedCommand": "ItemTypeTimePut",
-		"Description": "Sets how much time to put the item into something",
-		"SyntaxString": "<item type> <animation name/id>"
+		"Description": "设置将该物品放入某处所需的时间",
+		"SyntaxString": "<物品类型> <动画名称/ID>"
 	},
 	{
 		"Command": "ItemTypeTimeTake",
 		"TranslatedCommand": "ItemTypeTimeTake",
-		"Description": "Sets how much time to take the item out of something",
-		"SyntaxString": "<item type> <animation name/id>"
+		"Description": "设置从某处取出该物品所需的时间",
+		"SyntaxString": "<物品类型> <动画名称/ID>"
 	},
 	{
 		"Command": "ItemTypeTimeDrop",
 		"TranslatedCommand": "ItemTypeTimeDrop",
-		"Description": "Sets how much time to drop the item",
-		"SyntaxString": "<item type> <animation name/id>"
+		"Description": "设置丢弃该物品所需的时间",
+		"SyntaxString": "<物品类型> <动画名称/ID>"
 	},
 	{
 		"Command": "ItemTypeTimePickup",
 		"TranslatedCommand": "ItemTypeTimePickup",
-		"Description": "Sets how much time to pick up the item",
-		"SyntaxString": "<item type> <animation name/id>"
+		"Description": "设置捡起该物品所需的时间",
+		"SyntaxString": "<物品类型> <动画名称/ID>"
 	},
 	{
 		"Command": "ItemTypeAddIngredient",
 		"TranslatedCommand": "ItemTypeAddIngredient",
-		"Description": "Modifies the item type's recipe, adding a new ingredient required to craft the item",
-		"SyntaxString": "<item type> <ingredient item type name/id>"
+		"Description": "修改物品类型的配方，添加制作该物品所需的新材料",
+		"SyntaxString": "<物品类型> <材料物品类型名称/ID>"
 	},
 	{
 		"Command": "DelPlrItem",
 		"TranslatedCommand": "DelPlrItem",
-		"Description": "Removes an item by slot from a player's personal inventory",
-		"SyntaxString": "<player name/id> <item slot>"
+		"Description": "按栏位从玩家的个人物品栏中移除物品",
+		"SyntaxString": "<玩家名称/ID> <物品栏位>"
 	},
 	{
 		"Command": "DelPlrItems",
 		"TranslatedCommand": "DelPlrItems",
-		"Description": "Removes all items from a player's personal inventory",
-		"SyntaxString": "<player name/id>"
+		"Description": "移除玩家个人物品栏中的所有物品",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "TakeJob",
 		"TranslatedCommand": "TakeJob",
-		"Description": "Gives you the job",
+		"Description": "让你获得该职业",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "StartWork",
 		"TranslatedCommand": "StartWork",
-		"Description": "Start working at your job (use at a job location or near a job vehicle)",
+		"Description": "开始工作（在职业地点或职业载具附近使用）",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "StopWork",
 		"TranslatedCommand": "StopWork",
-		"Description": "Stop working at your job",
+		"Description": "停止工作",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "StartJob",
 		"TranslatedCommand": "StartJob",
-		"Description": "Start working at your job (use at a job location or near a job vehicle)",
+		"Description": "开始工作（在职业地点或职业载具附近使用）",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "StopJob",
 		"TranslatedCommand": "StopJob",
-		"Description": "Stop working at your job",
+		"Description": "停止工作",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "QuitJob",
 		"TranslatedCommand": "QuitJob",
-		"Description": "Leave your job and be unemployed",
+		"Description": "辞去你的职业，成为无业状态",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Uniform",
 		"TranslatedCommand": "Uniform",
-		"Description": "Use a job uniform",
-		"SyntaxString": "[uniform]"
+		"Description": "穿上职业制服",
+		"SyntaxString": "[制服]"
 	},
 	{
 		"Command": "Equip",
 		"TranslatedCommand": "Equip",
-		"Description": "Get equipment for your job",
-		"SyntaxString": "[equipment]"
+		"Description": "领取你的职业装备",
+		"SyntaxString": "[装备]"
 	},
 	{
 		"Command": "Jobs",
 		"TranslatedCommand": "Jobs",
-		"Description": "Shows a list of all jobs",
+		"Description": "显示所有职业的列表",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "JobList",
 		"TranslatedCommand": "JobList",
-		"Description": "Shows a list of all jobs",
+		"Description": "显示所有职业的列表",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Department",
 		"TranslatedCommand": "Department",
-		"Description": "Communicate with all emergency services (radio must be on and able to transmit)",
-		"SyntaxString": "<message>"
+		"Description": "与所有紧急服务部门通讯（无线电必须开启且能够发送）",
+		"SyntaxString": "<消息>"
 	},
 	{
 		"Command": "D",
 		"TranslatedCommand": "D",
-		"Description": "Communicate with all emergency services (radio must be on and able to transmit)",
-		"SyntaxString": "<message>"
+		"Description": "与所有紧急服务部门通讯（无线电必须开启且能够发送）",
+		"SyntaxString": "<消息>"
 	},
 	{
 		"Command": "Fine",
 		"TranslatedCommand": "Fine",
-		"Description": "Searches a person",
+		"Description": "搜查一个人",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "StartRoute",
 		"TranslatedCommand": "StartRoute",
-		"Description": "Starts a job route. A vehicle might be required.",
+		"Description": "开始一条工作路线。可能需要载具。",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "StopRoute",
 		"TranslatedCommand": "StopRoute",
-		"Description": "Stops a job route.",
+		"Description": "停止工作路线。",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "AddJob",
 		"TranslatedCommand": "AddJob",
-		"Description": "Creates a new job",
-		"SyntaxString": "<name>"
+		"Description": "创建新职业",
+		"SyntaxString": "<名称>"
 	},
 	{
 		"Command": "AddJobLoc",
 		"TranslatedCommand": "AddJobLoc",
-		"Description": "Creates a new job location",
-		"SyntaxString": "<job name/id>"
+		"Description": "创建新的职业地点",
+		"SyntaxString": "<职业名称/ID>"
 	},
 	{
 		"Command": "AddJobLocation",
 		"TranslatedCommand": "AddJobLocation",
-		"Description": "Creates a new job location",
-		"SyntaxString": "<job name/id>"
+		"Description": "创建新的职业地点",
+		"SyntaxString": "<职业名称/ID>"
 	},
 	{
 		"Command": "AddJobuniform",
 		"TranslatedCommand": "AddJobuniform",
-		"Description": "Creates a new job uniform",
-		"SyntaxString": "<job name/id> <skin name/id>"
+		"Description": "创建新的职业制服",
+		"SyntaxString": "<职业名称/ID> <皮肤名称/ID>"
 	},
 	{
 		"Command": "DelJobLoc",
 		"TranslatedCommand": "DelJobLoc",
-		"Description": "Deletes a job location",
+		"Description": "删除职业地点",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "DelJobLocation",
 		"TranslatedCommand": "DelJobLocation",
-		"Description": "Deletes a job location",
+		"Description": "删除职业地点",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "DelJobUniform",
 		"TranslatedCommand": "DelJobUniform",
-		"Description": "Deletes a job uniform",
-		"SyntaxString": "<job name/id> <skin name/id>"
+		"Description": "删除职业制服",
+		"SyntaxString": "<职业名称/ID> <皮肤名称/ID>"
 	},
 	{
 		"Command": "AddJobRoute",
 		"TranslatedCommand": "AddJobRoute",
-		"Description": "Creates a new job route",
-		"SyntaxString": "<name>"
+		"Description": "创建新的工作路线",
+		"SyntaxString": "<名称>"
 	},
 	{
 		"Command": "AddJobRouteLoc",
 		"TranslatedCommand": "AddJobRouteLoc",
-		"Description": "Creates a new location on a job route",
-		"SyntaxString": "<name>"
+		"Description": "在工作路线上创建新地点",
+		"SyntaxString": "<名称>"
 	},
 	{
 		"Command": "AddJobRouteLocation",
 		"TranslatedCommand": "AddJobRouteLocation",
-		"Description": "Creates a new location on a job route",
-		"SyntaxString": "<name>"
+		"Description": "在工作路线上创建新地点",
+		"SyntaxString": "<名称>"
 	},
 	{
 		"Command": "DelJobRoute",
 		"TranslatedCommand": "DelJobRoute",
-		"Description": "Deletes a job route",
+		"Description": "删除工作路线",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "DelJobRouteLoc",
 		"TranslatedCommand": "DelJobRouteLoc",
-		"Description": "Deletes a location on a job route",
+		"Description": "删除工作路线上的地点",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "DelJobRouteLocation",
 		"TranslatedCommand": "DelJobRouteLocation",
-		"Description": "Deletes a location on a job route",
+		"Description": "删除工作路线上的地点",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "AddJobEquip",
 		"TranslatedCommand": "AddJobEquip",
-		"Description": "Creates a new job equipment loadout",
-		"SyntaxString": "<name>"
+		"Description": "创建新的职业装备配置",
+		"SyntaxString": "<名称>"
 	},
 	{
 		"Command": "DelJobEquip",
 		"TranslatedCommand": "DelJobEquip",
-		"Description": "Deletes a job equipment loadout",
-		"SyntaxString": "<name>"
+		"Description": "删除职业装备配置",
+		"SyntaxString": "<名称>"
 	},
 	{
 		"Command": "AddJobEquipItem",
 		"TranslatedCommand": "AddJobEquipItem",
-		"Description": "Adds an item to a job equipment loadout",
-		"SyntaxString": "<item name>"
+		"Description": "向职业装备配置中添加物品",
+		"SyntaxString": "<物品名称>"
 	},
 	{
 		"Command": "DelJobEquipItem",
 		"TranslatedCommand": "DelJobEquipItem",
-		"Description": "Removes an item from a job equipment loadout",
-		"SyntaxString": "<item slot>"
+		"Description": "从职业装备配置中移除物品",
+		"SyntaxString": "<物品栏位>"
 	},
 	{
 		"Command": "JobUniformName",
 		"TranslatedCommand": "JobUniformName",
-		"Description": "Sets a job uniform's name",
-		"SyntaxString": "<uniform id> <name>"
+		"Description": "设置职业制服的名称",
+		"SyntaxString": "<制服 ID> <名称>"
 	},
 	{
 		"Command": "JobUniformRank",
 		"TranslatedCommand": "JobUniformRank",
-		"Description": "Sets the minimum rank that can use the job uniform",
-		"SyntaxString": "<uniform id> <rank level>"
+		"Description": "设置可使用该职业制服的最低等级",
+		"SyntaxString": "<制服 ID> <等级级别>"
 	},
 	{
 		"Command": "JobColour",
 		"TranslatedCommand": "JobColour",
-		"Description": "Sets a job's colour (for coloured names in chat and player list)",
-		"SyntaxString": "<job id/name> <red> <green> <blue>"
+		"Description": "设置职业的颜色（用于聊天和玩家列表中的彩色名称）",
+		"SyntaxString": "<职业 ID/名称> <红> <绿> <蓝>"
 	},
 	{
 		"Command": "JobName",
 		"TranslatedCommand": "JobName",
-		"Description": "Sets a job's name",
-		"SyntaxString": "<new name>"
+		"Description": "设置职业的名称",
+		"SyntaxString": "<新名称>"
 	},
 	{
 		"Command": "JobBlip",
 		"TranslatedCommand": "JobBlip",
-		"Description": "Sets a job's map icon",
-		"SyntaxString": "<job id/name> <blip id/name>"
+		"Description": "设置职业的地图图标",
+		"SyntaxString": "<职业 ID/名称> <地图图标 ID/名称>"
 	},
 	{
 		"Command": "JobPickup",
 		"TranslatedCommand": "JobPickup",
-		"Description": "Sets the type of world icon for a job",
-		"SyntaxString": "<job id/name> <pickup id/name>"
+		"Description": "设置职业的世界图标类型",
+		"SyntaxString": "<职业 ID/名称> <拾取点 ID/名称>"
 	},
 	{
 		"Command": "JobWL",
 		"TranslatedCommand": "JobWL",
-		"Description": "Sets whether a job is whitelisted or not. Only players on the whitelist can use the job.",
-		"SyntaxString": "[job name/id]"
+		"Description": "设置职业是否启用白名单。只有白名单上的玩家可以使用该职业。",
+		"SyntaxString": "[职业名称/ID]"
 	},
 	{
 		"Command": "JobWhiteList",
 		"TranslatedCommand": "JobWhiteList",
-		"Description": "Sets whether a job is whitelisted or not. Only players on the whitelist can use the job.",
-		"SyntaxString": "[job name/id]"
+		"Description": "设置职业是否启用白名单。只有白名单上的玩家可以使用该职业。",
+		"SyntaxString": "[职业名称/ID]"
 	},
 	{
 		"Command": "JobBlackList",
 		"TranslatedCommand": "JobBlackList",
-		"Description": "Sets whether a job is blacklisted or not. Players on the blacklist can't use the job.",
-		"SyntaxString": "[job name/id]"
+		"Description": "设置职业是否启用黑名单。黑名单上的玩家无法使用该职业。",
+		"SyntaxString": "[职业名称/ID]"
 	},
 	{
 		"Command": "JobBL",
 		"TranslatedCommand": "JobBL",
-		"Description": "Sets whether a job is blacklisted or not. Players on the blacklist can't use the job.",
-		"SyntaxString": "[job name/id]"
+		"Description": "设置职业是否启用黑名单。黑名单上的玩家无法使用该职业。",
+		"SyntaxString": "[职业名称/ID]"
 	},
 	{
 		"Command": "JobEnabled",
 		"TranslatedCommand": "JobEnabled",
-		"Description": "Sets whether a job is enabled or not. If disabled, no players can use the job.",
-		"SyntaxString": "[job name/id]"
+		"Description": "设置职业是否启用。禁用后，任何玩家都无法使用该职业。",
+		"SyntaxString": "[职业名称/ID]"
 	},
 	{
 		"Command": "JobAddPlayerWL",
 		"TranslatedCommand": "JobAddPlayerWL",
-		"Description": "Adds a player to a job's whitelist",
-		"SyntaxString": "<player name/id> [job id]"
+		"Description": "将玩家添加到职业白名单",
+		"SyntaxString": "<玩家名称/ID> [职业 ID]"
 	},
 	{
 		"Command": "JobAddPlayerBL",
 		"TranslatedCommand": "JobAddPlayerBL",
-		"Description": "Adds a player to a job's blacklist",
-		"SyntaxString": "<player name/id> [job id]"
+		"Description": "将玩家添加到职业黑名单",
+		"SyntaxString": "<玩家名称/ID> [职业 ID]"
 	},
 	{
 		"Command": "JobDelPlayerBL",
 		"TranslatedCommand": "JobDelPlayerBL",
-		"Description": "Removes a player from a job's blacklist",
-		"SyntaxString": "<player name/id> [job id]"
+		"Description": "将玩家从职业黑名单中移除",
+		"SyntaxString": "<玩家名称/ID> [职业 ID]"
 	},
 	{
 		"Command": "JobDelPlayerWL",
 		"TranslatedCommand": "JobDelPlayerWL",
-		"Description": "Removes a player from a job's whitelist",
-		"SyntaxString": "<player name/id> [job id]"
+		"Description": "将玩家从职业白名单中移除",
+		"SyntaxString": "<玩家名称/ID> [职业 ID]"
 	},
 	{
 		"Command": "JobAddPlrWL",
 		"TranslatedCommand": "JobAddPlrWL",
-		"Description": "Adds a player to a job's whitelist",
-		"SyntaxString": "<player name/id> [job id]"
+		"Description": "将玩家添加到职业白名单",
+		"SyntaxString": "<玩家名称/ID> [职业 ID]"
 	},
 	{
 		"Command": "JobAddPlayerBL",
 		"TranslatedCommand": "JobAddPlayerBL",
-		"Description": "Adds a player to a job's blacklist",
-		"SyntaxString": "<player name/id> [job id]"
+		"Description": "将玩家添加到职业黑名单",
+		"SyntaxString": "<玩家名称/ID> [职业 ID]"
 	},
 	{
 		"Command": "JobDelPlrBL",
 		"TranslatedCommand": "JobDelPlrBL",
-		"Description": "Removes a player from a job's blacklist",
-		"SyntaxString": "<player name/id> [job id]"
+		"Description": "将玩家从职业黑名单中移除",
+		"SyntaxString": "<玩家名称/ID> [职业 ID]"
 	},
 	{
 		"Command": "JobDelPlrWL",
 		"TranslatedCommand": "JobDelPlrWL",
-		"Description": "Removes a player from a job's whitelist",
-		"SyntaxString": "<player name/id> [job id]"
+		"Description": "将玩家从职业白名单中移除",
+		"SyntaxString": "<玩家名称/ID> [职业 ID]"
 	},
 	{
 		"Command": "JobReloadAll",
 		"TranslatedCommand": "JobReloadAll",
-		"Description": "Reloads all jobs",
+		"Description": "重新加载所有职业",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "JobInfo",
 		"TranslatedCommand": "JobInfo",
-		"Description": "Get info for nearest or specified job",
+		"Description": "获取最近或指定职业的信息",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "JobLocInfo",
 		"TranslatedCommand": "JobLocInfo",
-		"Description": "Get info for nearest or specified job location",
+		"Description": "获取最近或指定职业地点的信息",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "JobLocHidden",
 		"TranslatedCommand": "JobLocHidden",
-		"Description": "Sets whether a job location is hidden or not",
+		"Description": "设置职业地点是否隐藏",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "JobRoutes",
 		"TranslatedCommand": "JobRoutes",
-		"Description": "Shows a list of job routes for the nearest job location",
+		"Description": "显示最近职业地点的工作路线列表",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "JobRouteInfo",
 		"TranslatedCommand": "JobRouteInfo",
-		"Description": "Shows info about a job route",
+		"Description": "显示工作路线的信息",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "JobRoutePay",
 		"TranslatedCommand": "JobRoutePay",
-		"Description": "Sets how much a job route pays",
-		"SyntaxString": "<amount>"
+		"Description": "设置工作路线的报酬",
+		"SyntaxString": "<金额>"
 	},
 	{
 		"Command": "JobRankPublic",
 		"TranslatedCommand": "JobRankPublic",
-		"Description": "Toggles whether a job rank is available to public",
-		"SyntaxString": "<rank name/id>"
+		"Description": "切换职业等级是否对公众开放",
+		"SyntaxString": "<等级名称/ID>"
 	},
 	{
 		"Command": "JobRankFlags",
 		"TranslatedCommand": "JobRankFlags",
-		"Description": "Shows or sets a job rank's Flags",
-		"SyntaxString": "<rank name/id> [flag name/id]"
+		"Description": "显示或设置职业等级的标志",
+		"SyntaxString": "<等级名称/ID> [标志名称/ID]"
 	},
 	{
 		"Command": "JobRankPay",
 		"TranslatedCommand": "JobRankPay",
-		"Description": "Sets a job rank's wage",
-		"SyntaxString": "<rank name/id> <amount per payday>"
+		"Description": "设置职业等级的工资",
+		"SyntaxString": "<等级名称/ID> <每次发薪金额>"
 	},
 	{
 		"Command": "JobRankName",
 		"TranslatedCommand": "JobRankName",
-		"Description": "Sets a job rank's name",
-		"SyntaxString": "<rank name/id> <new name>"
+		"Description": "设置职业等级的名称",
+		"SyntaxString": "<等级名称/ID> <新名称>"
 	},
 	{
 		"Command": "JobRankLevel",
 		"TranslatedCommand": "JobRankLevel",
-		"Description": "Sets a job rank's level",
-		"SyntaxString": "<rank name/id> <level number>"
+		"Description": "设置职业等级的级别",
+		"SyntaxString": "<等级名称/ID> <级别数字>"
 	},
 	{
 		"Command": "JobRankRoutesForPromotion",
 		"TranslatedCommand": "JobRankRoutesForPromotion",
-		"Description": "Sets how many job routes need to be completed for a player to rank up.",
-		"SyntaxString": "<rank name/id> <amount of routes>"
+		"Description": "设置玩家升级所需完成的工作路线数量。",
+		"SyntaxString": "<等级名称/ID> <路线数量>"
 	},
 	{
 		"Command": "JobRankRoutePay",
 		"TranslatedCommand": "JobRankRoutePay",
-		"Description": "Sets the multiplier for route pay for a job Rank",
-		"SyntaxString": "<rank name/id> <pay multiplier>"
+		"Description": "设置职业等级的路线报酬倍率",
+		"SyntaxString": "<等级名称/ID> <报酬倍率>"
 	},
 	{
 		"Command": "AddJobRank",
 		"TranslatedCommand": "AddJobRank",
-		"Description": "Creates a job Rank",
-		"SyntaxString": "<level> <name>"
+		"Description": "创建职业等级",
+		"SyntaxString": "<级别> <名称>"
 	},
 	{
 		"Command": "DelJobRank",
 		"TranslatedCommand": "DelJobRank",
-		"Description": "Removes a job Rank",
-		"SyntaxString": "<name>"
+		"Description": "移除职业等级",
+		"SyntaxString": "<名称>"
 	},
 	{
 		"Command": "JobRank",
 		"TranslatedCommand": "JobRank",
-		"Description": "Sets a player's job Rank",
-		"SyntaxString": "<player name/id> <rank name/id>"
+		"Description": "设置玩家的职业等级",
+		"SyntaxString": "<玩家名称/ID> <等级名称/ID>"
 	},
 	{
 		"Command": "JobSetRank",
 		"TranslatedCommand": "JobSetRank",
-		"Description": "Sets a player's job Rank",
-		"SyntaxString": "<player name/id> <rank name/id>"
+		"Description": "设置玩家的职业等级",
+		"SyntaxString": "<玩家名称/ID> <等级名称/ID>"
 	},
 	{
 		"Command": "JobInvite",
 		"TranslatedCommand": "JobInvite",
-		"Description": "Invites a player to a job",
-		"SyntaxString": "<player name/id>"
+		"Description": "邀请玩家加入职业",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "JobHire",
 		"TranslatedCommand": "JobHire",
-		"Description": "Invites a player to a job",
-		"SyntaxString": "<player name/id>"
+		"Description": "邀请玩家加入职业",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "JobUninvite",
 		"TranslatedCommand": "JobUninvite",
-		"Description": "Removes a player from their job",
-		"SyntaxString": "<player name/id>"
+		"Description": "将玩家从其职业中移除",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "JobFire",
 		"TranslatedCommand": "JobFire",
-		"Description": "Removes a player from their job",
-		"SyntaxString": "<player name/id>"
+		"Description": "将玩家从其职业中移除",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "JobRanks",
 		"TranslatedCommand": "JobRanks",
-		"Description": "Shows a list of all ranks in your job",
+		"Description": "显示你职业中所有等级的列表",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "JobMembers",
 		"TranslatedCommand": "JobMembers",
-		"Description": "Shows a list of all members with your job",
+		"Description": "显示与你同职业的所有成员列表",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "JobRouteLocAttach",
 		"TranslatedCommand": "JobRouteLocAttach",
-		"Description": "Attaches a job route location to another so they start at the same time",
-		"SyntaxString": "<job route location name/id> <job route location name/id>"
+		"Description": "将一个工作路线地点关联到另一个，使它们同时开始",
+		"SyntaxString": "<工作路线地点名称/ID> <工作路线地点名称/ID>"
 	},
 	{
 		"Command": "JobRouteLocNexttype",
 		"TranslatedCommand": "JobRouteLocNexttype",
-		"Description": "Sets the location type for the next job route location",
-		"SyntaxString": "<type name/id>"
+		"Description": "设置下一个工作路线地点的地点类型",
+		"SyntaxString": "<类型名称/ID>"
 	},
 	{
 		"Command": "JobRouteVehColours",
 		"TranslatedCommand": "JobRouteVehColours",
-		"Description": "Sets the colours for a job route's vehicle",
-		"SyntaxString": "<colour 1> <colour 2> [colour 3] [colour 4]"
+		"Description": "设置工作路线载具的颜色",
+		"SyntaxString": "<颜色 1> <颜色 2> [颜色 3] [颜色 4]"
 	},
 	{
 		"Command": "BindKey",
 		"TranslatedCommand": "BindKey",
-		"Description": "Binds a key to a command and optional parameters",
-		"SyntaxString": "<key id/name> <command> [params]"
+		"Description": "将按键绑定到命令及可选参数",
+		"SyntaxString": "<按键 ID/名称> <命令> [参数]"
 	},
 	{
 		"Command": "UnbindKey",
 		"TranslatedCommand": "UnbindKey",
-		"Description": "Removes an existing keybind from your account",
-		"SyntaxString": "<key id/name>"
+		"Description": "从你的账户中移除现有的按键绑定",
+		"SyntaxString": "<按键 ID/名称>"
 	},
 	{
 		"Command": "KeyBinds",
 		"TranslatedCommand": "KeyBinds",
-		"Description": "Shows a list of all your current keybinds",
+		"Description": "显示你当前所有按键绑定的列表",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Lang",
 		"TranslatedCommand": "Lang",
-		"Description": "Sets your language",
-		"SyntaxString": "<language name>"
+		"Description": "设置你的语言",
+		"SyntaxString": "<语言名称>"
 	},
 	{
 		"Command": "Language",
 		"TranslatedCommand": "Language",
-		"Description": "Sets your language",
-		"SyntaxString": "<language name>"
+		"Description": "设置你的语言",
+		"SyntaxString": "<语言名称>"
 	},
 	{
 		"Command": "Locale",
 		"TranslatedCommand": "Locale",
-		"Description": "Sets your language",
-		"SyntaxString": "<language name>"
+		"Description": "设置你的语言",
+		"SyntaxString": "<语言名称>"
 	},
 	{
 		"Command": "SetLang",
 		"TranslatedCommand": "SetLang",
-		"Description": "Sets your language",
-		"SyntaxString": "<language name>"
+		"Description": "设置你的语言",
+		"SyntaxString": "<语言名称>"
 	},
 	{
 		"Command": "Locales",
 		"TranslatedCommand": "Locales",
-		"Description": "Shows a list of available languages",
+		"Description": "显示可用语言的列表",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Languages",
 		"TranslatedCommand": "Languages",
-		"Description": "Shows a list of available languages",
+		"Description": "显示可用语言的列表",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "AddLoc",
 		"TranslatedCommand": "AddLoc",
-		"Description": "Creates a location",
-		"SyntaxString": "<location type> <distance> <name>"
+		"Description": "创建一个地点",
+		"SyntaxString": "<地点类型> <距离> <名称>"
 	},
 	{
 		"Command": "DelLoc",
 		"TranslatedCommand": "DelLoc",
-		"Description": "Deletes a location",
-		"SyntaxString": "<location name>"
+		"Description": "删除一个地点",
+		"SyntaxString": "<地点名称>"
 	},
 	{
 		"Command": "AddLocation",
 		"TranslatedCommand": "AddLocation",
-		"Description": "Creates a location",
-		"SyntaxString": "<location type> <distance> <name>"
+		"Description": "创建一个地点",
+		"SyntaxString": "<地点类型> <距离> <名称>"
 	},
 	{
 		"Command": "DelLocation",
 		"TranslatedCommand": "DelLocation",
-		"Description": "Deletes a location",
-		"SyntaxString": "<location name>"
+		"Description": "删除一个地点",
+		"SyntaxString": "<地点名称>"
 	},
 	{
 		"Command": "LocJob",
 		"TranslatedCommand": "LocJob",
-		"Description": "Sets a location's owner to a job",
-		"SyntaxString": "<location name/id> <job name/id>"
+		"Description": "将地点的所有者设为某个职业",
+		"SyntaxString": "<地点名称/ID> <职业名称/ID>"
 	},
 	{
 		"Command": "LocClan",
 		"TranslatedCommand": "LocClan",
-		"Description": "Sets a location's owner to a clan",
-		"SyntaxString": "<location name/id> <clan name/id>"
+		"Description": "将地点的所有者设为某个帮派",
+		"SyntaxString": "<地点名称/ID> <帮派名称/ID>"
 	},
 	{
 		"Command": "LocBiz",
 		"TranslatedCommand": "LocBiz",
-		"Description": "Sets a location's owner to a business",
-		"SyntaxString": "<location name/id> <business name/id>"
+		"Description": "将地点的所有者设为某个产业",
+		"SyntaxString": "<地点名称/ID> <产业名称/ID>"
 	},
 	{
 		"Command": "LocHouse",
 		"TranslatedCommand": "LocHouse",
-		"Description": "Sets a location's owner to a house",
-		"SyntaxString": "<location name/id> <house name/id>"
+		"Description": "将地点的所有者设为某栋房屋",
+		"SyntaxString": "<地点名称/ID> <房屋名称/ID>"
 	},
 	{
 		"Command": "LocPlr",
 		"TranslatedCommand": "LocPlr",
-		"Description": "Sets a location's owner to a player (character)",
-		"SyntaxString": "<location name/id> <player name/id>"
+		"Description": "将地点的所有者设为某个玩家（角色）",
+		"SyntaxString": "<地点名称/ID> <玩家名称/ID>"
 	},
 	{
 		"Command": "LocInfo",
 		"TranslatedCommand": "LocInfo",
-		"Description": "Shows information about a location",
-		"SyntaxString": "<location name/id>"
+		"Description": "显示地点的信息",
+		"SyntaxString": "<地点名称/ID>"
 	},
 	{
 		"Command": "NearLoc",
 		"TranslatedCommand": "NearLoc",
-		"Description": "Shows locations within specified distance of your position",
-		"SyntaxString": "[distance]"
+		"Description": "显示你所在位置指定距离内的地点",
+		"SyntaxString": "[距离]"
 	},
 	{
 		"Command": "LocDistance",
 		"TranslatedCommand": "LocDistance",
-		"Description": "Sets a location's usable distance",
-		"SyntaxString": "<location name/id> [distance]"
+		"Description": "设置地点的可用距离",
+		"SyntaxString": "<地点名称/ID> [距离]"
 	},
 	{
 		"Command": "LocIconDistance",
 		"TranslatedCommand": "LocIconDistance",
-		"Description": "Sets a location's icon render distance",
-		"SyntaxString": "<location name/id> [icon distance]"
+		"Description": "设置地点图标的渲染距离",
+		"SyntaxString": "<地点名称/ID> [图标距离]"
 	},
 	{
 		"Command": "LocLabelDistance",
 		"TranslatedCommand": "LocLabelDistance",
-		"Description": "Sets a location's label render distance",
-		"SyntaxString": "<location name/id> [label distance]"
+		"Description": "设置地点标签的渲染距离",
+		"SyntaxString": "<地点名称/ID> [标签距离]"
 	},
 	{
 		"Command": "LocDetail",
 		"TranslatedCommand": "LocDetail",
-		"Description": "Sets a location's detail value",
-		"SyntaxString": "<location name/id> <detail/message> (use 'none' without quotes to remove)"
+		"Description": "设置地点的详情值",
+		"SyntaxString": "<地点名称/ID> <详情/消息> (输入不带引号的 'none' 以移除)"
 	},
 	{
 		"Command": "LocTitle",
 		"TranslatedCommand": "LocTitle",
-		"Description": "Sets a location's label title",
-		"SyntaxString": "<location name/id> <title> (use 'none' without quotes to remove)"
+		"Description": "设置地点的标签标题",
+		"SyntaxString": "<地点名称/ID> <标题> (输入不带引号的 'none' 以移除)"
+	},
+	{
+		"Command": "LocEventLimit",
+		"TranslatedCommand": "LocEventLimit",
+		"Description": "设置从活动地点发起的玩家活动 (/EventHost) 可同时进行的数量",
+		"SyntaxString": "<地点名称/ID> <数量> (0 表示无限制)"
+	},
+	{
+		"Command": "LocEventTask",
+		"TranslatedCommand": "LocEventTask",
+		"Description": "切换玩家是否从你所在的活动地点发起任务 (/EventHost)，而不是从距离其第一步最近的活动地点发起",
+		"SyntaxString": "<任务名称/ID>"
 	},
 	{
 		"Command": "Pos",
 		"TranslatedCommand": "Pos",
-		"Description": "Shows your current coordinates",
+		"Description": "显示你当前的坐标",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Idea",
 		"TranslatedCommand": "Idea",
-		"Description": "Sends an suggestion/idea to the developers",
-		"SyntaxString": "<message>"
+		"Description": "向开发者发送建议/想法",
+		"SyntaxString": "<消息>"
 	},
 	{
 		"Command": "Bug",
 		"TranslatedCommand": "Bug",
-		"Description": "Submits a bug report",
-		"SyntaxString": "<message>"
+		"Description": "提交错误报告",
+		"SyntaxString": "<消息>"
 	},
 	{
 		"Command": "Enter",
 		"TranslatedCommand": "Enter",
-		"Description": "Enters or exists a house/business",
+		"Description": "进入或离开房屋/产业",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Exit",
 		"TranslatedCommand": "Exit",
-		"Description": "Enters or exists a house/business",
+		"Description": "进入或离开房屋/产业",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Cursor",
 		"TranslatedCommand": "Cursor",
-		"Description": "Toggles cursor visibility",
+		"Description": "切换光标可见性",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "MouseCam",
 		"TranslatedCommand": "MouseCam",
-		"Description": "Toggles vehicle mouse camera for games that don't have it",
+		"Description": "为没有该功能的游戏切换载具鼠标视角",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Yes",
 		"TranslatedCommand": "Yes",
-		"Description": "Answers a prompt with YES",
+		"Description": "以“是”回答提示",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "No",
 		"TranslatedCommand": "No",
-		"Description": "Answers a prompt with NO",
+		"Description": "以“否”回答提示",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Admins",
 		"TranslatedCommand": "Admins",
-		"Description": "Shows a list of online admins",
+		"Description": "显示在线管理员的列表",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Stuck",
 		"TranslatedCommand": "Stuck",
-		"Description": "Fixes your position and virtual world if bugged",
+		"Description": "在出现异常时修复你的位置和虚拟世界",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "GPS",
 		"TranslatedCommand": "GPS",
-		"Description": "Shows you locations for special places or where to buy items",
-		"SyntaxString": "<name>"
+		"Description": "显示特殊地点或购买物品的位置",
+		"SyntaxString": "<名称>"
 	},
 	{
 		"Command": "Speak",
 		"TranslatedCommand": "Speak",
-		"Description": "Makes your ped say something in their game voice (IV only)",
-		"SyntaxString": "<speech name>"
+		"Description": "让你的角色用游戏语音说话（仅限 IV）",
+		"SyntaxString": "<语音名称>"
 	},
 	{
 		"Command": "Lock",
 		"TranslatedCommand": "Lock",
-		"Description": "Locks and unlocks your vehicle, house, or business",
+		"Description": "锁上或解锁你的载具、房屋或产业",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Locks",
 		"TranslatedCommand": "Locks",
-		"Description": "Locks and unlocks your vehicle, house, or business",
+		"Description": "锁上或解锁你的载具、房屋或产业",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "DoorLock",
 		"TranslatedCommand": "DoorLock",
-		"Description": "Locks and unlocks your vehicle, house, or business",
+		"Description": "锁上或解锁你的载具、房屋或产业",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "LockDoor",
 		"TranslatedCommand": "LockDoor",
-		"Description": "Locks and unlocks your vehicle, house, or business",
+		"Description": "锁上或解锁你的载具、房屋或产业",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Lights",
 		"TranslatedCommand": "Lights",
-		"Description": "Turns on and off the lights for your vehicle, house, or business",
+		"Description": "开关你的载具、房屋或产业的灯光",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Light",
 		"TranslatedCommand": "Light",
-		"Description": "Turns on and off the lights for your vehicle, house, or business",
+		"Description": "开关你的载具、房屋或产业的灯光",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Kill",
 		"TranslatedCommand": "Kill",
-		"Description": "Kills yourself",
+		"Description": "自杀",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Suicide",
 		"TranslatedCommand": "Suicide",
-		"Description": "Kills yourself",
+		"Description": "自杀",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Scoreboard",
 		"TranslatedCommand": "Scoreboard",
-		"Description": "Shows the scoreboard (key press only)",
+		"Description": "显示计分板（仅限按键）",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Map",
 		"TranslatedCommand": "Map",
-		"Description": "Shows the map (key press only)",
+		"Description": "显示地图（仅限按键）",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Locate",
 		"TranslatedCommand": "Locate",
-		"Description": "Shows the distance and direction of another player",
-		"SyntaxString": "<player name/id>"
+		"Description": "显示另一名玩家的距离和方向",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "Pay",
 		"TranslatedCommand": "Pay",
-		"Description": "Gives a player some of your money",
-		"SyntaxString": "<player name/id> <amount>"
+		"Description": "给玩家一些你的钱",
+		"SyntaxString": "<玩家名称/ID> <金额>"
 	},
 	{
 		"Command": "Detain",
 		"TranslatedCommand": "Detain",
-		"Description": "Puts a handcuffed person in the back of your police vehicle",
+		"Description": "将戴手铐的人押入你的警车后座",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Drag",
 		"TranslatedCommand": "Drag",
-		"Description": "Drags a handcuffed person around",
+		"Description": "拖拽一名戴手铐的人",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Search",
 		"TranslatedCommand": "Search",
-		"Description": "Searches a person",
+		"Description": "搜查一个人",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "AFK",
 		"TranslatedCommand": "AFK",
-		"Description": "Sets your AFK status",
+		"Description": "设置你的 AFK（暂离）状态",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BRB",
 		"TranslatedCommand": "BRB",
-		"Description": "Sets your AFK status",
+		"Description": "设置你的 AFK（暂离）状态",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Away",
 		"TranslatedCommand": "Away",
-		"Description": "Sets your AFK status",
+		"Description": "设置你的 AFK（暂离）状态",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Faggio",
 		"TranslatedCommand": "Faggio",
-		"Description": "Creates a single use faggio rental",
+		"Description": "创建一次性的 Faggio 租赁",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Buy",
 		"TranslatedCommand": "Buy",
-		"Description": "Buys an item from a business or NPC",
-		"SyntaxString": "<slot id>"
+		"Description": "从产业或 NPC 处购买物品",
+		"SyntaxString": "<栏位 ID>"
 	},
 	{
 		"Command": "Stats",
 		"TranslatedCommand": "Stats",
-		"Description": "Shows basic info on your account and current character",
+		"Description": "显示你的账户和当前角色的基本信息",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "RobBiz",
 		"TranslatedCommand": "RobBiz",
-		"Description": "Robs a business",
+		"Description": "抢劫一个产业",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Arrest",
 		"TranslatedCommand": "Arrest",
-		"Description": "Puts a player in jail",
-		"SyntaxString": "<time in minutes>"
+		"Description": "将玩家关进监狱",
+		"SyntaxString": "<时间（分钟）>"
 	},
 	{
 		"Command": "Jail",
 		"TranslatedCommand": "Jail",
-		"Description": "Puts a player in jail",
-		"SyntaxString": "<time in minutes>"
+		"Description": "将玩家关进监狱",
+		"SyntaxString": "<时间（分钟）>"
 	},
 	{
 		"Command": "Random",
 		"TranslatedCommand": "Random",
-		"Description": "Chooses a random number and shows to nearby players",
-		"SyntaxString": "<minimum number> <maximum number>"
+		"Description": "随机选取一个数字并展示给附近的玩家",
+		"SyntaxString": "<最小数字> <最大数字>"
 	},
 	{
 		"Command": "ClearChat",
 		"TranslatedCommand": "ClearChat",
-		"Description": "Clears the chat",
+		"Description": "清空聊天",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Ad",
 		"TranslatedCommand": "Ad",
-		"Description": "Shows an advertisement",
-		"SyntaxString": "<message>"
+		"Description": "显示一条广告",
+		"SyntaxString": "<消息>"
 	},
 	{
 		"Command": "Adv",
 		"TranslatedCommand": "Adv",
-		"Description": "Shows an advertisement",
-		"SyntaxString": "<message>"
+		"Description": "显示一条广告",
+		"SyntaxString": "<消息>"
 	},
 	{
 		"Command": "Advertise",
 		"TranslatedCommand": "Advertise",
-		"Description": "Shows an advertisement",
-		"SyntaxString": "<message>"
+		"Description": "显示一条广告",
+		"SyntaxString": "<消息>"
 	},
 	{
 		"Command": "Advertisement",
 		"TranslatedCommand": "Advertisement",
-		"Description": "Shows an advertisement",
-		"SyntaxString": "<message>"
+		"Description": "显示一条广告",
+		"SyntaxString": "<消息>"
 	},
 	{
 		"Command": "Blip",
 		"TranslatedCommand": "Blip",
-		"Description": "Shows a temporary RP blip on the map",
-		"SyntaxString": "<blip name/id>"
+		"Description": "在地图上显示临时 RP 图标",
+		"SyntaxString": "<地图图标名称/ID>"
 	},
 	{
 		"Command": "ServerStats",
 		"TranslatedCommand": "ServerStats",
-		"Description": "Shows server's statistics",
+		"Description": "显示服务器统计数据",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Sit",
 		"TranslatedCommand": "Sit",
-		"Description": "Sits at the closest registered seat",
-		"SyntaxString": "<animation name>"
+		"Description": "坐到最近的已登记座位上",
+		"SyntaxString": "<动画名称>"
 	},
 	{
 		"Command": "AddNPC",
 		"TranslatedCommand": "AddNPC",
-		"Description": "Creates an NPC with the specified skin",
-		"SyntaxString": "<skin id/name>"
+		"Description": "使用指定皮肤创建 NPC",
+		"SyntaxString": "<皮肤 ID/名称>"
 	},
 	{
 		"Command": "DelNPC",
 		"TranslatedCommand": "DelNPC",
-		"Description": "Deletes the nearest NPC",
+		"Description": "删除最近的 NPC",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "NPCInfo",
 		"TranslatedCommand": "NPCInfo",
-		"Description": "Shows info about the nearest NPC",
+		"Description": "显示最近 NPC 的信息",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "NPCAnim",
 		"TranslatedCommand": "NPCAnim",
-		"Description": "Plays the specified animation on the nearest NPC",
-		"SyntaxString": "<animation name>"
+		"Description": "让最近的 NPC 播放指定动画",
+		"SyntaxString": "<动画名称>"
 	},
 	{
 		"Command": "NPCName",
 		"TranslatedCommand": "NPCName",
-		"Description": "Sets the name of the nearest NPC",
-		"SyntaxString": "<name>"
+		"Description": "设置最近 NPC 的名称",
+		"SyntaxString": "<名称>"
 	},
 	{
 		"Command": "NPCLookatPlr",
 		"TranslatedCommand": "NPCLookatPlr",
-		"Description": "Makes the NPC look at the closest player",
-		"SyntaxString": "<name>"
+		"Description": "让 NPC 看向最近的玩家",
+		"SyntaxString": "<名称>"
 	},
 	{
 		"Command": "NPCScenario",
 		"TranslatedCommand": "NPCScenario",
-		"Description": "Sets an NPC to a scenario",
-		"SyntaxString": "<scenario>"
+		"Description": "将 NPC 设置到一个场景中",
+		"SyntaxString": "<场景>"
 	},
 	{
 		"Command": "NPCWeapon",
 		"TranslatedCommand": "NPCWeapon",
-		"Description": "Gives an NPC a weapon",
-		"SyntaxString": "<weapon ID>"
+		"Description": "给 NPC 一把武器",
+		"SyntaxString": "<武器 ID>"
 	},
 	{
 		"Command": "NPCDealer",
 		"TranslatedCommand": "NPCDealer",
-		"Description": "Sets an NPC as a drug dealer",
+		"Description": "将 NPC 设为毒贩",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "NPCProduceItem",
 		"TranslatedCommand": "NPCProduceItem",
-		"Description": "Sets the drug the NPC produces (has more stock of and is cheaper to buy)",
-		"SyntaxString": "<drug item name/ID>"
+		"Description": "设置 NPC 生产的毒品（库存更多，购买更便宜）",
+		"SyntaxString": "<毒品物品名称/ID>"
 	},
 	{
 		"Command": "NPCDesiredItem",
 		"TranslatedCommand": "NPCDesiredItem",
-		"Description": "Sets the drug the NPC wants most (will have less stock of and is expensive to buy)",
-		"SyntaxString": "<drug item name/ID>"
+		"Description": "设置 NPC 最需要的毒品（库存更少，购买更贵）",
+		"SyntaxString": "<毒品物品名称/ID>"
 	},
 	{
 		"Command": "NPCSkin",
 		"TranslatedCommand": "NPCSkin",
-		"Description": "Sets the NPC skin and enters the skin customization if available",
-		"SyntaxString": "<skin name/ID>"
+		"Description": "设置 NPC 皮肤，并在可用时进入皮肤自定义",
+		"SyntaxString": "<皮肤名称/ID>"
 	},
 	{
 		"Command": "AddPayphone",
 		"TranslatedCommand": "AddPayphone",
-		"Description": "Creates an payphone with optional number (random number if not added)",
-		"SyntaxString": "[number]"
+		"Description": "创建一个公用电话，号码可选（未填写则随机生成）",
+		"SyntaxString": "[号码]"
 	},
 	{
 		"Command": "DelPayphone",
 		"TranslatedCommand": "DelPayphone",
-		"Description": "Deleted a payphone with number (optional, will use closest payphone if no number)",
-		"SyntaxString": "[number]"
+		"Description": "按号码删除公用电话（可选，未提供号码则使用最近的公用电话）",
+		"SyntaxString": "[号码]"
 	},
 	{
 		"Command": "Call",
 		"TranslatedCommand": "Call",
-		"Description": "Calls the player (nearest payphone or their cellphone if applicable",
-		"SyntaxString": "<player name/id>"
+		"Description": "呼叫玩家（使用最近的公用电话，如适用则使用其手机）",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "Hangup",
 		"TranslatedCommand": "Hangup",
-		"Description": "Ends a payphone call",
+		"Description": "结束公用电话通话",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Answer",
 		"TranslatedCommand": "Answer",
-		"Description": "Answer's a ringing phone",
+		"Description": "接听正在响铃的电话",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "GivePhone",
 		"TranslatedCommand": "GivePhone",
-		"Description": "Gives a phone to another player to talk on the call",
-		"SyntaxString": "<player name/id>"
+		"Description": "将电话递给另一名玩家通话",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "PayPhone",
 		"TranslatedCommand": "PayPhone",
-		"Description": "Shows a phone's number",
+		"Description": "显示电话的号码",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Number",
 		"TranslatedCommand": "Number",
-		"Description": "Shows a phone's number",
+		"Description": "显示电话的号码",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "NearPayphone",
 		"TranslatedCommand": "NearPayphone",
-		"Description": "Shows a list of all nearby phones within certain range",
-		"SyntaxString": "[range]"
+		"Description": "显示一定范围内所有附近电话的列表",
+		"SyntaxString": "[范围]"
 	},
 	{
 		"Command": "NearPayphones",
 		"TranslatedCommand": "NearPayphones",
-		"Description": "Shows a list of all nearby phones within certain range",
-		"SyntaxString": "[range]"
+		"Description": "显示一定范围内所有附近电话的列表",
+		"SyntaxString": "[范围]"
 	},
 	{
 		"Command": "PayphoneInfo",
 		"TranslatedCommand": "PayphoneInfo",
-		"Description": "Shows info of nearest payphone (or of payphone with number)",
-		"SyntaxString": "[number]"
+		"Description": "显示最近公用电话（或指定号码的公用电话）的信息",
+		"SyntaxString": "[号码]"
 	},
 	{
 		"Command": "ResetPayphones",
 		"TranslatedCommand": "ResetPayphones",
-		"Description": "Resets all payphone states",
+		"Description": "重置所有公用电话的状态",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "FixPayphones",
 		"TranslatedCommand": "FixPayphones",
-		"Description": "Resets all payphone states",
+		"Description": "重置所有公用电话的状态",
+		"SyntaxString": ""
+	},
+	{
+		"Command": "Operator",
+		"TranslatedCommand": "Operator",
+		"Description": "从最近的公用电话呼叫总机接线员，接线员可按名称为你接通紧急服务或玩家/产业",
+		"SyntaxString": ""
+	},
+	{
+		"Command": "911",
+		"TranslatedCommand": "911",
+		"Description": "从最近的公用电话直接拨打紧急服务（仅在有直拨紧急电话的年代可用）",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Countdown",
 		"TranslatedCommand": "Countdown",
-		"Description": "Starts a countdown for all players",
+		"Description": "为所有玩家开始倒计时",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "RadioStation",
 		"TranslatedCommand": "RadioStation",
-		"Description": "Plays a radio station in your vehicle, house, or business (depending on which one you're in)",
-		"SyntaxString": "<radio station id>"
+		"Description": "在你的载具、房屋或产业中播放电台（取决于你所在的位置）",
+		"SyntaxString": "<电台 ID>"
 	},
 	{
 		"Command": "RadioStations",
 		"TranslatedCommand": "RadioStations",
-		"Description": "Shows a list of all available radio stations",
+		"Description": "显示所有可用电台的列表",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "RadioVolume",
 		"TranslatedCommand": "RadioVolume",
-		"Description": "Sets the radio streaming volume (for your game only).",
-		"SyntaxString": "<volume level 0-100>"
+		"Description": "设置电台流音量（仅对你的游戏生效）。",
+		"SyntaxString": "<音量 0-100>"
 	},
 	{
 		"Command": "RadioVol",
 		"TranslatedCommand": "RadioVol",
-		"Description": "Sets the radio streaming volume (for your game only).",
-		"SyntaxString": "<volume level 0-100>"
+		"Description": "设置电台流音量（仅对你的游戏生效）。",
+		"SyntaxString": "<音量 0-100>"
 	},
 	{
 		"Command": "RadioReloadAll",
 		"TranslatedCommand": "RadioReloadAll",
-		"Description": "Reloads all radio stations from database (use after making changes)",
+		"Description": "从数据库重新加载所有电台（修改后使用）",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "AddScenario",
 		"TranslatedCommand": "AddScenario",
-		"Description": "Creates a scenario",
-		"SyntaxString": "<scenario name>"
+		"Description": "创建一个场景",
+		"SyntaxString": "<场景名称>"
 	},
 	{
 		"Command": "DelScenario",
 		"TranslatedCommand": "DelScenario",
-		"Description": "Deletes a scenario",
-		"SyntaxString": "<scenario name>"
+		"Description": "删除一个场景",
+		"SyntaxString": "<场景名称>"
 	},
 	{
 		"Command": "ScenarioEnable",
 		"TranslatedCommand": "ScenarioEnable",
-		"Description": "Enables a scenario",
-		"SyntaxString": "<scenario name>"
+		"Description": "启用一个场景",
+		"SyntaxString": "<场景名称>"
 	},
 	{
 		"Command": "ScenarioDisable",
 		"TranslatedCommand": "ScenarioDisable",
-		"Description": "Disables a scenario",
-		"SyntaxString": "<scenario name>"
+		"Description": "禁用一个场景",
+		"SyntaxString": "<场景名称>"
 	},
 	{
 		"Command": "ScenarioEnableAll",
 		"TranslatedCommand": "ScenarioEnableAll",
-		"Description": "Enables all scenarios",
-		"SyntaxString": "<scenario name>"
+		"Description": "启用所有场景",
+		"SyntaxString": "<场景名称>"
 	},
 	{
 		"Command": "ScenarioDisableAll",
 		"TranslatedCommand": "ScenarioDisableAll",
-		"Description": "Disables all scenarios",
-		"SyntaxString": "<scenario name>"
+		"Description": "禁用所有场景",
+		"SyntaxString": "<场景名称>"
 	},
 	{
 		"Command": "ScenarioChance",
 		"TranslatedCommand": "ScenarioChance",
-		"Description": "Sets the chance of a scenario being enabled when randomization is on",
-		"SyntaxString": "<scenario name> <0-100 percent>"
+		"Description": "设置开启随机化时场景被启用的几率",
+		"SyntaxString": "<场景名称> <0-100 百分比>"
 	},
 	{
 		"Command": "ScenarioRandom",
 		"TranslatedCommand": "ScenarioRandom",
-		"Description": "Sets whether a scenarios can be randomly turned on or off",
-		"SyntaxString": "<scenario name>"
+		"Description": "设置场景是否可以被随机开启或关闭",
+		"SyntaxString": "<场景名称>"
 	},
 	{
 		"Command": "ScenarioRandomAll",
 		"TranslatedCommand": "ScenarioRandomAll",
-		"Description": "Sets whether all scenarios can be randomly turned on or off",
-		"SyntaxString": "<scenario name>"
+		"Description": "设置所有场景是否可以被随机开启或关闭",
+		"SyntaxString": "<场景名称>"
 	},
 	{
 		"Command": "ScenarioInfo",
 		"TranslatedCommand": "ScenarioInfo",
-		"Description": "Shows the information for a scenario",
-		"SyntaxString": "<scenario name>"
+		"Description": "显示场景的信息",
+		"SyntaxString": "<场景名称>"
 	},
 	{
 		"Command": "AdminChat",
 		"TranslatedCommand": "AdminChat",
-		"Description": "Sends an OOC chat message to other admins",
-		"SyntaxString": "<message>"
+		"Description": "向其他管理员发送 OOC 聊天消息",
+		"SyntaxString": "<消息>"
 	},
 	{
 		"Command": "A",
 		"TranslatedCommand": "A",
-		"Description": "Sends an OOC chat message to other admins",
-		"SyntaxString": "<message>"
+		"Description": "向其他管理员发送 OOC 聊天消息",
+		"SyntaxString": "<消息>"
 	},
 	{
 		"Command": "Achat",
 		"TranslatedCommand": "Achat",
-		"Description": "Sends an OOC chat message to other admins",
-		"SyntaxString": "<message>"
+		"Description": "向其他管理员发送 OOC 聊天消息",
+		"SyntaxString": "<消息>"
 	},
 	{
 		"Command": "Kick",
 		"TranslatedCommand": "Kick",
-		"Description": "Kicks a player from the server",
-		"SyntaxString": "<player name/id> [reason]"
+		"Description": "将玩家踢出服务器",
+		"SyntaxString": "<玩家名称/ID> [原因]"
 	},
 	{
 		"Command": "Mute",
 		"TranslatedCommand": "Mute",
-		"Description": "Mutes a player, preventing them from using any chat.",
-		"SyntaxString": "<player name/id> [reason]"
+		"Description": "禁言玩家，使其无法使用任何聊天。",
+		"SyntaxString": "<玩家名称/ID> [原因]"
 	},
 	{
 		"Command": "Freeze",
 		"TranslatedCommand": "Freeze",
-		"Description": "Freeze a player, preventing them from moving.",
-		"SyntaxString": "<player name/id> [reason]"
+		"Description": "冻结玩家，使其无法移动。",
+		"SyntaxString": "<玩家名称/ID> [原因]"
 	},
 	{
 		"Command": "UnMute",
 		"TranslatedCommand": "UnMute",
-		"Description": "Unmutes a player, allowing them to chat again.",
-		"SyntaxString": "<player name/id> [reason]"
+		"Description": "解除玩家禁言，允许其再次聊天。",
+		"SyntaxString": "<玩家名称/ID> [原因]"
 	},
 	{
 		"Command": "UnFreeze",
 		"TranslatedCommand": "UnFreeze",
-		"Description": "Unfreezes a player, allowing them to move again.",
-		"SyntaxString": "<player name/id> [reason]"
+		"Description": "解除玩家冻结，允许其再次移动。",
+		"SyntaxString": "<玩家名称/ID> [原因]"
 	},
 	{
 		"Command": "Goto",
 		"TranslatedCommand": "Goto",
-		"Description": "Teleports you to a player.",
-		"SyntaxString": "<player name/id>"
+		"Description": "将你传送到玩家处。",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "GetHere",
 		"TranslatedCommand": "GetHere",
-		"Description": "Teleports a player to you.",
-		"SyntaxString": "<player name/id>"
+		"Description": "将玩家传送到你身边。",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "GetVeh",
 		"TranslatedCommand": "GetVeh",
-		"Description": "Teleports a vehicle to you.",
-		"SyntaxString": "<Vehicle id>"
+		"Description": "将载具传送到你身边。",
+		"SyntaxString": "<载具 ID>"
 	},
 	{
 		"Command": "GotoBizExit",
 		"TranslatedCommand": "GotoBizExit",
-		"Description": "Teleports you to the exit of the current interior.",
+		"Description": "将你传送到当前室内的出口。",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "GotoHouseExit",
 		"TranslatedCommand": "GotoHouseExit",
-		"Description": "Teleports you to the exit of the current interior.",
+		"Description": "将你传送到当前室内的出口。",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "WarpInVeh",
 		"TranslatedCommand": "WarpInVeh",
-		"SyntaxString": "[Vehicle id]"
+		"SyntaxString": "[载具 ID]"
 	},
 	{
 		"Command": "ReturnPlr",
 		"TranslatedCommand": "ReturnPlr",
-		"Description": "Returns a player to their previous position.",
-		"SyntaxString": "<player name/id>"
+		"Description": "将玩家送回其之前的位置。",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "ReturnPlayer",
 		"TranslatedCommand": "ReturnPlayer",
-		"Description": "Returns a player to their previous position.",
-		"SyntaxString": "<player name/id>"
+		"Description": "将玩家送回其之前的位置。",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "GotoPos",
 		"TranslatedCommand": "GotoPos",
-		"Description": "Teleports you to specific coordinates with optional interior and dimension.",
-		"SyntaxString": "<x> <y> <z> [int] [vw]"
+		"Description": "将你传送到指定坐标，可选择室内和维度。",
+		"SyntaxString": "<x> <y> <z> [室内] [虚拟世界]"
 	},
 	{
 		"Command": "GotoVeh",
 		"TranslatedCommand": "GotoVeh",
-		"Description": "Teleports you to a vehicle by ID.",
-		"SyntaxString": "<Vehicle id>"
+		"Description": "按 ID 将你传送到载具处。",
+		"SyntaxString": "<载具 ID>"
 	},
 	{
 		"Command": "GotoVehicle",
 		"TranslatedCommand": "GotoVehicle",
-		"Description": "Teleports you to a vehicle by ID.",
-		"SyntaxString": "<Vehicle id>"
+		"Description": "按 ID 将你传送到载具处。",
+		"SyntaxString": "<载具 ID>"
 	},
 	{
 		"Command": "GotoPayPhone",
 		"TranslatedCommand": "GotoPayPhone",
-		"Description": "Teleports you to a payphone by ID or phone number.",
-		"SyntaxString": "<business id/number>"
+		"Description": "按 ID 或电话号码将你传送到公用电话处。",
+		"SyntaxString": "<产业 ID/号码>"
 	},
 	{
 		"Command": "VehVW",
 		"TranslatedCommand": "VehVW",
-		"Description": "Sets a vehicle's virtual world",
-		"SyntaxString": "<Vehicle id> <virtual world id>"
+		"Description": "设置载具的虚拟世界",
+		"SyntaxString": "<载具 ID> <虚拟世界 ID>"
 	},
 	{
 		"Command": "VehDimension",
 		"TranslatedCommand": "VehDimension",
-		"Description": "Sets a vehicle's virtual world",
-		"SyntaxString": "<Vehicle id> <virtual world id>"
+		"Description": "设置载具的虚拟世界",
+		"SyntaxString": "<载具 ID> <虚拟世界 ID>"
 	},
 	{
 		"Command": "VehInt",
 		"TranslatedCommand": "VehInt",
-		"Description": "Sets a vehicle's interior ID",
-		"SyntaxString": "<Vehicle id> <interior id>"
+		"Description": "设置载具的室内 ID",
+		"SyntaxString": "<载具 ID> <室内 ID>"
 	},
 	{
 		"Command": "VehInterior",
 		"TranslatedCommand": "VehInterior",
-		"Description": "Sets a vehicle's interior ID",
-		"SyntaxString": "<Vehicle id> <interior id>"
+		"Description": "设置载具的室内 ID",
+		"SyntaxString": "<载具 ID> <室内 ID>"
 	},
 	{
 		"Command": "GotoBiz",
 		"TranslatedCommand": "GotoBiz",
-		"Description": "Teleports you to a business by ID or name.",
-		"SyntaxString": "<business id/name>"
+		"Description": "按 ID 或名称将你传送到产业处。",
+		"SyntaxString": "<产业 ID/名称>"
 	},
 	{
 		"Command": "GotoBusiness",
 		"TranslatedCommand": "GotoBusiness",
-		"Description": "Teleports you to a business by ID or name.",
-		"SyntaxString": "<business id/name>"
+		"Description": "按 ID 或名称将你传送到产业处。",
+		"SyntaxString": "<产业 ID/名称>"
 	},
 	{
 		"Command": "GotoHouse",
 		"TranslatedCommand": "GotoHouse",
-		"Description": "Teleports you to a house by ID or description.",
-		"SyntaxString": "<house id/name>"
+		"Description": "按 ID 或描述将你传送到房屋处。",
+		"SyntaxString": "<房屋 ID/名称>"
 	},
 	{
 		"Command": "GotoJob",
 		"TranslatedCommand": "GotoJob",
-		"Description": "Teleports you to a job location by name and location ID.",
-		"SyntaxString": "<job id/name> <location id>"
+		"Description": "按名称和地点 ID 将你传送到职业地点。",
+		"SyntaxString": "<职业 ID/名称> <地点 ID>"
 	},
 	{
 		"Command": "GotoLoc",
 		"TranslatedCommand": "GotoLoc",
-		"Description": "Teleports you to a game location by name.",
-		"SyntaxString": "<location name>"
+		"Description": "按名称将你传送到游戏地点。",
+		"SyntaxString": "<地点名称>"
 	},
 	{
 		"Command": "GotoSpawn",
 		"TranslatedCommand": "GotoSpawn",
-		"Description": "Teleports you to the new player spawn location",
+		"Description": "将你传送到新玩家出生点",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Front",
 		"TranslatedCommand": "Front",
-		"Description": "Teleports you forward a certain distance in meters.",
-		"SyntaxString": "[distance in meters]"
+		"Description": "将你向前传送一定距离（米）。",
+		"SyntaxString": "[距离（米）]"
 	},
 	{
 		"Command": "Back",
 		"TranslatedCommand": "Back",
-		"Description": "Teleports you backward a certain distance in meters.",
-		"SyntaxString": "[distance in meters]"
+		"Description": "将你向后传送一定距离（米）。",
+		"SyntaxString": "[距离（米）]"
 	},
 	{
 		"Command": "Left",
 		"TranslatedCommand": "Left",
-		"Description": "Teleports you to the left a certain distance in meters.",
-		"SyntaxString": "[distance in meters]"
+		"Description": "将你向左传送一定距离（米）。",
+		"SyntaxString": "[距离（米）]"
 	},
 	{
 		"Command": "Right",
 		"TranslatedCommand": "Right",
-		"Description": "Teleports you to the right a certain distance in meters.",
-		"SyntaxString": "[distance in meters]"
+		"Description": "将你向右传送一定距离（米）。",
+		"SyntaxString": "[距离（米）]"
 	},
 	{
 		"Command": "Up",
 		"TranslatedCommand": "Up",
-		"Description": "Teleports you upward a certain distance in meters.",
-		"SyntaxString": "[distance in meters]"
+		"Description": "将你向上传送一定距离（米）。",
+		"SyntaxString": "[距离（米）]"
 	},
 	{
 		"Command": "Down",
 		"TranslatedCommand": "Down",
-		"Description": "Teleports you downward a certain distance in meters.",
-		"SyntaxString": "[distance in meters]"
+		"Description": "将你向下传送一定距离（米）。",
+		"SyntaxString": "[距离（米）]"
 	},
 	{
 		"Command": "Int",
 		"TranslatedCommand": "Int",
-		"Description": "Gets or sets a player's game interior.",
-		"SyntaxString": "<player name/id> [interior id]"
+		"Description": "获取或设置玩家的游戏室内。",
+		"SyntaxString": "<玩家名称/ID> [室内 ID]"
 	},
 	{
 		"Command": "VW",
 		"TranslatedCommand": "VW",
-		"Description": "Gets or sets a player's virtual world/dimension.",
-		"SyntaxString": "<player name/id> [virtual world id]"
+		"Description": "获取或设置玩家的虚拟世界/维度。",
+		"SyntaxString": "<玩家名称/ID> [虚拟世界 ID]"
 	},
 	{
 		"Command": "AddPlrStaffFlag",
 		"TranslatedCommand": "AddPlrStaffFlag",
-		"Description": "Gives a player a staff flag by name (this server only).",
-		"SyntaxString": "<player name/id> <flag name>"
+		"Description": "按名称给予玩家一个管理标志（仅限本服务器）。",
+		"SyntaxString": "<玩家名称/ID> <标志名称>"
 	},
 	{
 		"Command": "AddPlayerStaffFlag",
 		"TranslatedCommand": "AddPlayerStaffFlag",
-		"Description": "Gives a player a staff flag by name (this server only).",
-		"SyntaxString": "<player name/id> <flag name>"
+		"Description": "按名称给予玩家一个管理标志（仅限本服务器）。",
+		"SyntaxString": "<玩家名称/ID> <标志名称>"
 	},
 	{
 		"Command": "AddStaffFlag",
 		"TranslatedCommand": "AddStaffFlag",
-		"Description": "Gives a player a staff flag by name (this server only).",
-		"SyntaxString": "<player name/id> <flag name>"
+		"Description": "按名称给予玩家一个管理标志（仅限本服务器）。",
+		"SyntaxString": "<玩家名称/ID> <标志名称>"
 	},
 	{
 		"Command": "DelPlrStaffFlag",
 		"TranslatedCommand": "DelPlrStaffFlag",
-		"Description": "Takes a player's staff flag by name (this server only).",
-		"SyntaxString": "<player name/id> <flag name>"
+		"Description": "按名称收回玩家的管理标志（仅限本服务器）。",
+		"SyntaxString": "<玩家名称/ID> <标志名称>"
 	},
 	{
 		"Command": "DelStaffFlag",
 		"TranslatedCommand": "DelStaffFlag",
-		"Description": "Takes a player's staff flag by name (this server only).",
-		"SyntaxString": "<player name/id> <flag name>"
+		"Description": "按名称收回玩家的管理标志（仅限本服务器）。",
+		"SyntaxString": "<玩家名称/ID> <标志名称>"
 	},
 	{
 		"Command": "GetPlrStaffFlags",
 		"TranslatedCommand": "GetPlrStaffFlags",
-		"Description": "Shows a list of all staff flags a player has (this server only).",
-		"SyntaxString": "<player name/id>"
+		"Description": "显示玩家拥有的所有管理标志列表（仅限本服务器）。",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "DelPlrStaffFlags",
 		"TranslatedCommand": "DelPlrStaffFlags",
-		"Description": "Removes all staff flags for a player (this server only).",
-		"SyntaxString": "<player name/id>"
+		"Description": "移除玩家的所有管理标志（仅限本服务器）。",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "DelStaffFlags",
 		"TranslatedCommand": "DelStaffFlags",
-		"Description": "Removes all staff flags for a player (this server only).",
-		"SyntaxString": "<player name/id>"
+		"Description": "移除玩家的所有管理标志（仅限本服务器）。",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "AllStaffFlags",
 		"TranslatedCommand": "AllStaffFlags",
-		"Description": "Shows a list of all valid staff flag names.",
+		"Description": "显示所有有效管理标志名称的列表。",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "StaffFlags",
 		"TranslatedCommand": "StaffFlags",
-		"Description": "Shows a list of all valid staff flag names.",
+		"Description": "显示所有有效管理标志名称的列表。",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "PlrStaffTitle",
 		"TranslatedCommand": "PlrStaffTitle",
-		"Description": "Sets a player's staff title.",
-		"SyntaxString": "<player name/id> <new title>"
+		"Description": "设置玩家的管理头衔。",
+		"SyntaxString": "<玩家名称/ID> <新头衔>"
 	},
 	{
 		"Command": "PlayerStaffTitle",
 		"TranslatedCommand": "PlayerStaffTitle",
-		"Description": "Sets a player's staff title.",
-		"SyntaxString": "<player name/id> <new title>"
+		"Description": "设置玩家的管理头衔。",
+		"SyntaxString": "<玩家名称/ID> <新头衔>"
 	},
 	{
 		"Command": "StaffTitle",
 		"TranslatedCommand": "StaffTitle",
-		"Description": "Sets a player's staff title.",
-		"SyntaxString": "<player name/id> <new title>"
+		"Description": "设置玩家的管理头衔。",
+		"SyntaxString": "<玩家名称/ID> <新头衔>"
 	},
 	{
 		"Command": "GiveMoney",
 		"TranslatedCommand": "GiveMoney",
-		"SyntaxString": "<player name/id> <amount>"
+		"SyntaxString": "<玩家名称/ID> <金额>"
 	},
 	{
 		"Command": "NonRPName",
 		"TranslatedCommand": "NonRPName",
-		"Description": "Forces a player to change their current character's name.",
-		"SyntaxString": "<player name/id>"
+		"Description": "强制玩家更改其当前角色的名称。",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "SetName",
 		"TranslatedCommand": "SetName",
-		"Description": "Changes a character's name directly.",
-		"SyntaxString": "<player name/id> <first name> <last name>"
+		"Description": "直接更改角色的名称。",
+		"SyntaxString": "<玩家名称/ID> <名> <姓>"
 	},
 	{
 		"Command": "SetSkin",
 		"TranslatedCommand": "SetSkin",
-		"Description": "Changes a character's skin.",
-		"SyntaxString": "<player name/id> <skin id/name>"
+		"Description": "更改角色的皮肤。",
+		"SyntaxString": "<玩家名称/ID> <皮肤 ID/名称>"
 	},
 	{
 		"Command": "SetAccent",
 		"TranslatedCommand": "SetAccent",
-		"Description": "Changes a character's accent.",
-		"SyntaxString": "<player name/id> <accent name>"
+		"Description": "更改角色的口音。",
+		"SyntaxString": "<玩家名称/ID> <口音名称>"
 	},
 	{
 		"Command": "SetFightStyle",
 		"TranslatedCommand": "SetFightStyle",
-		"Description": "Changes a character's fight style.",
-		"SyntaxString": "<player name/id> <fight style name>"
+		"Description": "更改角色的格斗风格。",
+		"SyntaxString": "<玩家名称/ID> <格斗风格名称>"
 	},
 	{
 		"Command": "SetStars",
 		"TranslatedCommand": "SetStars",
-		"Description": "Forces a player to have a wanted level",
-		"SyntaxString": "<player name/id> <wanted level>"
+		"Description": "强制设置玩家的通缉等级",
+		"SyntaxString": "<玩家名称/ID> <通缉等级>"
 	},
 	{
 		"Command": "PlrInfo",
 		"TranslatedCommand": "PlrInfo",
-		"Description": "Shows basic info about the specified player",
-		"SyntaxString": "<player name/id>"
+		"Description": "显示指定玩家的基本信息",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "PlayerInfo",
 		"TranslatedCommand": "PlayerInfo",
-		"Description": "Shows basic info about the specified player",
-		"SyntaxString": "<player name/id>"
+		"Description": "显示指定玩家的基本信息",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "GetPlrHouses",
 		"TranslatedCommand": "GetPlrHouses",
-		"Description": "Shows a list of all houses owned by the player",
-		"SyntaxString": "<player name/id>"
+		"Description": "显示该玩家拥有的所有房屋列表",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "GetPlrBizs",
 		"TranslatedCommand": "GetPlrBizs",
-		"Description": "Shows a list of all businesses owned by the player",
-		"SyntaxString": "<player name/id>"
+		"Description": "显示该玩家拥有的所有产业列表",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "GetPlrBusinesses",
 		"TranslatedCommand": "GetPlrBusinesses",
-		"Description": "Shows a list of all businesses owned by the player",
-		"SyntaxString": "<player name/id>"
+		"Description": "显示该玩家拥有的所有产业列表",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "GetPlrVehs",
 		"TranslatedCommand": "GetPlrVehs",
-		"Description": "Shows a list of all vehicles owned by the player",
-		"SyntaxString": "<player name/id>"
+		"Description": "显示该玩家拥有的所有载具列表",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "GetPlrVehicles",
 		"TranslatedCommand": "GetPlrVehicles",
-		"Description": "Shows a list of all vehicles owned by the player",
-		"SyntaxString": "<player name/id>"
+		"Description": "显示该玩家拥有的所有载具列表",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "GetPlayerHouses",
 		"TranslatedCommand": "GetPlayerHouses",
-		"Description": "Shows a list of all houses owned by the player",
-		"SyntaxString": "<player name/id>"
+		"Description": "显示该玩家拥有的所有房屋列表",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "GetPlayerBizs",
 		"TranslatedCommand": "GetPlayerBizs",
-		"Description": "Shows a list of all businesses owned by the player",
-		"SyntaxString": "<player name/id>"
+		"Description": "显示该玩家拥有的所有产业列表",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "GetPlayerBusinesses",
 		"TranslatedCommand": "GetPlayerBusinesses",
-		"Description": "Shows a list of all businesses owned by the player",
-		"SyntaxString": "<player name/id>"
+		"Description": "显示该玩家拥有的所有产业列表",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "GetPlayerVehs",
 		"TranslatedCommand": "GetPlayerVehs",
-		"Description": "Shows a list of all vehicles owned by the player",
-		"SyntaxString": "<player name/id>"
+		"Description": "显示该玩家拥有的所有载具列表",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "GetPlayerVehicles",
 		"TranslatedCommand": "GetPlayerVehicles",
-		"Description": "Shows a list of all vehicles owned by the player",
-		"SyntaxString": "<player name/id>"
+		"Description": "显示该玩家拥有的所有载具列表",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "GeoIP",
 		"TranslatedCommand": "GeoIP",
-		"Description": "Retrieves GeoIP information on a player (country & city)",
-		"SyntaxString": "<player name/id>"
+		"Description": "获取玩家的 GeoIP 信息（国家和城市）",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "IP",
 		"TranslatedCommand": "IP",
-		"Description": "Retrieves IP information on a player",
-		"SyntaxString": "<player name/id>"
+		"Description": "获取玩家的 IP 信息",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "GetGeoIP",
 		"TranslatedCommand": "GetGeoIP",
-		"Description": "Retrieves GeoIP information on a player (country & city)",
-		"SyntaxString": "<player name/id>"
+		"Description": "获取玩家的 GeoIP 信息（国家和城市）",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "GetIP",
 		"TranslatedCommand": "GetIP",
-		"Description": "Retrieves IP information on a player",
-		"SyntaxString": "<player name/id>"
+		"Description": "获取玩家的 IP 信息",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "PlrSync",
 		"TranslatedCommand": "PlrSync",
-		"Description": "Sets whether elements spawned by a player are synced (traffic, peds, etc)",
-		"SyntaxString": "<player name/id>"
+		"Description": "设置玩家生成的元素是否同步（交通、行人等）",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "Health",
 		"TranslatedCommand": "Health",
-		"Description": "Sets a player's health",
-		"SyntaxString": "<player name/id> <health"
+		"Description": "设置玩家的生命值",
+		"SyntaxString": "<玩家名称/ID> <生命值>"
 	},
 	{
 		"Command": "Armour",
 		"TranslatedCommand": "Armour",
-		"Description": "Sets a player's armour",
-		"SyntaxString": "<player name/id> <armour>"
+		"Description": "设置玩家的护甲",
+		"SyntaxString": "<玩家名称/ID> <护甲>"
 	},
 	{
 		"Command": "SetHealth",
 		"TranslatedCommand": "SetHealth",
-		"Description": "Sets a player's health",
-		"SyntaxString": "<player name/id> <health"
+		"Description": "设置玩家的生命值",
+		"SyntaxString": "<玩家名称/ID> <生命值>"
 	},
 	{
 		"Command": "SetArmour",
 		"TranslatedCommand": "SetArmour",
-		"Description": "Sets a player's armour",
-		"SyntaxString": "<player name/id> <armour>"
+		"Description": "设置玩家的护甲",
+		"SyntaxString": "<玩家名称/ID> <护甲>"
 	},
 	{
 		"Command": "InfiniteRun",
 		"TranslatedCommand": "InfiniteRun",
-		"Description": "Toggles a player's infinite sprint",
-		"SyntaxString": "<player name/id> <state>"
+		"Description": "切换玩家的无限冲刺",
+		"SyntaxString": "<玩家名称/ID> <状态>"
 	},
 	{
 		"Command": "AtBiz",
 		"TranslatedCommand": "AtBiz",
-		"Description": "Gets which business a player is at/in",
-		"SyntaxString": "<player name/id>"
+		"Description": "获取玩家所在的产业",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "AtBusiness",
 		"TranslatedCommand": "AtBusiness",
-		"Description": "Gets which business a player is at/in",
-		"SyntaxString": "<player name/id>"
+		"Description": "获取玩家所在的产业",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "AtHouse",
 		"TranslatedCommand": "AtHouse",
-		"Description": "Gets which house a player is at/in",
-		"SyntaxString": "<player name/id>"
+		"Description": "获取玩家所在的房屋",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "Biz",
 		"TranslatedCommand": "Biz",
-		"Description": "Gets which business a player is at/in",
-		"SyntaxString": "<player name/id>"
+		"Description": "获取玩家所在的产业",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "Business",
 		"TranslatedCommand": "Business",
-		"Description": "Gets which business a player is at/in",
-		"SyntaxString": "<player name/id>"
+		"Description": "获取玩家所在的产业",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "House",
 		"TranslatedCommand": "House",
-		"Description": "Gets which house a player is at/in",
-		"SyntaxString": "<player name/id>"
+		"Description": "获取玩家所在的房屋",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "ForceResetPass",
 		"TranslatedCommand": "ForceResetPass",
-		"SyntaxString": "<player name/id>"
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "ChatType",
 		"TranslatedCommand": "ChatType",
-		"Description": "Sets the normal chat type for the server",
-		"SyntaxString": "<chat type name>"
+		"Description": "设置服务器的普通聊天类型",
+		"SyntaxString": "<聊天类型名称>"
 	},
 	{
 		"Command": "VehEngineAll",
 		"TranslatedCommand": "VehEngineAll",
-		"Description": "Sets the normal chat type for the server",
-		"SyntaxString": "<state 0/1/2>"
+		"Description": "强制所有车辆引擎开启或关闭 (0 = 不强制, 1 = 关闭, 2 = 开启)",
+		"SyntaxString": "<状态 0/1/2>"
 	},
 	{
 		"Command": "GodMode",
 		"TranslatedCommand": "GodMode",
-		"Description": "Toggles god-mode on/off for a player",
-		"SyntaxString": "<player id/name>"
+		"Description": "为玩家开启/关闭无敌模式",
+		"SyntaxString": "<玩家 ID/名称>"
 	},
 	{
 		"Command": "GetNPC",
 		"TranslatedCommand": "GetNPC",
-		"Description": "Moves an NPC to your position",
-		"SyntaxString": "<npc name/id>"
+		"Description": "将 NPC 移动到你的位置",
+		"SyntaxString": "<NPC 名称/ID>"
 	},
 	{
 		"Command": "PlrAlias",
 		"TranslatedCommand": "PlrAlias",
-		"Description": "Sets an account as an alias of a player",
-		"SyntaxString": "<player name/id> <account name>"
+		"Description": "将一个账户设为某玩家的别名",
+		"SyntaxString": "<玩家名称/ID> <账户名称>"
 	},
 	{
 		"Command": "AcctAlias",
 		"TranslatedCommand": "AcctAlias",
-		"Description": "Sets an account as an alias of another account",
-		"SyntaxString": "<account name> <alias>"
+		"Description": "将一个账户设为另一个账户的别名",
+		"SyntaxString": "<账户名称> <别名>"
 	},
 	{
 		"Command": "ModFlags",
 		"TranslatedCommand": "ModFlags",
-		"Description": "Shows or sets the moderation flags for a player",
-		"SyntaxString": "<player name/id> <flag name>"
+		"Description": "显示或设置玩家的管理标志",
+		"SyntaxString": "<玩家名称/ID> <标志名称>"
 	},
 	{
 		"Command": "ClearPlrChat",
 		"TranslatedCommand": "ClearPlrChat",
-		"Description": "Clears another player's chat (leave blank to clear all players chat)",
-		"SyntaxString": "[player name/id]"
+		"Description": "清空另一名玩家的聊天（留空则清空所有玩家的聊天）",
+		"SyntaxString": "[玩家名称/ID]"
 	},
 	{
 		"Command": "GlobalOOC",
 		"TranslatedCommand": "GlobalOOC",
-		"Description": "Turns global OOC chat on or off",
+		"Description": "开启或关闭全局 OOC 聊天",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "SwitchChar",
 		"TranslatedCommand": "SwitchChar",
-		"Description": "Switches to another character",
+		"Description": "切换到另一个角色",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "NewChar",
 		"TranslatedCommand": "NewChar",
-		"Description": "Creates a new character",
-		"SyntaxString": "<first name> <last name>"
+		"Description": "创建新角色",
+		"SyntaxString": "<名> <姓>"
 	},
 	{
 		"Command": "UseChar",
 		"TranslatedCommand": "UseChar",
-		"Description": "Uses a character",
-		"SyntaxString": "<character id>"
+		"Description": "使用一个角色",
+		"SyntaxString": "<角色 ID>"
 	},
 	{
 		"Command": "CharDesc",
 		"TranslatedCommand": "CharDesc",
-		"Description": "Sets a character's description",
-		"SyntaxString": "<description>"
+		"Description": "设置角色的描述",
+		"SyntaxString": "<描述>"
 	},
 	{
 		"Command": "ViewChar",
 		"TranslatedCommand": "ViewChar",
-		"Description": "Views a character's description",
-		"SyntaxString": "<player name/id>"
+		"Description": "查看角色的描述",
+		"SyntaxString": "<玩家名称/ID>"
 	},
 	{
 		"Command": "AddTask",
 		"TranslatedCommand": "AddTask",
-		"Description": "Creates a new task",
-		"SyntaxString": "<name>"
+		"Description": "创建新任务",
+		"SyntaxString": "<名称>"
 	},
 	{
 		"Command": "AddTaskStep",
 		"TranslatedCommand": "AddTaskStep",
-		"Description": "Creates a new task step",
-		"SyntaxString": "<name>"
+		"Description": "创建新的任务步骤",
+		"SyntaxString": "<名称>"
 	},
 	{
 		"Command": "DelTask",
 		"TranslatedCommand": "DelTask",
-		"Description": "Deletes a task",
+		"Description": "删除任务",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "DelTaskStep",
 		"TranslatedCommand": "DelTaskStep",
-		"Description": "Deletes a task step",
+		"Description": "删除任务步骤",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "TaskStepAttach",
 		"TranslatedCommand": "TaskStepAttach",
-		"Description": "Attaches a task step to another so they start at the same time",
-		"SyntaxString": "<task step name/id> <task step name/id>"
+		"Description": "将一个任务步骤关联到另一个，使它们同时开始",
+		"SyntaxString": "<任务步骤名称/ID> <任务步骤名称/ID>"
 	},
 	{
 		"Command": "TaskInfo",
 		"TranslatedCommand": "TaskInfo",
-		"Description": "Shows info about a task",
+		"Description": "显示任务的信息",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "TaskStepPos",
 		"TranslatedCommand": "TaskStepPos",
-		"Description": "Sets the position of a task step",
+		"Description": "设置任务步骤的位置",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "TaskName",
 		"TranslatedCommand": "TaskName",
-		"Description": "Sets the name of a task",
-		"SyntaxString": "<name>"
+		"Description": "设置任务的名称",
+		"SyntaxString": "<名称>"
 	},
 	{
 		"Command": "TaskRespawnVeh",
 		"TranslatedCommand": "TaskRespawnVeh",
-		"Description": "Toggles whether a task vehicle respawns when destroyed",
+		"Description": "切换任务载具被摧毁后是否重生",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "TaskPay",
 		"TranslatedCommand": "TaskPay",
-		"Description": "Sets the pay for a task",
-		"SyntaxString": "<amount>"
+		"Description": "设置任务的报酬",
+		"SyntaxString": "<金额>"
 	},
 	{
 		"Command": "TaskStartMsg",
 		"TranslatedCommand": "TaskStartMsg",
-		"Description": "Sets the message shown when a task is started",
-		"SyntaxString": "<new message>"
+		"Description": "设置任务开始时显示的消息",
+		"SyntaxString": "<新消息>"
 	},
 	{
 		"Command": "TaskFinishMsg",
 		"TranslatedCommand": "TaskFinishMsg",
-		"Description": "Sets the message shown when a task is finished",
-		"SyntaxString": "<new message>"
+		"Description": "设置任务完成时显示的消息",
+		"SyntaxString": "<新消息>"
 	},
 	{
 		"Command": "TaskArriveMsg",
 		"TranslatedCommand": "TaskArriveMsg",
-		"Description": "Sets the message shown when a task step is arrived at",
-		"SyntaxString": "<new message>"
+		"Description": "设置到达任务步骤时显示的消息",
+		"SyntaxString": "<新消息>"
 	},
 	{
 		"Command": "TaskNextMsg",
 		"TranslatedCommand": "TaskNextMsg",
-		"Description": "Sets the message shown when a task step is next",
-		"SyntaxString": "<new message>"
+		"Description": "设置任务步骤即将进行时显示的消息",
+		"SyntaxString": "<新消息>"
 	},
 	{
 		"Command": "TaskStepStartMsg",
 		"TranslatedCommand": "TaskStepStartMsg",
-		"Description": "Sets the message shown when a task step is started",
-		"SyntaxString": "<new message>"
+		"Description": "设置任务步骤开始时显示的消息",
+		"SyntaxString": "<新消息>"
 	},
 	{
 		"Command": "TaskStepFinishMsg",
 		"TranslatedCommand": "TaskStepFinishMsg",
-		"Description": "Sets the message shown when a task step is finished",
-		"SyntaxString": "<new message>"
+		"Description": "设置任务步骤完成时显示的消息",
+		"SyntaxString": "<新消息>"
 	},
 	{
 		"Command": "TaskEnabled",
 		"TranslatedCommand": "TaskEnabled",
-		"Description": "Toggles whether a task is enabled or not",
+		"Description": "切换任务是否启用",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "TaskVehColours",
 		"TranslatedCommand": "TaskVehColours",
-		"Description": "Sets the vehicle colours for a task",
-		"SyntaxString": "<colour 1> <colour 2>"
+		"Description": "设置任务的载具颜色",
+		"SyntaxString": "<颜色 1> <颜色 2>"
 	},
 	{
 		"Command": "TaskDelays",
 		"TranslatedCommand": "TaskDelays",
-		"Description": "Sets the delay for all task steps",
-		"SyntaxString": "<time in milliseconds>"
+		"Description": "设置所有任务步骤的延迟",
+		"SyntaxString": "<时间（毫秒）>"
 	},
 	{
 		"Command": "TaskStepDelay",
 		"TranslatedCommand": "TaskStepDelay",
-		"Description": "Sets the delay for a task step",
-		"SyntaxString": "<time in milliseconds>"
+		"Description": "设置任务步骤的延迟",
+		"SyntaxString": "<时间（毫秒）>"
 	},
 	{
 		"Command": "TaskStepType",
 		"TranslatedCommand": "TaskStepType",
-		"Description": "Sets the type of a task step",
-		"SyntaxString": "<type name>"
+		"Description": "设置任务步骤的类型",
+		"SyntaxString": "<类型名称>"
 	},
 	{
 		"Command": "TaskJob",
 		"TranslatedCommand": "TaskJob",
-		"Description": "Sets a task to be owned by a job",
-		"SyntaxString": "<task name/id> <job name/id>"
+		"Description": "将任务设为归某个职业所有",
+		"SyntaxString": "<任务名称/ID> <职业名称/ID>"
 	},
 	{
 		"Command": "AddVeh",
 		"TranslatedCommand": "AddVeh",
-		"Description": "Creates a permanent vehicle (saves to database)",
-		"SyntaxString": "<model id/name>"
+		"Description": "创建永久载具（保存到数据库）",
+		"SyntaxString": "<模型 ID/名称>"
 	},
 	{
 		"Command": "TempVeh",
 		"TranslatedCommand": "TempVeh",
-		"Description": "Creates a temporary vehicle (does not save to database)",
-		"SyntaxString": "<model id/name>"
+		"Description": "创建临时载具（不保存到数据库）",
+		"SyntaxString": "<模型 ID/名称>"
 	},
 	{
 		"Command": "DelVeh",
 		"TranslatedCommand": "DelVeh",
-		"Description": "Deletes a vehicle",
+		"Description": "删除载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "NearVeh",
 		"TranslatedCommand": "NearVeh",
-		"Description": "Shows a list of all vehicles within a distance",
+		"Description": "显示一定距离内所有载具的列表",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "OldVeh",
 		"TranslatedCommand": "OldVeh",
-		"Description": "Shows information for the last vehicle you were in",
+		"Description": "显示你上一次乘坐的载具的信息",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "LastVeh",
 		"TranslatedCommand": "LastVeh",
-		"Description": "Shows information for last vehicle you were in",
+		"Description": "显示你上一次乘坐的载具的信息",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "OldCar",
 		"TranslatedCommand": "OldCar",
-		"Description": "Shows information for the last vehicle you were in",
+		"Description": "显示你上一次乘坐的载具的信息",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "LastCar",
 		"TranslatedCommand": "LastCar",
-		"Description": "Shows information for last vehicle you were in",
+		"Description": "显示你上一次乘坐的载具的信息",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Engine",
 		"TranslatedCommand": "Engine",
-		"Description": "Toggle the engine of a vehicle",
+		"Description": "开关载具的引擎",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Siren",
 		"TranslatedCommand": "Siren",
-		"Description": "Toggle the siren of a vehicle",
+		"Description": "开关载具的警笛",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehInteriorLight",
 		"TranslatedCommand": "VehInteriorLight",
-		"Description": "Toggle the interior light of a vehicle",
+		"Description": "开关载具的车内灯",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehInsideLight",
 		"TranslatedCommand": "VehInsideLight",
-		"Description": "Toggle the interior light of a vehicle",
+		"Description": "开关载具的车内灯",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehRoofLight",
 		"TranslatedCommand": "VehRoofLight",
-		"Description": "Toggle the interior light of a vehicle",
+		"Description": "开关载具的车内灯",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehHazards",
 		"TranslatedCommand": "VehHazards",
-		"Description": "Toggle the hazard lights of a vehicle",
+		"Description": "开关载具的危险警示灯",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehHazardLight",
 		"TranslatedCommand": "VehHazardLight",
-		"Description": "Toggle the hazard lights of a vehicle",
+		"Description": "开关载具的危险警示灯",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehHazardLights",
 		"TranslatedCommand": "VehHazardLights",
-		"Description": "Toggle the hazard lights of a vehicle",
+		"Description": "开关载具的危险警示灯",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehOwner",
 		"TranslatedCommand": "VehOwner",
-		"Description": "Sets a vehicle to be owned by a player",
-		"SyntaxString": "<player id/name>"
+		"Description": "将载具设为归某个玩家所有",
+		"SyntaxString": "<玩家 ID/名称>"
 	},
 	{
 		"Command": "VehPublic",
 		"TranslatedCommand": "VehPublic",
-		"Description": "Sets a vehicle to be public",
+		"Description": "将载具设为公共载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehClan",
 		"TranslatedCommand": "VehClan",
-		"Description": "Sets a vehicle to be owned by a clan",
-		"SyntaxString": "<clan id/name>"
+		"Description": "将载具设为归某个帮派所有",
+		"SyntaxString": "<帮派 ID/名称>"
 	},
 	{
 		"Command": "VehBiz",
 		"TranslatedCommand": "VehBiz",
-		"Description": "Sets a vehicle to be owned by a business",
+		"Description": "将载具设为归某个产业所有",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehJob",
 		"TranslatedCommand": "VehJob",
-		"Description": "Sets a vehicle to be owned by a job",
-		"SyntaxString": "[job id/name]"
+		"Description": "将载具设为归某个职业所有",
+		"SyntaxString": "[职业 ID/名称]"
 	},
 	{
 		"Command": "VehDelOwner",
 		"TranslatedCommand": "VehDelOwner",
-		"Description": "Removes the owner of a vehicle",
+		"Description": "移除载具的所有者",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehRank",
 		"TranslatedCommand": "VehRank",
-		"Description": "Sets the minimum job/clan rank required to use a vehicle",
-		"SyntaxString": "<rank id/name>"
+		"Description": "设置使用载具所需的最低职业/帮派等级",
+		"SyntaxString": "<等级 ID/名称>"
 	},
 	{
 		"Command": "VehicleRank",
 		"TranslatedCommand": "VehicleRank",
-		"Description": "Sets the minimum job/clan rank required to use a vehicle",
-		"SyntaxString": "<rank id/name>"
+		"Description": "设置使用载具所需的最低职业/帮派等级",
+		"SyntaxString": "<等级 ID/名称>"
 	},
 	{
 		"Command": "VehInfo",
 		"TranslatedCommand": "VehInfo",
-		"Description": "Shows information about a vehicle",
+		"Description": "显示载具的信息",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehicleInfo",
 		"TranslatedCommand": "VehicleInfo",
-		"Description": "Shows information about a vehicle",
+		"Description": "显示载具的信息",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehPark",
 		"TranslatedCommand": "VehPark",
-		"Description": "Sets whether a vehicle will spawn at its current location or wherever a player leaves it",
+		"Description": "设置载具是在当前位置重生，还是在玩家离开它的地方重生",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ParkVeh",
 		"TranslatedCommand": "ParkVeh",
-		"Description": "Sets whether a vehicle will spawn at its current location or wherever a player leaves it",
+		"Description": "设置载具是在当前位置重生，还是在玩家离开它的地方重生",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehiclePark",
 		"TranslatedCommand": "VehiclePark",
-		"Description": "Sets whether a vehicle will spawn at its current location or wherever a player leaves it",
+		"Description": "设置载具是在当前位置重生，还是在玩家离开它的地方重生",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ParkVehicle",
 		"TranslatedCommand": "ParkVehicle",
-		"Description": "Sets whether a vehicle will spawn at its current location or wherever a player leaves it",
+		"Description": "设置载具是在当前位置重生，还是在玩家离开它的地方重生",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehRespawnAll",
 		"TranslatedCommand": "VehRespawnAll",
-		"Description": "Respawns all vehicles (also respawns all traffic vehicles)",
+		"Description": "重生所有载具（同时重生所有交通载具）",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehRespawnEmpty",
 		"TranslatedCommand": "VehRespawnEmpty",
-		"Description": "Respawns all empty/unoccupied vehicles",
+		"Description": "重生所有空置/无人使用的载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehRespawnJob",
 		"TranslatedCommand": "VehRespawnJob",
-		"Description": "Respawns all job vehicles",
+		"Description": "重生所有职业载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehRespawnPlr",
 		"TranslatedCommand": "VehRespawnPlr",
-		"Description": "Respawns all player-owned vehicles",
+		"Description": "重生所有玩家拥有的载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehRespawnClan",
 		"TranslatedCommand": "VehRespawnClan",
-		"Description": "Respawns all clan-owned vehicles",
+		"Description": "重生所有帮派拥有的载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehRespawnPublic",
 		"TranslatedCommand": "VehRespawnPublic",
-		"Description": "Respawns all public vehicles",
+		"Description": "重生所有公共载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehRespawnBiz",
 		"TranslatedCommand": "VehRespawnBiz",
-		"Description": "Respawns all business-owned vehicles",
+		"Description": "重生所有产业拥有的载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehRespawn",
 		"TranslatedCommand": "VehRespawn",
-		"Description": "Respawns your current vehicle",
+		"Description": "重生你当前的载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehReloadAll",
 		"TranslatedCommand": "VehReloadAll",
-		"Description": "Deletes and reloads all vehicles from database",
+		"Description": "删除并从数据库重新加载所有载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "CarRespawnAll",
 		"TranslatedCommand": "CarRespawnAll",
-		"Description": "Respawns all vehicles (also respawns all traffic vehicles)",
+		"Description": "重生所有载具（同时重生所有交通载具）",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "CarRespawnEmpty",
 		"TranslatedCommand": "CarRespawnEmpty",
-		"Description": "Respawns all empty/unoccupied vehicles",
+		"Description": "重生所有空置/无人使用的载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "CarRespawnJob",
 		"TranslatedCommand": "CarRespawnJob",
-		"Description": "Respawns all job vehicles",
+		"Description": "重生所有职业载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "CarRespawnPlr",
 		"TranslatedCommand": "CarRespawnPlr",
-		"Description": "Respawns all player-owned vehicles",
+		"Description": "重生所有玩家拥有的载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "CarRespawnClan",
 		"TranslatedCommand": "CarRespawnClan",
-		"Description": "Respawns all clan-owned vehicles",
+		"Description": "重生所有帮派拥有的载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "CarRespawnPublic",
 		"TranslatedCommand": "CarRespawnPublic",
-		"Description": "Respawns all public vehicles",
+		"Description": "重生所有公共载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "CarRespawnBiz",
 		"TranslatedCommand": "CarRespawnBiz",
-		"Description": "Respawns all business-owned vehicles",
+		"Description": "重生所有产业拥有的载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "CarRespawn",
 		"TranslatedCommand": "CarRespawn",
-		"Description": "Respawns your current vehicle",
+		"Description": "重生你当前的载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "CarReloadAll",
 		"TranslatedCommand": "CarReloadAll",
-		"Description": "Deletes and reloads all vehicles from database",
+		"Description": "删除并从数据库重新加载所有载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehRent",
 		"TranslatedCommand": "VehRent",
-		"Description": "Starts renting your current vehicle (if rentable)",
+		"Description": "开始租用你当前的载具（如可租用）",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "RentVeh",
 		"TranslatedCommand": "RentVeh",
-		"Description": "Starts renting your current vehicle (if rentable)",
+		"Description": "开始租用你当前的载具（如可租用）",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehicleRent",
 		"TranslatedCommand": "VehicleRent",
-		"Description": "Starts renting your current vehicle (if rentable)",
+		"Description": "开始租用你当前的载具（如可租用）",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "RentVehicle",
 		"TranslatedCommand": "RentVehicle",
-		"Description": "Starts renting your current vehicle (if rentable)",
+		"Description": "开始租用你当前的载具（如可租用）",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehRentprice",
 		"TranslatedCommand": "VehRentprice",
-		"Description": "Sets your vehicle's rent price",
-		"SyntaxString": ""
+		"Description": "设置你载具的租金",
+		"SyntaxString": "<金额>"
 	},
 	{
 		"Command": "VehBuyprice",
 		"TranslatedCommand": "VehBuyprice",
-		"Description": "Sets your vehicle's rent price",
-		"SyntaxString": ""
+		"Description": "设置你所在的车行车辆的购买价格",
+		"SyntaxString": "<金额>"
 	},
 	{
 		"Command": "VehicleBuyprice",
 		"TranslatedCommand": "VehicleBuyprice",
-		"Description": "Sets your vehicle's rent price",
+		"Description": "设置你载具的租金",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehPrice",
 		"TranslatedCommand": "VehPrice",
-		"Description": "Sets your vehicle's rent price",
+		"Description": "设置你载具的租金",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehiclePrice",
 		"TranslatedCommand": "VehiclePrice",
-		"Description": "Sets your vehicle's rent price",
+		"Description": "设置你载具的租金",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "RentPriceVeh",
 		"TranslatedCommand": "RentPriceVeh",
-		"Description": "Sets your vehicle's rent price",
+		"Description": "设置你载具的租金",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BuyPriceVeh",
 		"TranslatedCommand": "BuyPriceVeh",
-		"Description": "Sets your vehicle's rent price",
+		"Description": "设置你载具的租金",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "StopRentVeh",
 		"TranslatedCommand": "StopRentVeh",
-		"Description": "Stops renting your vehicle",
+		"Description": "停止租用你的载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehStopRent",
 		"TranslatedCommand": "VehStopRent",
-		"Description": "Stops renting your vehicle",
+		"Description": "停止租用你的载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehicleRentPrice",
 		"TranslatedCommand": "VehicleRentPrice",
-		"Description": "Sets your vehicle's rent price",
+		"Description": "设置你载具的租金",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehicleStopRent",
 		"TranslatedCommand": "VehicleStopRent",
-		"Description": "Stops renting your vehicle",
+		"Description": "停止租用你的载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehBuy",
 		"TranslatedCommand": "VehBuy",
-		"Description": "Purchases your vehicle",
+		"Description": "购买你的载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehicleBuy",
 		"TranslatedCommand": "VehicleBuy",
-		"Description": "Purchases your vehicle",
+		"Description": "购买你的载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BuyVeh",
 		"TranslatedCommand": "BuyVeh",
-		"Description": "Purchases your vehicle",
+		"Description": "购买你的载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BuyVehicle",
 		"TranslatedCommand": "BuyVehicle",
-		"Description": "Purchases your vehicle",
+		"Description": "购买你的载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehColour",
 		"TranslatedCommand": "VehColour",
-		"Description": "Sets a vehicle's colour",
-		"SyntaxString": "<colour1> <colour2>"
+		"Description": "设置载具的颜色",
+		"SyntaxString": "<颜色1> <颜色2>"
 	},
 	{
 		"Command": "VehicleColour",
 		"TranslatedCommand": "VehicleColour",
-		"Description": "Sets a vehicle's colour",
-		"SyntaxString": "<colour1> <colour2>"
+		"Description": "设置载具的颜色",
+		"SyntaxString": "<颜色1> <颜色2>"
 	},
 	{
 		"Command": "VehicleUpgrade",
 		"TranslatedCommand": "VehicleUpgrade",
-		"Description": "Sets a vehicle's upgrades",
-		"SyntaxString": "<slot 0-13> <upgrade 0-2>"
+		"Description": "设置载具的改装",
+		"SyntaxString": "<栏位 0-13> <改装 0-2>"
 	},
 	{
 		"Command": "VehUpgrade",
 		"TranslatedCommand": "VehUpgrade",
-		"Description": "Sets a vehicle's upgrades",
-		"SyntaxString": "<slot 0-13> <upgrade 0-2>"
+		"Description": "设置载具的改装",
+		"SyntaxString": "<栏位 0-13> <改装 0-2>"
 	},
 	{
 		"Command": "VehLivery",
 		"TranslatedCommand": "VehLivery",
-		"Description": "Sets your vehicle's livery/paintjob",
-		"SyntaxString": "<livery id>"
+		"Description": "设置你载具的涂装/喷漆",
+		"SyntaxString": "<涂装 ID>"
 	},
 	{
 		"Command": "VehicleLivery",
 		"TranslatedCommand": "VehicleLivery",
-		"Description": "Sets your vehicle's livery/paintjob",
-		"SyntaxString": "<livery id>"
+		"Description": "设置你载具的涂装/喷漆",
+		"SyntaxString": "<涂装 ID>"
 	},
 	{
 		"Command": "VehRepair",
 		"TranslatedCommand": "VehRepair",
-		"Description": "Repairs your vehicle",
+		"Description": "修理你的载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehicleRepair",
 		"TranslatedCommand": "VehicleRepair",
-		"Description": "Repairs your vehicle",
+		"Description": "修理你的载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "RepairVeh",
 		"TranslatedCommand": "RepairVeh",
-		"Description": "Repairs your vehicle",
+		"Description": "修理你的载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "RepairVehicle",
 		"TranslatedCommand": "RepairVehicle",
-		"Description": "Repairs your vehicle",
+		"Description": "修理你的载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Passenger",
 		"TranslatedCommand": "Passenger",
-		"Description": "Enters a vehicle as passenger",
+		"Description": "以乘客身份进入载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "MyVehicles",
 		"TranslatedCommand": "MyVehicles",
-		"Description": "Shows all vehicles owned by you",
+		"Description": "显示你拥有的所有载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "MyVeh",
 		"TranslatedCommand": "MyVeh",
-		"Description": "Shows all vehicles owned by you",
+		"Description": "显示你拥有的所有载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "MyVehicle",
 		"TranslatedCommand": "MyVehicle",
-		"Description": "Shows all vehicles owned by you",
+		"Description": "显示你拥有的所有载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ClanVehicles",
 		"TranslatedCommand": "ClanVehicles",
-		"Description": "Shows all vehicles owned by your clan",
+		"Description": "显示你帮派拥有的所有载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ClanVeh",
 		"TranslatedCommand": "ClanVeh",
-		"Description": "Shows all vehicles owned by your clan",
+		"Description": "显示你帮派拥有的所有载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ClanVehicle",
 		"TranslatedCommand": "ClanVehicle",
-		"Description": "Shows all vehicles owned by your clan",
+		"Description": "显示你帮派拥有的所有载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "JobVehicles",
 		"TranslatedCommand": "JobVehicles",
-		"Description": "Shows all vehicles owned by your job",
+		"Description": "显示你职业拥有的所有载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "JobVeh",
 		"TranslatedCommand": "JobVeh",
-		"Description": "Shows all vehicles owned by your job",
+		"Description": "显示你职业拥有的所有载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "JobVehicle",
 		"TranslatedCommand": "JobVehicle",
-		"Description": "Shows all vehicles owned by your job",
+		"Description": "显示你职业拥有的所有载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizVehicle",
 		"TranslatedCommand": "BizVehicle",
-		"Description": "Shows all vehicles owned by your business",
+		"Description": "显示你产业拥有的所有载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizVeh",
 		"TranslatedCommand": "BizVeh",
-		"Description": "Shows all vehicles owned by your business",
+		"Description": "显示你产业拥有的所有载具",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehScenario",
 		"TranslatedCommand": "VehScenario",
-		"Description": "Sets your vehicle to a scenario",
-		"SyntaxString": "<scenario name/id>"
+		"Description": "将你的载具设置到一个场景中",
+		"SyntaxString": "<场景名称/ID>"
 	},
 	{
 		"Command": "VehExport",
 		"TranslatedCommand": "VehExport",
-		"Description": "Sells your vehicle to export service",
+		"Description": "将你的载具卖给出口服务",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ExportVeh",
 		"TranslatedCommand": "ExportVeh",
-		"Description": "Sells your vehicle to export service",
+		"Description": "将你的载具卖给出口服务",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Trunk",
 		"TranslatedCommand": "Trunk",
-		"Description": "Opens/closes your vehicle's trunk",
+		"Description": "打开/关闭你载具的后备箱",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "SellVehicle",
 		"TranslatedCommand": "SellVehicle",
-		"Description": "Sells your vehicle to another player",
+		"Description": "将你的载具卖给另一名玩家",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "SellVeh",
 		"TranslatedCommand": "SellVeh",
-		"Description": "Sells your vehicle to another player",
+		"Description": "将你的载具卖给另一名玩家",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "DriveToBiz",
 		"TranslatedCommand": "DriveToBiz",
-		"Description": "Drives your vehicle to a business",
+		"Description": "将你的载具开往某个产业",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "DriveToLoc",
 		"TranslatedCommand": "DriveToLoc",
-		"Description": "Drives your vehicle to a location",
+		"Description": "将你的载具开往某个地点",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehTypeMass",
 		"TranslatedCommand": "VehTypeMass",
-		"Description": "Sets the mass of a vehicle (used for towing)",
+		"Description": "设置载具的质量（用于拖车）",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehTypeHorsePower",
 		"TranslatedCommand": "VehTypeHorsePower",
-		"Description": "Sets the horsepower of a vehicle (used for towing)",
+		"Description": "设置载具的马力（用于拖车）",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehTypeTrunkDistance",
 		"TranslatedCommand": "VehTypeTrunkDistance",
-		"Description": "Sets the distance to use a vehicle's trunk",
+		"Description": "设置使用载具后备箱的距离",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehTypeTrunkCapacity",
 		"TranslatedCommand": "VehTypeTrunkCapacity",
-		"Description": "Sets the capacity of a vehicle's trunk (in kilograms)",
+		"Description": "设置载具后备箱的容量（千克）",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehTypeDashCapacity",
 		"TranslatedCommand": "VehTypeDashCapacity",
-		"Description": "Sets the capacity of a vehicle's dash compartment (in kilograms)",
+		"Description": "设置载具仪表台储物格的容量（千克）",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehTypeFuelCapacity",
 		"TranslatedCommand": "VehTypeFuelCapacity",
-		"Description": "Sets the fuel capacity of a vehicle (in liters)",
+		"Description": "设置载具的油箱容量（升）",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehTypeFuelConsumption",
 		"TranslatedCommand": "VehTypeFuelConsumption",
-		"Description": "Sets the fuel consumption of a vehicle (in liters per 100km)",
+		"Description": "设置载具的油耗（升/100 公里）",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehTypeLockable",
 		"TranslatedCommand": "VehTypeLockable",
-		"Description": "Sets whether a vehicle type can be locked (usually disabled for motorcycles)",
+		"Description": "设置载具类型是否可以上锁（摩托车通常禁用）",
 		"SyntaxString": ""
+	},
+	{
+		"Command": "TaskLaps",
+		"TranslatedCommand": "TaskLaps",
+		"Description": "设置竞速任务中赛车手需要完成的圈数（经过 RaceFinish 步骤）",
+		"SyntaxString": "<金额>"
+	},
+	{
+		"Command": "TaskFlags",
+		"TranslatedCommand": "TaskFlags",
+		"Description": "设置任务的标志（StartableByPlayers 允许玩家通过 /EventHost 发起该任务）",
+		"SyntaxString": "[标志名称]"
+	},
+	{
+		"Command": "TaskOwnVehTypes",
+		"TranslatedCommand": "TaskOwnVehTypes",
+		"Description": "切换玩家在任务中可使用的自有载具类型（需要 AllowOwnVehicle 任务标志）。未设置类型则允许任何载具",
+		"SyntaxString": "[载具类型名称/ID | clear]"
+	},
+	{
+		"Command": "TaskRequireBizType",
+		"TranslatedCommand": "TaskRequireBizType",
+		"Description": "切换玩家（或其帮派）开始任务所需拥有的产业类型（需要 RequireBusiness 任务标志）。未设置类型则允许任何产业",
+		"SyntaxString": "[产业类型 | clear]"
+	},
+	{
+		"Command": "EventList",
+		"TranslatedCommand": "EventList",
+		"Description": "显示你所在活动地点正在举办的活动",
+		"SyntaxString": ""
+	},
+	{
+		"Command": "EventHost",
+		"TranslatedCommand": "EventHost",
+		"Description": "在你所在的活动地点举办玩家活动（比赛等）",
+		"SyntaxString": "<名称>"
+	},
+	{
+		"Command": "EventJoin",
+		"TranslatedCommand": "EventJoin",
+		"Description": "加入你所在活动地点正在举办的活动",
+		"SyntaxString": ""
+	},
+	{
+		"Command": "EventLeave",
+		"TranslatedCommand": "EventLeave",
+		"Description": "离开你所在的活动",
+		"SyntaxString": ""
+	},
+	{
+		"Command": "EventStart",
+		"TranslatedCommand": "EventStart",
+		"Description": "为所有已加入的人开始你举办的活动",
+		"SyntaxString": ""
+	},
+	{
+		"Command": "EventGo",
+		"TranslatedCommand": "EventGo",
+		"Description": "为你举办的活动开始比赛倒计时",
+		"SyntaxString": ""
+	},
+	{
+		"Command": "EventKick",
+		"TranslatedCommand": "EventKick",
+		"Description": "将玩家踢出你举办的活动（踢出大厅的主持人会取消该大厅）",
+		"SyntaxString": "<玩家名称/ID> [原因]"
+	},
+	{
+		"Command": "EventCancel",
+		"TranslatedCommand": "EventCancel",
+		"Description": "取消你举办的活动",
+		"SyntaxString": ""
+	},
+	{
+		"Command": "TaskStepDistance",
+		"TranslatedCommand": "TaskStepDistance",
+		"Description": "设置玩家需要靠近到多近才算到达任务步骤（你当前的步骤，或指定的步骤）",
+		"SyntaxString": "<距离> [步骤名称/ID]"
+	},
+	{
+		"Command": "EventMinPlayers",
+		"TranslatedCommand": "EventMinPlayers",
+		"Description": "设置开始任务活动所需的最少玩家数（你当前的任务，或指定的任务）",
+		"SyntaxString": "<数量> [任务名称/ID]"
+	},
+	{
+		"Command": "EventMaxPlayers",
+		"TranslatedCommand": "EventMaxPlayers",
+		"Description": "设置可加入任务活动的最多玩家数（你当前的任务，或指定的任务）",
+		"SyntaxString": "<数量，0 表示按起跑位数量> [任务名称/ID]"
+	},
+	{
+		"Command": "VehTask",
+		"TranslatedCommand": "VehTask",
+		"Description": "将载具设为归某个任务所有（任务/活动开始后仅参与者可驾驶）",
+		"SyntaxString": "<任务名称/ID>"
 	}
 ]

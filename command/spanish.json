@@ -93,7 +93,7 @@
 		"Command": "ChatScroll",
 		"TranslatedCommand": "Chatlineas",
 		"Description": "Establece cuántas líneas del cuadro de chat se deben desplazar a la vez cuando se usan las teclas Re Pág/Av Pág",
-		"SyntaxString": "<number of lines>"
+		"SyntaxString": "<número de líneas>"
 	},
 	{
 		"Command": "ChatAutoHide",
@@ -134,13 +134,13 @@
 	{
 		"Command": "ChatEmoji",
 		"TranslatedCommand": "ChatEmoji",
-		"Description": "Turns on/off automatic emoji",
+		"Description": "Activa o desactiva los emojis automáticos",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Emoji",
 		"TranslatedCommand": "Emoji",
-		"Description": "Turns on/off automatic emoji",
+		"Description": "Activa o desactiva los emojis automáticos",
 		"SyntaxString": ""
 	},
 	{
@@ -201,7 +201,7 @@
 		"Command": "ActivityChance",
 		"TranslatedCommand": "ActivityChance",
 		"Description": "Establece la probabilidad de que se habilite una actividad cuando la aleatorización está activada",
-		"SyntaxString": "<activity name> <0-100 percent>"
+		"SyntaxString": "<nombre de la actividad> <porcentaje 0-100>"
 	},
 	{
 		"Command": "ActivityRandom",
@@ -261,7 +261,7 @@
 		"Command": "E",
 		"TranslatedCommand": "E",
 		"Description": "usar una animación",
-		"SyntaxString": "<animation name>"
+		"SyntaxString": "<nombre de la animación>"
 	},
 	{
 		"Command": "Anims",
@@ -489,7 +489,7 @@
 		"Command": "BizBuyPrice",
 		"TranslatedCommand": "BizBuyPrice",
 		"Description": "Cambia el precio para comprar el negocio.",
-		"SyntaxString": "<amount>"
+		"SyntaxString": "<cantidad>"
 	},
 	{
 		"Command": "BizForSale",
@@ -500,156 +500,156 @@
 	{
 		"Command": "BizBlip",
 		"TranslatedCommand": "BizBlip",
-		"Description": "Sets the business blip display",
-		"SyntaxString": "<type name/model id>"
+		"Description": "Establece el blip del negocio en el mapa",
+		"SyntaxString": "<nombre del tipo/id del modelo>"
 	},
 	{
 		"Command": "BizPickup",
 		"TranslatedCommand": "BizPickup",
-		"Description": "Sets the business pickup display",
-		"SyntaxString": "<type name/model id>"
+		"Description": "Establece el pickup del negocio",
+		"SyntaxString": "<nombre del tipo/id del modelo>"
 	},
 	{
 		"Command": "BizInfo",
 		"TranslatedCommand": "BizInfo",
-		"Description": "Shows business information",
-		"SyntaxString": "[business id]"
+		"Description": "Muestra la información del negocio",
+		"SyntaxString": "[id del negocio]"
 	},
 	{
 		"Command": "BizFloorItems",
 		"TranslatedCommand": "BizFloorItems",
-		"Description": "Shows all business floor items (for sale) to a player",
-		"SyntaxString": "[business id]"
+		"Description": "Muestra a un jugador todos los objetos del piso del negocio (en venta)",
+		"SyntaxString": "[id del negocio]"
 	},
 	{
 		"Command": "BizStorageItems",
 		"TranslatedCommand": "BizStorageItems",
-		"Description": "Shows all business storage items (i.e. back room) to a player",
-		"SyntaxString": "[business id]"
+		"Description": "Muestra a un jugador todos los objetos del almacén del negocio (es decir, la trastienda)",
+		"SyntaxString": "[id del negocio]"
 	},
 	{
 		"Command": "BizEntrance",
 		"TranslatedCommand": "BizEntrance",
-		"Description": "Moves the entrance (exterior point) of the business",
+		"Description": "Mueve la entrada (punto exterior) del negocio",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizExit",
 		"TranslatedCommand": "BizExit",
-		"Description": "Moves the exit (interior point) of the business",
+		"Description": "Mueve la salida (punto interior) del negocio",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizIntType",
 		"TranslatedCommand": "BizIntType",
-		"Description": "Changes the business interior",
-		"SyntaxString": "<interior template name/business id>"
+		"Description": "Cambia el interior del negocio",
+		"SyntaxString": "<nombre de la plantilla de interior/id del negocio>"
 	},
 	{
 		"Command": "BizDefaultItems",
 		"TranslatedCommand": "BizDefaultItems",
-		"Description": "Gives the business the default items based on template name",
-		"SyntaxString": "<item template>"
+		"Description": "Da al negocio los objetos predeterminados según el nombre de la plantilla",
+		"SyntaxString": "<plantilla de objetos>"
 	},
 	{
 		"Command": "BizDelFloorItems",
 		"TranslatedCommand": "BizDelFloorItems",
-		"Description": "Destroys all items on the business floor (for-sale items)",
+		"Description": "Destruye todos los objetos del piso del negocio (objetos en venta)",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizDelStorageItems",
 		"TranslatedCommand": "BizDelStorageItems",
-		"Description": "Destroys all items in the business's storage",
+		"Description": "Destruye todos los objetos del almacén del negocio",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "NearBiz",
 		"TranslatedCommand": "NearBiz",
-		"Description": "Shows all businesses within X meters",
-		"SyntaxString": "[distance]"
+		"Description": "Muestra todos los negocios a menos de X metros",
+		"SyntaxString": "[distancia]"
 	},
 	{
 		"Command": "NearBizs",
 		"TranslatedCommand": "NearBizs",
-		"Description": "Shows all businesses within X meters",
-		"SyntaxString": "[distance]"
+		"Description": "Muestra todos los negocios a menos de X metros",
+		"SyntaxString": "[distancia]"
 	},
 	{
 		"Command": "NearBusiness",
 		"TranslatedCommand": "NearBusiness",
-		"Description": "Shows all businesses within X meters",
-		"SyntaxString": "[distance]"
+		"Description": "Muestra todos los negocios a menos de X metros",
+		"SyntaxString": "[distancia]"
 	},
 	{
 		"Command": "NearBusinesses",
 		"TranslatedCommand": "NearBusinesses",
-		"Description": "Shows all businesses within X meters",
+		"Description": "Muestra todos los negocios a menos de X metros",
 		"SyntaxString": "[Distancia]"
 	},
 	{
 		"Command": "MyBizs",
 		"TranslatedCommand": "Minegocio",
-		"Description": "Shows all businesses you own",
+		"Description": "Muestra todos los negocios que posees",
 		"SyntaxString": "[Distancia]"
 	},
 	{
 		"Command": "MyBiz",
 		"TranslatedCommand": "Misnegocios",
-		"Description": "Shows all businesses you own",
+		"Description": "Muestra todos los negocios que posees",
 		"SyntaxString": "[Distancia]"
 	},
 	{
 		"Command": "MyBusinesses",
 		"TranslatedCommand": "MyBusinesses",
-		"Description": "Shows all businesses you own",
-		"SyntaxString": "[distance]"
+		"Description": "Muestra todos los negocios que posees",
+		"SyntaxString": "[distancia]"
 	},
 	{
 		"Command": "MyBusiness",
 		"TranslatedCommand": "MyBusiness",
-		"Description": "Shows all businesses you own",
-		"SyntaxString": "[distance]"
+		"Description": "Muestra todos los negocios que posees",
+		"SyntaxString": "[distancia]"
 	},
 	{
 		"Command": "ClanBizs",
 		"TranslatedCommand": "ClanBizs",
-		"Description": "Shows all businesses owned by your clan",
+		"Description": "Muestra todos los negocios que pertenecen a tu clan",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ClanBiz",
 		"TranslatedCommand": "Clannegocio",
-		"Description": "Shows all businesses owned by your clan",
+		"Description": "Muestra todos los negocios que pertenecen a tu clan",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ClanBusinesses",
 		"TranslatedCommand": "ClanBusinesses",
-		"Description": "Shows all businesses owned by your clan",
+		"Description": "Muestra todos los negocios que pertenecen a tu clan",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "JobBizs",
 		"TranslatedCommand": "JobBizs",
-		"Description": "Shows all businesses owned by your job",
+		"Description": "Muestra todos los negocios que pertenecen a tu trabajo",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "JobBiz",
 		"TranslatedCommand": "Trabajonegocio",
-		"Description": "Shows all businesses owned by your job",
+		"Description": "Muestra todos los negocios que pertenecen a tu trabajo",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "JobBusinesses",
 		"TranslatedCommand": "JobBusinesses",
-		"Description": "Shows all businesses owned by your job",
+		"Description": "Muestra todos los negocios que pertenecen a tu trabajo",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizVeh",
-		"TranslatedCommand": "Negocioveh",
+		"TranslatedCommand": "BizVeh",
 		"Description": "Muestra todos los vehículos de su propiedadr business",
 		"SyntaxString": ""
 	},
@@ -662,760 +662,760 @@
 	{
 		"Command": "BizAllowVeh",
 		"TranslatedCommand": "BizAllowVeh",
-		"Description": "Toggles whether vehicles are allowed to enter/exit the business",
+		"Description": "Activa o desactiva si los vehículos pueden entrar/salir del negocio",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizCombineItems",
 		"TranslatedCommand": "BizCombineItems",
-		"Description": "Combines two sets of a for-sale item into one",
-		"SyntaxString": "<item slot 1> <item slot 2>"
+		"Description": "Combina dos lotes de un objeto en venta en uno solo",
+		"SyntaxString": "<ranura de objeto 1> <ranura de objeto 2>"
 	},
 	{
 		"Command": "BizExitDistance",
 		"TranslatedCommand": "BizExitDistance",
-		"Description": "Sets the max distance the exit location to allow exiting a business",
-		"SyntaxString": "<distance>"
+		"Description": "Establece la distancia máxima a la ubicación de salida para poder salir de un negocio",
+		"SyntaxString": "<distancia>"
 	},
 	{
 		"Command": "BizEnterDistance",
 		"TranslatedCommand": "BizEnterDistance",
-		"Description": "Sets the max distance from the entrance location to allow entering a business",
-		"SyntaxString": "<distance>"
+		"Description": "Establece la distancia máxima a la ubicación de entrada para poder entrar en un negocio",
+		"SyntaxString": "<distancia>"
 	},
 	{
 		"Command": "BizExiticonDistance",
 		"TranslatedCommand": "BizExiticonDistance",
-		"Description": "Sets how far to show the business' exit icon",
-		"SyntaxString": "<distance>"
+		"Description": "Establece a qué distancia se muestra el icono de salida del negocio",
+		"SyntaxString": "<distancia>"
 	},
 	{
 		"Command": "BizEnterpickupDistance",
 		"TranslatedCommand": "BizEnterpickupDistance",
-		"Description": "Sets how far to show the business' entrance pickup",
-		"SyntaxString": "<distance>"
+		"Description": "Establece a qué distancia se muestra el pickup de entrada del negocio",
+		"SyntaxString": "<distancia>"
 	},
 	{
 		"Command": "BizEnterblipDistance",
 		"TranslatedCommand": "BizEnterblipDistance",
-		"Description": "Sets how far to show the business' entrance blip",
-		"SyntaxString": "<distance>"
+		"Description": "Establece a qué distancia se muestra el blip de entrada del negocio",
+		"SyntaxString": "<distancia>"
 	},
 	{
 		"Command": "BizAutoExit",
 		"TranslatedCommand": "BizAutoExit",
-		"Description": "Sets whether to automatically make a player exit when they get within exit range",
+		"Description": "Establece si un jugador sale automáticamente al llegar al rango de salida",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizAutoEnter",
 		"TranslatedCommand": "BizAutoEnter",
-		"Description": "Sets whether to automatically make a player enter when they get within entrance range",
+		"Description": "Establece si un jugador entra automáticamente al llegar al rango de entrada",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizType",
 		"TranslatedCommand": "BizType",
-		"Description": "Sets a business's type",
-		"SyntaxString": "<type name/id>"
+		"Description": "Establece el tipo de un negocio",
+		"SyntaxString": "<nombre del tipo/id>"
 	},
 	{
 		"Command": "BizScene",
 		"TranslatedCommand": "BizScene",
-		"Description": "Sets a business's scene description (shows to player when they enter)",
-		"SyntaxString": "<new scene description>"
+		"Description": "Establece la descripción de escena de un negocio (se muestra al jugador al entrar)",
+		"SyntaxString": "<nueva descripción de la escena>"
 	},
 	{
 		"Command": "DealCard",
 		"TranslatedCommand": "DealCard",
-		"Description": "Deals a card to a player",
+		"Description": "Reparte una carta a un jugador",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Me",
 		"TranslatedCommand": "Me",
-		"Description": "Shows a custom action message in chat",
+		"Description": "Muestra un mensaje de acción personalizado en el chat",
 		"SyntaxString": "<Texto>"
 	},
 	{
 		"Command": "Do",
 		"TranslatedCommand": "Do",
-		"Description": "Shows a custom action description in chat",
+		"Description": "Muestra una descripción de acción personalizada en el chat",
 		"SyntaxString": "<Texto>"
 	},
 	{
 		"Command": "Try",
 		"TranslatedCommand": "Try",
-		"Description": "Attempts a custom action message in chat",
+		"Description": "Intenta una acción personalizada en el chat",
 		"SyntaxString": "<Texto>"
 	},
 	{
 		"Command": "S",
 		"TranslatedCommand": "S",
-		"Description": "Shout a message to others in the area",
+		"Description": "Grita un mensaje a los demás en la zona",
 		"SyntaxString": "<Texto>"
 	},
 	{
 		"Command": "Shout",
 		"TranslatedCommand": "Shout",
-		"Description": "Shout a message to others in the area",
+		"Description": "Grita un mensaje a los demás en la zona",
 		"SyntaxString": "<Texto>"
 	},
 	{
 		"Command": "Talk",
 		"TranslatedCommand": "Talk",
-		"Description": "Say a message to others nearby",
+		"Description": "Di un mensaje a los que están cerca",
 		"SyntaxString": "<Texto>"
 	},
 	{
 		"Command": "Local",
 		"TranslatedCommand": "Local",
-		"Description": "Say a message to others nearby",
+		"Description": "Di un mensaje a los que están cerca",
 		"SyntaxString": "<Texto>"
 	},
 	{
 		"Command": "L",
 		"TranslatedCommand": "L",
-		"Description": "Say a message to others nearby",
+		"Description": "Di un mensaje a los que están cerca",
 		"SyntaxString": "<Texto>"
 	},
 	{
 		"Command": "W",
 		"TranslatedCommand": "W",
-		"Description": "Whisper a message to players very close to you",
+		"Description": "Susurra un mensaje a los jugadores muy cerca de ti",
 		"SyntaxString": "<Texto>"
 	},
 	{
 		"Command": "Whisper",
 		"TranslatedCommand": "Whisper",
-		"Description": "Whisper a message to players very close to you",
+		"Description": "Susurra un mensaje a los jugadores muy cerca de ti",
 		"SyntaxString": "<Texto>"
 	},
 	{
 		"Command": "Clanchat",
 		"TranslatedCommand": "Clanchat",
-		"Description": "Sends an OOC chat message to members in your clan",
+		"Description": "Envía un mensaje de chat OOC a los miembros de tu clan",
 		"SyntaxString": "<Texto>"
 	},
 	{
 		"Command": "Clan",
 		"TranslatedCommand": "Clan",
-		"Description": "Sends an OOC chat message to members in your clan",
+		"Description": "Envía un mensaje de chat OOC a los miembros de tu clan",
 		"SyntaxString": "<Texto>"
 	},
 	{
 		"Command": "C",
 		"TranslatedCommand": "C",
-		"Description": "Sends an OOC chat message to members in your clan",
+		"Description": "Envía un mensaje de chat OOC a los miembros de tu clan",
 		"SyntaxString": "<Texto>"
 	},
 	{
 		"Command": "M",
 		"TranslatedCommand": "M",
-		"Description": "Shouts a message over a megaphone (portable bullhorn/loudspeaker)",
+		"Description": "Grita un mensaje por un megáfono (altavoz portátil)",
 		"SyntaxString": "<Texto>"
 	},
 	{
 		"Command": "Megaphone",
 		"TranslatedCommand": "Megaphone",
-		"Description": "Shouts a message over a megaphone (portable bullhorn/loudspeaker)",
+		"Description": "Grita un mensaje por un megáfono (altavoz portátil)",
 		"SyntaxString": "<Texto>"
 	},
 	{
 		"Command": "PM",
 		"TranslatedCommand": "PM",
-		"Description": "Sends a private message to a player",
+		"Description": "Envía un mensaje privado a un jugador",
 		"SyntaxString": "<Jugador Nombre/id> <Texto>"
 	},
 	{
 		"Command": "DM",
 		"TranslatedCommand": "DM",
-		"Description": "Sends a private message to a player",
+		"Description": "Envía un mensaje privado a un jugador",
 		"SyntaxString": "<Jugador Nombre/id> <Texto>"
 	},
 	{
 		"Command": "Msg",
 		"TranslatedCommand": "Msg",
-		"Description": "Sends a private message to a player",
+		"Description": "Envía un mensaje privado a un jugador",
 		"SyntaxString": "<Jugador Nombre/id> <Texto>"
 	},
 	{
 		"Command": "Reply",
 		"TranslatedCommand": "Reply",
-		"Description": "Replies to the last private message you received",
+		"Description": "Responde al último mensaje privado que recibiste",
 		"SyntaxString": "<Texto>"
 	},
 	{
 		"Command": "B",
 		"TranslatedCommand": "B",
-		"Description": "Local OOC (out of character) chat, shows to players in proximity",
+		"Description": "Chat OOC local (fuera del personaje), visible para los jugadores cercanos",
 		"SyntaxString": "<Texto>"
 	},
 	{
 		"Command": "O",
 		"TranslatedCommand": "O",
-		"Description": "Global OOC (out of character) chat, shows to all players",
+		"Description": "Chat OOC global (fuera del personaje), visible para todos los jugadores",
 		"SyntaxString": "<Texto>"
 	},
 	{
 		"Command": "AME",
 		"TranslatedCommand": "AME",
-		"Description": "Shows a custom action message above your head",
+		"Description": "Muestra un mensaje de acción personalizado sobre tu cabeza",
 		"SyntaxString": "<Texto>"
 	},
 	{
 		"Command": "AddClan",
 		"TranslatedCommand": "AddClan",
-		"Description": "Creates an new empty, unowned clan.",
+		"Description": "Crea un nuevo clan vacío y sin dueño.",
 		"SyntaxString": "<Nombre>"
 	},
 	{
 		"Command": "DelClan",
 		"TranslatedCommand": "DelClan",
-		"Description": "Deletes a clan by ID or name",
-		"SyntaxString": "<clan id>"
+		"Description": "Elimina un clan por ID o nombre",
+		"SyntaxString": "<id del clan>"
 	},
 	{
 		"Command": "Clans",
 		"TranslatedCommand": "Clans",
-		"Description": "List clans (search by partial name, if provided)",
-		"SyntaxString": "[search text]"
+		"Description": "Lista los clanes (busca por nombre parcial, si se indica)",
+		"SyntaxString": "[texto de búsqueda]"
 	},
 	{
 		"Command": "ClanRanks",
 		"TranslatedCommand": "ClanRanks",
-		"Description": "Shows a list of a clan's ranks",
-		"SyntaxString": "[clan name]"
+		"Description": "Muestra la lista de rangos de un clan",
+		"SyntaxString": "[nombre del clan]"
 	},
 	{
 		"Command": "ClanFlags",
 		"TranslatedCommand": "ClanFlags",
-		"Description": "Shows a list of clan permission flags",
+		"Description": "Muestra la lista de flags de permisos de clan",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "AddClanRank",
 		"TranslatedCommand": "AddClanRank",
-		"Description": "Adds a clan rank",
+		"Description": "Añade un rango de clan",
 		"SyntaxString": "<Nombre> <Nivel>"
 	},
 	{
 		"Command": "DelClanRank",
 		"TranslatedCommand": "DelClanRank",
-		"Description": "Removes a clan rank",
+		"Description": "Elimina un rango de clan",
 		"SyntaxString": "<Nombre>"
 	},
 	{
 		"Command": "ClanWebhook",
 		"TranslatedCommand": "ClanWebhook",
-		"Description": "Sets a discord webhook for the clan",
+		"Description": "Establece un webhook de Discord para el clan",
 		"SyntaxString": "<url>"
 	},
 	{
 		"Command": "ClanWebhookFlags",
 		"TranslatedCommand": "ClanWebhookFlags",
-		"Description": "Sets which events are sent to the clan's discord webhook",
-		"SyntaxString": "<flag name>"
+		"Description": "Establece qué eventos se envían al webhook de Discord del clan",
+		"SyntaxString": "<nombre del flag>"
 	},
 	{
 		"Command": "ClanOwner",
 		"TranslatedCommand": "ClanOwner",
-		"Description": "Gives ownership of the clan to a player",
+		"Description": "Da la propiedad del clan a un jugador",
 		"SyntaxString": "<Jugador Nombre/id> <clan nombre/id>"
 	},
 	{
 		"Command": "ClanTag",
 		"TranslatedCommand": "ClanTag",
-		"Description": "Sets a clan's main tag",
-		"SyntaxString": "<tag>"
+		"Description": "Establece la etiqueta principal de un clan",
+		"SyntaxString": "<etiqueta>"
 	},
 	{
 		"Command": "ClanName",
 		"TranslatedCommand": "ClanName",
-		"Description": "Sets a clan's name",
+		"Description": "Establece el nombre de un clan",
 		"SyntaxString": "<Nombre>"
 	},
 	{
 		"Command": "ClanRankTag",
 		"TranslatedCommand": "ClanRankTag",
-		"Description": "Sets a clan rank's custom tag",
+		"Description": "Establece la etiqueta personalizada de un rango de clan",
 		"SyntaxString": "<Rango Nombre/id> <tag>"
 	},
 	{
 		"Command": "ClanRankWage",
 		"TranslatedCommand": "ClanRankWage",
-		"Description": "Sets a clan rank's pay (paid every payday from clan bank)",
+		"Description": "Establece la paga de un rango de clan (se paga cada día de pago desde el banco del clan)",
 		"SyntaxString": "<Rango name/id> <amount per payday>"
 	},
 	{
 		"Command": "ClanRankPay",
 		"TranslatedCommand": "ClanRankPay",
-		"Description": "Sets a clan rank's pay (paid every payday from clan bank)",
-		"SyntaxString": "<rank name/id> <amount per payday>"
+		"Description": "Establece la paga de un rango de clan (se paga cada día de pago desde el banco del clan)",
+		"SyntaxString": "<nombre/id del rango> <cantidad por día de pago>"
 	},
 	{
 		"Command": "ClanRankName",
 		"TranslatedCommand": "ClanRankName",
-		"Description": "Sets a clan rank's title",
+		"Description": "Establece el título de un rango de clan",
 		"SyntaxString": "<Rango name/id> <new name>"
 	},
 	{
 		"Command": "ClanRankLevel",
 		"TranslatedCommand": "ClanRankLevel",
-		"Description": "Sets a clan rank's level",
+		"Description": "Establece el nivel de un rango de clan",
 		"SyntaxString": "<Rango name/id> <new level>"
 	},
 	{
 		"Command": "AddClanRankFlag",
 		"TranslatedCommand": "AddClanRankFlag",
-		"Description": "Gives a clan rank a clan permission.",
-		"SyntaxString": "<rank name/id> <flag name>"
+		"Description": "Da un permiso de clan a un rango de clan.",
+		"SyntaxString": "<nombre/id del rango> <nombre del flag>"
 	},
 	{
 		"Command": "ClanRankFlags",
 		"TranslatedCommand": "ClanRankFlags",
-		"Description": "Lists a clan rank's permission flags",
-		"SyntaxString": "<rank name/id>"
+		"Description": "Lista los flags de permisos de un rango de clan",
+		"SyntaxString": "<nombre/id del rango>"
 	},
 	{
 		"Command": "DelClanRankFlag",
 		"TranslatedCommand": "DelClanRankFlag",
-		"Description": "Takes a clan permission from a clan rank",
-		"SyntaxString": "<rank name/id> <flag name>"
+		"Description": "Quita un permiso de clan a un rango de clan",
+		"SyntaxString": "<nombre/id del rango> <nombre del flag>"
 	},
 	{
 		"Command": "ClanSetRank",
 		"TranslatedCommand": "ClanSetRank",
-		"Description": "Sets the rank of a clan member",
-		"SyntaxString": "<player name/id> <rank name>"
+		"Description": "Establece el rango de un miembro del clan",
+		"SyntaxString": "<nombre/id del jugador> <nombre del rango>"
 	},
 	{
 		"Command": "ClanRank",
 		"TranslatedCommand": "ClanRank",
-		"Description": "Sets the rank of a clan member",
-		"SyntaxString": "<player name/id> <rank name>"
+		"Description": "Establece el rango de un miembro del clan",
+		"SyntaxString": "<nombre/id del jugador> <nombre del rango>"
 	},
 	{
 		"Command": "ClanInvite",
 		"TranslatedCommand": "ClanInvite",
-		"Description": "Invites a player to a clan",
+		"Description": "Invita a un jugador a un clan",
 		"SyntaxString": "<Jugador name/id>"
 	},
 	{
 		"Command": "ClanHire",
 		"TranslatedCommand": "ClanHire",
-		"Description": "Invites a player to a clan",
+		"Description": "Invita a un jugador a un clan",
 		"SyntaxString": "<Jugador name/id>"
 	},
 	{
 		"Command": "ClanUninvite",
 		"TranslatedCommand": "ClanUninvite",
-		"Description": "Removes a player from their clan",
+		"Description": "Expulsa a un jugador de su clan",
 		"SyntaxString": "<Jugador name/id>"
 	},
 	{
 		"Command": "ClanFire",
 		"TranslatedCommand": "ClanFire",
-		"Description": "Removes a player from their clan",
+		"Description": "Expulsa a un jugador de su clan",
 		"SyntaxString": "<Jugador name/id>"
 	},
 	{
 		"Command": "LeaveClan",
 		"TranslatedCommand": "LeaveClan",
-		"Description": "Removes you from your clan",
+		"Description": "Te saca de tu clan",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "QuitClan",
 		"TranslatedCommand": "QuitClan",
-		"Description": "Removes you from your clan",
+		"Description": "Te saca de tu clan",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ClanLeave",
 		"TranslatedCommand": "ClanLeave",
-		"Description": "Removes you from your clan",
+		"Description": "Te saca de tu clan",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ClanMembers",
 		"TranslatedCommand": "Clanmiembros",
-		"Description": "Shows a list of all clan members",
+		"Description": "Muestra la lista de todos los miembros del clan",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ClanInfo",
 		"TranslatedCommand": "ClanInfo",
-		"Description": "Shows information about a clan",
-		"SyntaxString": "[clan name/id]"
+		"Description": "Muestra información sobre un clan",
+		"SyntaxString": "[nombre/id del clan]"
 	},
 	{
 		"Command": "ClanTax",
 		"TranslatedCommand": "ClanTax",
-		"Description": "Shows your clan's current tax",
+		"Description": "Muestra el impuesto actual de tu clan",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "CMDTypeEnable",
 		"TranslatedCommand": "CMDTypeEnable",
-		"Description": "Enables all commands by type.",
-		"SyntaxString": "<type>"
+		"Description": "Activa todos los comandos de un tipo.",
+		"SyntaxString": "<tipo>"
 	},
 	{
 		"Command": "CMDTypeDisable",
 		"TranslatedCommand": "CMDTypeDisable",
-		"Description": "Disables all commands by type.",
-		"SyntaxString": "<type>"
+		"Description": "Desactiva todos los comandos de un tipo.",
+		"SyntaxString": "<tipo>"
 	},
 	{
 		"Command": "CMDEnable",
 		"TranslatedCommand": "CMDEnable",
-		"Description": "Enable a specific command",
-		"SyntaxString": "<command>"
+		"Description": "Activa un comando concreto",
+		"SyntaxString": "<comando>"
 	},
 	{
 		"Command": "CMDDisable",
 		"TranslatedCommand": "CMDDisable",
-		"Description": "Disables a specific command",
-		"SyntaxString": "<command>"
+		"Description": "Desactiva un comando concreto",
+		"SyntaxString": "<comando>"
 	},
 	{
 		"Command": "Time",
 		"TranslatedCommand": "Hora",
-		"Description": "Gets or sets the time. If setting, hours are required, minute is optional and will default to 0",
+		"Description": "Consulta o establece la hora. Al establecerla, las horas son obligatorias; los minutos son opcionales y por defecto son 0",
 		"SyntaxString": "<Hora> [Minutos]"
 	},
 	{
 		"Command": "MinuteDuration",
 		"TranslatedCommand": "MinuteDuration",
-		"Description": "Gets or sets how long a minute lasts in milliseconds. 60000 is real time.",
-		"SyntaxString": "<time in ms>"
+		"Description": "Consulta o establece cuánto dura un minuto en milisegundos. 60000 es tiempo real.",
+		"SyntaxString": "<tiempo en ms>"
 	},
 	{
 		"Command": "Weather",
 		"TranslatedCommand": "clima",
-		"Description": "Change the weather to specified type.",
+		"Description": "Cambia el clima al tipo indicado.",
 		"SyntaxString": "<Clima id/name>"
 	},
 	{
 		"Command": "Snow",
 		"TranslatedCommand": "Snow",
-		"Description": "Toggles winter/snow",
-		"SyntaxString": "<falling snow> <ground snow>"
+		"Description": "Activa o desactiva el invierno/la nieve",
+		"SyntaxString": "<nieve cayendo> <nieve en el suelo>"
 	},
 	{
 		"Command": "LogoGlobal",
 		"TranslatedCommand": "LogoGlobal",
-		"Description": "Toggles the corner server logo display on/off",
-		"SyntaxString": "<0/1 state>"
+		"Description": "Activa o desactiva el logo del servidor en la esquina",
+		"SyntaxString": "<estado 0/1>"
 	},
 	{
 		"Command": "GUIGlobal",
 		"TranslatedCommand": "GUIGlobal",
-		"Description": "Toggles server GUI on/off",
-		"SyntaxString": "<0/1 state>"
+		"Description": "Activa o desactiva la GUI del servidor",
+		"SyntaxString": "<estado 0/1>"
 	},
 	{
 		"Command": "GUIColours",
 		"TranslatedCommand": "GUIColours",
-		"SyntaxString": "<red> <green> <blue>"
+		"SyntaxString": "<rojo> <verde> <azul>"
 	},
 	{
 		"Command": "NewCharSpawn",
 		"TranslatedCommand": "NewCharSpawn",
-		"Description": "Sets the starting spawn position for new characters",
+		"Description": "Establece la posición de aparición inicial para personajes nuevos",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "NewCharCash",
 		"TranslatedCommand": "NewCharCash",
-		"Description": "Sets the starting money for new characters",
-		"SyntaxString": "<amount>"
+		"Description": "Establece el dinero inicial para personajes nuevos",
+		"SyntaxString": "<cantidad>"
 	},
 	{
 		"Command": "NewCharSkin",
 		"TranslatedCommand": "NewCharSkin",
-		"Description": "Sets the default skin for new characters",
-		"SyntaxString": "[skin id]"
+		"Description": "Establece la skin predeterminada para personajes nuevos",
+		"SyntaxString": "[id de skin]"
 	},
 	{
 		"Command": "ReloadConfig",
 		"TranslatedCommand": "ReloadConfig",
-		"Description": "Loads and applies the server configuration",
+		"Description": "Carga y aplica la configuración del servidor",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ReloadEmailConfig",
 		"TranslatedCommand": "ReloadEmailConfig",
-		"Description": "Loads and applies the email configuration",
+		"Description": "Carga y aplica la configuración del correo electrónico",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ReloadDatabaseConfig",
 		"TranslatedCommand": "ReloadDatabaseConfig",
-		"Description": "Loads and applies the database configuration",
+		"Description": "Carga y aplica la configuración de la base de datos",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ReloadLocaleConfig",
 		"TranslatedCommand": "ReloadLocaleConfig",
-		"Description": "Loads and applies the locale configuration and texts",
+		"Description": "Carga y aplica la configuración de idioma y los textos",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ReloadAccentConfig",
 		"TranslatedCommand": "ReloadAccentConfig",
-		"Description": "Loads and applies the accent configuration and texts",
+		"Description": "Carga y aplica la configuración de acentos y los textos",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizBlips",
 		"TranslatedCommand": "BizBlips",
-		"Description": "Toggles all business blips on/off",
-		"SyntaxString": "<0/1 state>"
+		"Description": "Activa o desactiva todos los blips de negocios",
+		"SyntaxString": "<estado 0/1>"
 	},
 	{
 		"Command": "BusinessBlips",
 		"TranslatedCommand": "BusinessBlips",
-		"Description": "Toggles all business blips on/off",
-		"SyntaxString": "<0/1 state>"
+		"Description": "Activa o desactiva todos los blips de negocios",
+		"SyntaxString": "<estado 0/1>"
 	},
 	{
 		"Command": "HouseBlips",
 		"TranslatedCommand": "HouseBlips",
-		"Description": "Toggles all house blips on/off",
-		"SyntaxString": "<0/1 state>"
+		"Description": "Activa o desactiva todos los blips de casas",
+		"SyntaxString": "<estado 0/1>"
 	},
 	{
 		"Command": "JobBlips",
 		"TranslatedCommand": "JobBlips",
-		"Description": "Toggles all job blips on/off",
-		"SyntaxString": "<0/1 state>"
+		"Description": "Activa o desactiva todos los blips de trabajos",
+		"SyntaxString": "<estado 0/1>"
 	},
 	{
 		"Command": "BizPickups",
 		"TranslatedCommand": "BizPickups",
-		"Description": "Toggles all business pickups on/off",
-		"SyntaxString": "<0/1 state>"
+		"Description": "Activa o desactiva todos los pickups de negocios",
+		"SyntaxString": "<estado 0/1>"
 	},
 	{
 		"Command": "BusinessPickups",
 		"TranslatedCommand": "BusinessPickups",
-		"Description": "Toggles all business pickups on/off",
-		"SyntaxString": "<0/1 state>"
+		"Description": "Activa o desactiva todos los pickups de negocios",
+		"SyntaxString": "<estado 0/1>"
 	},
 	{
 		"Command": "HousePickups",
 		"TranslatedCommand": "HousePickups",
-		"Description": "Toggles all house pickups on/off",
-		"SyntaxString": "<0/1 state>"
+		"Description": "Activa o desactiva todos los pickups de casas",
+		"SyntaxString": "<estado 0/1>"
 	},
 	{
 		"Command": "JobPickups",
 		"TranslatedCommand": "JobPickups",
-		"Description": "Toggles all job pickups on/off",
-		"SyntaxString": "<0/1 state>"
+		"Description": "Activa o desactiva todos los pickups de trabajos",
+		"SyntaxString": "<estado 0/1>"
 	},
 	{
 		"Command": "NametagDistance",
 		"TranslatedCommand": "NametagDistance",
-		"Description": "Sets the distance at which name tags are displayed",
-		"SyntaxString": "<distance>"
+		"Description": "Establece la distancia a la que se muestran las etiquetas de nombre",
+		"SyntaxString": "<distancia>"
 	},
 	{
 		"Command": "Paydays",
 		"TranslatedCommand": "Paydays",
-		"Description": "Turns on/off paydays",
+		"Description": "Activa o desactiva los días de pago",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Timecycle",
 		"TranslatedCommand": "Timecycle",
-		"Description": "Turns on/off time cycle",
+		"Description": "Activa o desactiva el ciclo de tiempo",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizRobberyCooldown",
 		"TranslatedCommand": "BizRobberyCooldown",
-		"Description": "Sets the business robbery cooldown time (in seconds)",
-		"SyntaxString": "<time in seconds>"
+		"Description": "Establece el tiempo de espera entre robos a negocios (en segundos)",
+		"SyntaxString": "<tiempo en segundos>"
 	},
 	{
 		"Command": "AdvertisementCost",
 		"TranslatedCommand": "AdvertisementCost",
-		"Description": "Sets the cost of an advertisement",
-		"SyntaxString": "<amount per ad>"
+		"Description": "Establece el coste de un anuncio",
+		"SyntaxString": "<cantidad por anuncio>"
 	},
 	{
 		"Command": "WordOnTheStreet",
 		"TranslatedCommand": "WordOnTheStreet",
-		"Description": "Sets the server's {ALTCOLOUR}Word on the Street{MAINCOLOUR} message",
-		"SyntaxString": "<message> (use 'none' without quotes to remove the message)"
+		"Description": "Establece el mensaje {ALTCOLOUR}Rumores de la calle{MAINCOLOUR} del servidor",
+		"SyntaxString": "<mensaje> (usa 'none' sin comillas para quitar el mensaje)"
 	},
 	{
 		"Command": "WOTS",
 		"TranslatedCommand": "WOTS",
-		"Description": "Sets the server's {ALTCOLOUR}Word on the Street{MAINCOLOUR} message",
-		"SyntaxString": "<message> (use 'none' without quotes to remove the message)"
+		"Description": "Establece el mensaje {ALTCOLOUR}Rumores de la calle{MAINCOLOUR} del servidor",
+		"SyntaxString": "<mensaje> (usa 'none' sin comillas para quitar el mensaje)"
 	},
 	{
 		"Command": "Lottery",
 		"TranslatedCommand": "Lottery",
-		"Description": "Gets or sets the lottery prize amount",
-		"SyntaxString": "[amount]"
+		"Description": "Consulta o establece el premio de la lotería",
+		"SyntaxString": "[cantidad]"
 	},
 	{
 		"Command": "LotteryPrize",
 		"TranslatedCommand": "LotteryPrize",
-		"Description": "Gets or sets the lottery prize amount",
-		"SyntaxString": "[amount]"
+		"Description": "Consulta o establece el premio de la lotería",
+		"SyntaxString": "[cantidad]"
 	},
 	{
 		"Command": "LotteryPrizeIncrease",
 		"TranslatedCommand": "LotteryPrizeIncrease",
-		"Description": "Gets or sets how much the lottery prize increases each time it's not won",
-		"SyntaxString": "[amount]"
+		"Description": "Consulta o establece cuánto aumenta el premio de la lotería cada vez que no se gana",
+		"SyntaxString": "[cantidad]"
 	},
 	{
 		"Command": "LotteryPrizeStart",
 		"TranslatedCommand": "LotteryPrizeStart",
-		"Description": "Gets or sets the starting lottery prize (the amount it restarts with after somebody wins it)",
-		"SyntaxString": "[amount]"
+		"Description": "Consulta o establece el premio inicial de la lotería (la cantidad con la que se reinicia cuando alguien lo gana)",
+		"SyntaxString": "[cantidad]"
 	},
 	{
 		"Command": "LotteryPrizeMax",
 		"TranslatedCommand": "LotteryPrizeMax",
-		"Description": "Gets or sets the maximum lottery prize",
-		"SyntaxString": "[amount]"
+		"Description": "Consulta o establece el premio máximo de la lotería",
+		"SyntaxString": "[cantidad]"
 	},
 	{
 		"Command": "DBQuery",
 		"TranslatedCommand": "DBQuery",
-		"Description": "Run a query on the database",
-		"SyntaxString": "<query>"
+		"Description": "Ejecuta una consulta en la base de datos",
+		"SyntaxString": "<consulta>"
 	},
 	{
 		"Command": "SCode",
 		"TranslatedCommand": "SCode",
-		"Description": "Execute server-side code",
-		"SyntaxString": "<code>"
+		"Description": "Ejecuta código en el servidor",
+		"SyntaxString": "<código>"
 	},
 	{
 		"Command": "CCode",
 		"TranslatedCommand": "CCode",
-		"Description": "Execute client-side code for a player",
-		"SyntaxString": "<code>"
+		"Description": "Ejecuta código en el cliente de un jugador",
+		"SyntaxString": "<código>"
 	},
 	{
 		"Command": "CCodeAll",
 		"TranslatedCommand": "CCodeAll",
-		"Description": "Execute client-side code for all players",
-		"SyntaxString": "<code>"
+		"Description": "Ejecuta código en el cliente de todos los jugadores",
+		"SyntaxString": "<código>"
 	},
 	{
 		"Command": "GMX",
 		"TranslatedCommand": "GMX",
-		"Description": "Restart the gamemode",
+		"Description": "Reinicia el modo de juego",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "SaveAll",
 		"TranslatedCommand": "SaveAll",
-		"Description": "Immediately save all data to database",
+		"Description": "Guarda inmediatamente todos los datos en la base de datos",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "DoCmd",
 		"TranslatedCommand": "DoCmd",
-		"Description": "Force a player to use a command",
-		"SyntaxString": "<player name/id> <command> [params]"
+		"Description": "Obliga a un jugador a usar un comando",
+		"SyntaxString": "<nombre/id del jugador> <comando> [parámetros]"
 	},
 	{
 		"Command": "DoCmdAll",
 		"TranslatedCommand": "DoCmdAll",
-		"Description": "Force all players to use a command",
-		"SyntaxString": "<command> [params]"
+		"Description": "Obliga a todos los jugadores a usar un comando",
+		"SyntaxString": "<comando> [parámetros]"
 	},
 	{
 		"Command": "AddLogLevel",
 		"TranslatedCommand": "AddLogLevel",
-		"Description": "Enables a log level",
-		"SyntaxString": "<log level name>"
+		"Description": "Activa un nivel de log",
+		"SyntaxString": "<nombre del nivel de log>"
 	},
 	{
 		"Command": "DelLogLevel",
 		"TranslatedCommand": "DelLogLevel",
-		"Description": "Disables a log level",
-		"SyntaxString": "<log level name>"
+		"Description": "Desactiva un nivel de log",
+		"SyntaxString": "<nombre del nivel de log>"
 	},
 	{
 		"Command": "LogLevel",
 		"TranslatedCommand": "LogLevel",
-		"Description": "Gets the current log level",
+		"Description": "Muestra el nivel de log actual",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "NoSave",
 		"TranslatedCommand": "NoSave",
-		"Description": "Pauses saving to database (used for testing)",
+		"Description": "Pausa el guardado en la base de datos (para pruebas)",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "StreamURLAll",
 		"TranslatedCommand": "StreamURLAll",
-		"Description": "Plays a URL radio stream for all players",
-		"SyntaxString": "<url> <volume>"
+		"Description": "Reproduce una emisora de radio por URL para todos los jugadores",
+		"SyntaxString": "<url> <volumen>"
 	},
 	{
 		"Command": "StreamNameall",
 		"TranslatedCommand": "StreamNameall",
-		"Description": "Plays an audio file stream for all players",
-		"SyntaxString": "<name> <volume>"
+		"Description": "Reproduce un archivo de audio para todos los jugadores",
+		"SyntaxString": "<nombre> <volumen>"
 	},
 	{
 		"Command": "StreamStopAll",
 		"TranslatedCommand": "StreamStopAll",
-		"Description": "Stops the playing radio stream for all players",
+		"Description": "Detiene la emisora de radio en reproducción para todos los jugadores",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "FixBlips",
 		"TranslatedCommand": "FixBlips",
-		"Description": "Clears and recreates all map blips",
+		"Description": "Borra y vuelve a crear todos los blips del mapa",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "FixPickups",
 		"TranslatedCommand": "FixPickups",
-		"Description": "Clears and recreates all pickups",
+		"Description": "Borra y vuelve a crear todos los pickups",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ResetAmbience",
 		"TranslatedCommand": "ResetAmbience",
-		"Description": "Clears all current server ambience elements (traffic, peds, etc)",
+		"Description": "Borra todos los elementos de ambiente actuales del servidor (tráfico, peatones, etc.)",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "TestGUIPrompt",
 		"TranslatedCommand": "TestGUIPrompt",
-		"Description": "Shows a sample prompt GUI (two buttons) to a player for testing",
-		"SyntaxString": "<player name/id>"
+		"Description": "Muestra a un jugador una GUI de pregunta de ejemplo (dos botones) para pruebas",
+		"SyntaxString": "<nombre/id del jugador>"
 	},
 	{
 		"Command": "TestGUIInfo",
 		"TranslatedCommand": "TestGUIInfo",
-		"Description": "Shows a sample info dialog GUI to a player for testing",
-		"SyntaxString": "<player name/id>"
+		"Description": "Muestra a un jugador una GUI de diálogo informativo de ejemplo para pruebas",
+		"SyntaxString": "<nombre/id del jugador>"
 	},
 	{
 		"Command": "TestGUIError",
 		"TranslatedCommand": "TestGUIError",
-		"Description": "Shows a sample error dialog GUI to a player for testing",
-		"SyntaxString": "<player name/id>"
+		"Description": "Muestra a un jugador una GUI de diálogo de error de ejemplo para pruebas",
+		"SyntaxString": "<nombre/id del jugador>"
 	},
 	{
-		"Command": "Impuestos",
+		"Command": "Tax",
 		"TranslatedCommand": "Tax",
 		"SyntaxString": ""
 	},
@@ -1433,115 +1433,115 @@
 	{
 		"Command": "ForcePayday",
 		"TranslatedCommand": "ForcePayday",
-		"Description": "Gives a player an instant payday.",
-		"SyntaxString": "<player name/id>"
+		"Description": "Da a un jugador un día de pago instantáneo.",
+		"SyntaxString": "<nombre/id del jugador>"
 	},
 	{
 		"Command": "IncomeMultiplier",
 		"TranslatedCommand": "IncomeMultiplier",
-		"Description": "Multiplies gross pay by this amount. 100% adds nothing extra",
-		"SyntaxString": "<amount>"
+		"Description": "Multiplica la paga bruta por esta cantidad. 100% no añade nada extra",
+		"SyntaxString": "<cantidad>"
 	},
 	{
 		"Command": "Inflation",
 		"TranslatedCommand": "Inflation",
-		"Description": "Sets the server inflation (in percent). 100% is no inflation, prices are normal",
-		"SyntaxString": "<amount>"
+		"Description": "Establece la inflación del servidor (en porcentaje). 100% es sin inflación, precios normales",
+		"SyntaxString": "<cantidad>"
 	},
 	{
 		"Command": "Incomeinflation",
 		"TranslatedCommand": "Incomeinflation",
-		"Description": "Sets income inflation. 100% is no inflation, payday is normal",
-		"SyntaxString": "<amount>"
+		"Description": "Establece la inflación de ingresos. 100% es sin inflación, día de pago normal",
+		"SyntaxString": "<cantidad>"
 	},
 	{
 		"Command": "IncomeTax",
 		"TranslatedCommand": "IncomeTax",
-		"Description": "Sets the server income tax (in percent). Players will be taxed this much when getting pay",
-		"SyntaxString": "<amount>"
+		"Description": "Establece el impuesto sobre la renta del servidor (en porcentaje). Los jugadores pagarán este impuesto al cobrar",
+		"SyntaxString": "<cantidad>"
 	},
 	{
 		"Command": "HouseTaxAmount",
 		"TranslatedCommand": "HouseTaxAmount",
-		"Description": "Sets the base upkeep cost of a house",
-		"SyntaxString": "<amount>"
+		"Description": "Establece el coste base de mantenimiento de una casa",
+		"SyntaxString": "<cantidad>"
 	},
 	{
 		"Command": "BizTaxAmount",
 		"TranslatedCommand": "BizTaxAmount",
-		"Description": "Sets the base upkeep cost of a business",
-		"SyntaxString": "<amount>"
+		"Description": "Establece el coste base de mantenimiento de un negocio",
+		"SyntaxString": "<cantidad>"
 	},
 	{
 		"Command": "VehTaxAmount",
 		"TranslatedCommand": "VehTaxAmount",
-		"Description": "Sets the base upkeep cost of a vehicle",
-		"SyntaxString": "<amount>"
+		"Description": "Establece el coste base de mantenimiento de un vehículo",
+		"SyntaxString": "<cantidad>"
 	},
 	{
 		"Command": "CurrencyString",
 		"TranslatedCommand": "CurrencyString",
-		"Description": "Sets the currency string",
-		"SyntaxString": "<string> MUST INCLUDE {AMOUNT}"
+		"Description": "Establece el texto de la moneda",
+		"SyntaxString": "<texto> DEBE INCLUIR {AMOUNT}"
 	},
 	{
 		"Command": "PassiveIncome",
 		"TranslatedCommand": "PassiveIncome",
-		"Description": "Sets the base upkeep cost of a vehicle",
-		"SyntaxString": "<amount>"
+		"Description": "Muestra o establece el ingreso pasivo que se suma en cada día de pago",
+		"SyntaxString": "<cantidad>"
 	},
 	{
 		"Command": "PlrVehTax",
 		"TranslatedCommand": "PlrVehTax",
-		"Description": "Toggles tax/upkeep for player vehicles",
+		"Description": "Activa o desactiva impuestos/mantenimiento de vehículos de jugadores",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ClanVehTax",
 		"TranslatedCommand": "ClanVehTax",
-		"Description": "Toggles tax/upkeep for clan vehicles",
+		"Description": "Activa o desactiva impuestos/mantenimiento de vehículos de clanes",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizVehTax",
 		"TranslatedCommand": "BizVehTax",
-		"Description": "Toggles tax/upkeep for business-owned vehicles",
+		"Description": "Activa o desactiva impuestos/mantenimiento de vehículos de negocios",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "PlrHouseTax",
 		"TranslatedCommand": "PlrHouseTax",
-		"Description": "Toggles tax/upkeep for player houses",
+		"Description": "Activa o desactiva impuestos/mantenimiento de casas de jugadores",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ClanHouseTax",
 		"TranslatedCommand": "ClanHouseTax",
-		"Description": "Toggles tax/upkeep for clan houses",
+		"Description": "Activa o desactiva impuestos/mantenimiento de casas de clanes",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizHouseTax",
 		"TranslatedCommand": "BizHouseTax",
-		"Description": "Toggles tax/upkeep for business-owned houses",
+		"Description": "Activa o desactiva impuestos/mantenimiento de casas de negocios",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "PlrBizTax",
 		"TranslatedCommand": "PlrBizTax",
-		"Description": "Toggles tax/upkeep for player businesses",
+		"Description": "Activa o desactiva impuestos/mantenimiento de negocios de jugadores",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ClanBizTax",
 		"TranslatedCommand": "ClanBizTax",
-		"Description": "Toggles tax/upkeep for clan businesses",
+		"Description": "Activa o desactiva impuestos/mantenimiento de negocios de clanes",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizBiztax",
 		"TranslatedCommand": "BizBiztax",
-		"Description": "Toggles tax/upkeep for business-owned businesses",
+		"Description": "Activa o desactiva impuestos/mantenimiento de negocios propiedad de negocios",
 		"SyntaxString": ""
 	},
 	{
@@ -1559,8 +1559,8 @@
 	{
 		"Command": "TestEmail",
 		"TranslatedCommand": "TestEmail",
-		"Description": "Allows a developer to test the email system",
-		"SyntaxString": "<email address>"
+		"Description": "Permite a un desarrollador probar el sistema de correo electrónico",
+		"SyntaxString": "<dirección de correo electrónico>"
 	},
 	{
 		"Command": "Fish",
@@ -1595,7 +1595,7 @@
 	{
 		"Command": "GateReloadAll",
 		"TranslatedCommand": "GateReloadAll",
-		"Description": "Reloads all gates",
+		"Description": "Recarga todas las puertas",
 		"SyntaxString": ""
 	},
 	{
@@ -1685,19 +1685,19 @@
 	{
 		"Command": "AddHouse",
 		"TranslatedCommand": "AddHouse",
-		"Description": "Creates a new house",
-		"SyntaxString": "<description>"
+		"Description": "Crea una nueva casa",
+		"SyntaxString": "<descripción>"
 	},
 	{
 		"Command": "DelHouse",
 		"TranslatedCommand": "DelHouse",
-		"Description": "Deletes a house",
+		"Description": "Elimina una casa",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "HouseReloadAll",
 		"TranslatedCommand": "HouseReloadAll",
-		"Description": "Reloads all houses from the database",
+		"Description": "Recarga todas las casas desde la base de datos",
 		"SyntaxString": ""
 	},
 	{
@@ -1715,68 +1715,68 @@
 	{
 		"Command": "HouseClan",
 		"TranslatedCommand": "HouseClan",
-		"Description": "Gives a house to your clan",
+		"Description": "Da una casa a tu clan",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "HouseDesc",
 		"TranslatedCommand": "HouseDesc",
-		"Description": "Sets a house's description",
+		"Description": "Establece la descripción de una casa",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "HouseDelOwner",
 		"TranslatedCommand": "HouseDelOwner",
-		"Description": "Removes the owner of a house, making the house unowned",
+		"Description": "Quita el dueño de una casa, dejándola sin dueño",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "HouseOwner",
 		"TranslatedCommand": "HouseOwner",
-		"Description": "Gives a house to a player",
+		"Description": "Da una casa a un jugador",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "HouseBuyprice",
 		"TranslatedCommand": "HouseBuyprice",
-		"Description": "Sets the purchase price of a house so people can buy it",
+		"Description": "Establece el precio de compra de una casa para que se pueda comprar",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "HouseRentprice",
 		"TranslatedCommand": "HouseRentprice",
-		"Description": "Sets the rent price of a house so people can rent it",
+		"Description": "Establece el precio de alquiler de una casa para que se pueda alquilar",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "HouseBlip",
 		"TranslatedCommand": "HouseBlip",
-		"Description": "Changes or removes a house's map icon",
-		"SyntaxString": "<type name/model id>"
+		"Description": "Cambia o quita el icono de mapa de una casa",
+		"SyntaxString": "<nombre del tipo/id del modelo>"
 	},
 	{
 		"Command": "HousePickup",
 		"TranslatedCommand": "HousePickup",
-		"Description": "Changes or removes a house's pickup",
-		"SyntaxString": "<type name/model id>"
+		"Description": "Cambia o quita el pickup de una casa",
+		"SyntaxString": "<nombre del tipo/id del modelo>"
 	},
 	{
 		"Command": "HouseEntrance",
 		"TranslatedCommand": "HouseEntrance",
-		"Description": "Moves a house's entrance (outside/exterior location to enter the house)",
+		"Description": "Mueve la entrada de una casa (ubicación exterior para entrar en la casa)",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "HouseExit",
 		"TranslatedCommand": "HouseExit",
-		"Description": "Moves a house's exit (inside/interior location to exit the house)",
+		"Description": "Mueve la salida de una casa (ubicación interior para salir de la casa)",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "HouseInttype",
 		"TranslatedCommand": "HouseInttype",
-		"Description": "Sets a house's interior to a pre-defined type",
-		"SyntaxString": "<interior template name/business id>"
+		"Description": "Establece el interior de una casa a un tipo predefinido",
+		"SyntaxString": "<nombre de la plantilla de interior/id del negocio>"
 	},
 	{
 		"Command": "MyHouses",
@@ -1793,104 +1793,104 @@
 	{
 		"Command": "ClanHouses",
 		"TranslatedCommand": "ClanHouses",
-		"Description": "Shows all houses owned by your clan",
+		"Description": "Muestra todas las casas que pertenecen a tu clan",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ClanHouse",
 		"TranslatedCommand": "ClanHouse",
-		"Description": "Shows all houses owned by your clan",
+		"Description": "Muestra todas las casas que pertenecen a tu clan",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "JobHouses",
 		"TranslatedCommand": "JobHouses",
-		"Description": "Shows all businesses owned by your job",
+		"Description": "Muestra todos los negocios que pertenecen a tu trabajo",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "JobHouse",
 		"TranslatedCommand": "JobHouse",
-		"Description": "Shows all businesses owned by your job",
+		"Description": "Muestra todos los negocios que pertenecen a tu trabajo",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "HouseScene",
 		"TranslatedCommand": "HouseScene",
-		"Description": "Sets a house's scene description (shows to player when they enter)",
-		"SyntaxString": "<new scene description>"
+		"Description": "Establece la descripción de escena de una casa (se muestra al jugador al entrar)",
+		"SyntaxString": "<nueva descripción de la escena>"
 	},
 	{
 		"Command": "HouseEntrancePickupDistance",
 		"TranslatedCommand": "HouseEntrancePickupDistance",
-		"Description": "Sets the distance a house's entrance pickup will be shown",
-		"SyntaxString": "<distance>"
+		"Description": "Establece la distancia a la que se muestra el pickup de entrada de una casa",
+		"SyntaxString": "<distancia>"
 	},
 	{
 		"Command": "HouseEntranceBlipDistance",
 		"TranslatedCommand": "HouseEntranceBlipDistance",
-		"Description": "Sets the distance a house's entrance blip will be shown",
-		"SyntaxString": "<distance>"
+		"Description": "Establece la distancia a la que se muestra el blip de entrada de una casa",
+		"SyntaxString": "<distancia>"
 	},
 	{
 		"Command": "I",
 		"TranslatedCommand": "I",
 		"Description": "Cambia el item a la ranura especificada de tu inventario.",
-		"SyntaxString": "<slot id>"
+		"SyntaxString": "<id de ranura>"
 	},
 	{
 		"Command": "Item",
 		"TranslatedCommand": "Item",
 		"Description": "Cambia el item a la ranura especificada de tu inventario.",
-		"SyntaxString": "<slot id>"
+		"SyntaxString": "<id de ranura>"
 	},
 	{
 		"Command": "AddGroundItem",
 		"TranslatedCommand": "AddGroundItem",
-		"Description": "Spawns a new item on the ground at your position.",
-		"SyntaxString": "<item name/id>"
+		"Description": "Genera un nuevo objeto en el suelo en tu posición.",
+		"SyntaxString": "<nombre/id del objeto>"
 	},
 	{
 		"Command": "AddItem",
 		"TranslatedCommand": "AddItem",
-		"Description": "Spawns a new item in your hotbar inventory.",
-		"SyntaxString": "<item name/id>"
+		"Description": "Genera un nuevo objeto en tu barra de acceso rápido.",
+		"SyntaxString": "<nombre/id del objeto>"
 	},
 	{
 		"Command": "AddCrateOfItems",
 		"TranslatedCommand": "AddCrateOfItems",
-		"Description": "Spawns a crate filled with items in your inventory.",
-		"SyntaxString": "<item name/id> <value> <amount>"
+		"Description": "Genera una caja llena de objetos en tu inventario.",
+		"SyntaxString": "<nombre/id del objeto> <valor> <cantidad>"
 	},
 	{
 		"Command": "DelGroundItem",
 		"TranslatedCommand": "DelGroundItem",
-		"Description": "Destroys the nearest item on the ground.",
+		"Description": "Destruye el objeto más cercano en el suelo.",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Pickup",
 		"TranslatedCommand": "Pickup",
-		"Description": "Picks up the nearest item.",
+		"Description": "Recoge el objeto más cercano.",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Drop",
 		"TranslatedCommand": "tirar",
 		"Description": "Tira el objeto que tengas equipado o que selecciones del inventario.",
-		"SyntaxString": "[slot]"
+		"SyntaxString": "[ranura]"
 	},
 	{
 		"Command": "Put",
 		"TranslatedCommand": "Guardar",
 		"Description": "Coloca un artículo de tu inventario en el lugar de artículos más cercano (baúl/tablero del vehículo, casa, negocio, etc.)",
-		"SyntaxString": "[slot]"
+		"SyntaxString": "[ranura]"
 	},
 	{
 		"Command": "Take",
 		"TranslatedCommand": "Sacar",
 		"Description": "Sacar un artículo del lugar más cercano (maletero del vehículo, tablero, casa, negocio, etc.)",
-		"SyntaxString": "[slot]"
+		"SyntaxString": "[ranura]"
 	},
 	{
 		"Command": "Use",
@@ -1955,7 +1955,7 @@
 	{
 		"Command": "BusinessFloor",
 		"TranslatedCommand": "BusinessFloor",
-		"Description": "Shows the items that can be bought from the business",
+		"Description": "Muestra los objetos que se pueden comprar en el negocio",
 		"SyntaxString": ""
 	},
 	{
@@ -1985,254 +1985,254 @@
 	{
 		"Command": "ItemTypes",
 		"TranslatedCommand": "ItemTypes",
-		"Description": "Shows a list of all item types",
+		"Description": "Muestra la lista de todos los tipos de objeto",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "AddItemType",
 		"TranslatedCommand": "AddItemType",
-		"Description": "Adds a new item type",
-		"SyntaxString": "<name>"
+		"Description": "Añade un nuevo tipo de objeto",
+		"SyntaxString": "<nombre>"
 	},
 	{
 		"Command": "ItemTypeInfo",
 		"TranslatedCommand": "ItemTypeInfo",
-		"Description": "Shows information about a type of item",
-		"SyntaxString": "<item type name/id>"
+		"Description": "Muestra información sobre un tipo de objeto",
+		"SyntaxString": "<nombre/id del tipo de objeto>"
 	},
 	{
 		"Command": "ItemTypeName",
 		"TranslatedCommand": "ItemTypeName",
-		"Description": "Sets an item type's use-type (what kind of action is performed when using it)",
-		"SyntaxString": "<item type> <new name>"
+		"Description": "Establece el tipo de uso de un tipo de objeto (qué acción se realiza al usarlo)",
+		"SyntaxString": "<tipo de objeto> <nuevo nombre>"
 	},
 	{
 		"Command": "ItemTypeUseType",
 		"TranslatedCommand": "ItemTypeUseType",
-		"Description": "Sets an item type's use-type (what kind of action is performed when using it)",
-		"SyntaxString": "<item type> <use type>"
+		"Description": "Establece el tipo de uso de un tipo de objeto (qué acción se realiza al usarlo)",
+		"SyntaxString": "<tipo de objeto> <tipo de uso>"
 	},
 	{
 		"Command": "ItemTypeUseID",
 		"TranslatedCommand": "ItemTypeUseID",
-		"Description": "Sets an item type's use-id. Used for needed numbers like weapon IDs or other item types",
-		"SyntaxString": "<item type> <use id>"
+		"Description": "Establece el id de uso de un tipo de objeto. Se usa para números necesarios como IDs de armas u otros tipos de objeto",
+		"SyntaxString": "<tipo de objeto> <id de uso>"
 	},
 	{
 		"Command": "ItemTypeUseValue",
 		"TranslatedCommand": "ItemTypeUseValue",
-		"Description": "Sets an item type's use-value (how much gets subtracted when using it)",
-		"SyntaxString": "<item type> <use value>"
+		"Description": "Establece el valor de uso de un tipo de objeto (cuánto se resta al usarlo)",
+		"SyntaxString": "<tipo de objeto> <valor de uso>"
 	},
 	{
 		"Command": "ItemTypeUseVal",
 		"TranslatedCommand": "ItemTypeUseVal",
-		"Description": "Sets an item type's use-value (how much gets subtracted when using it)",
-		"SyntaxString": "<item type> <use value>"
+		"Description": "Establece el valor de uso de un tipo de objeto (cuánto se resta al usarlo)",
+		"SyntaxString": "<tipo de objeto> <valor de uso>"
 	},
 	{
 		"Command": "ItemTypeOrderPrice",
 		"TranslatedCommand": "ItemTypeOrderPrice",
-		"Description": "Sets an item type's order price (base price when ordering for a business",
-		"SyntaxString": "<item type> <order price>"
+		"Description": "Establece el precio de pedido de un tipo de objeto (precio base al pedirlo para un negocio)",
+		"SyntaxString": "<tipo de objeto> <precio de pedido>"
 	},
 	{
 		"Command": "ItemTypeOrderValue",
 		"TranslatedCommand": "ItemTypeOrderValue",
-		"Description": "Sets an item type's default value when being ordered by a business",
-		"SyntaxString": "<item type> <default value>"
+		"Description": "Establece el valor predeterminado de un tipo de objeto cuando lo pide un negocio",
+		"SyntaxString": "<tipo de objeto> <valor predeterminado>"
 	},
 	{
 		"Command": "ItemTypeOrderVal",
 		"TranslatedCommand": "ItemTypeOrderVal",
-		"Description": "Sets an item type's default value when being ordered by a business",
-		"SyntaxString": "<item type> <default value>"
+		"Description": "Establece el valor predeterminado de un tipo de objeto cuando lo pide un negocio",
+		"SyntaxString": "<tipo de objeto> <valor predeterminado>"
 	},
 	{
 		"Command": "ItemTypeRiskMultiplier",
 		"TranslatedCommand": "ItemTypeRiskMultiplier",
-		"Description": "Sets an item type's risk multiplayer (higher value for more dangerous or rare illegal items)",
-		"SyntaxString": "<item type> <risk multiplier>"
+		"Description": "Establece el multiplicador de riesgo de un tipo de objeto (más alto para objetos ilegales más peligrosos o raros)",
+		"SyntaxString": "<tipo de objeto> <multiplicador de riesgo>"
 	},
 	{
 		"Command": "ItemTypeRiskMult",
 		"TranslatedCommand": "ItemTypeRiskMult",
-		"Description": "Sets an item type's risk multiplayer (higher value for more dangerous or rare illegal items)",
-		"SyntaxString": "<item type> <risk multiplier>"
+		"Description": "Establece el multiplicador de riesgo de un tipo de objeto (más alto para objetos ilegales más peligrosos o raros)",
+		"SyntaxString": "<tipo de objeto> <multiplicador de riesgo>"
 	},
 	{
 		"Command": "ItemTypeEnabled",
 		"TranslatedCommand": "ItemTypeEnabled",
-		"Description": "Toggles an item type on or off (if off, any items with that type can't be interacted with)",
-		"SyntaxString": "<item type>"
+		"Description": "Activa o desactiva un tipo de objeto (si está desactivado, no se puede interactuar con objetos de ese tipo)",
+		"SyntaxString": "<tipo de objeto>"
 	},
 	{
 		"Command": "ItemTypeDropType",
 		"TranslatedCommand": "ItemTypeDropType",
-		"Description": "Sets an item type's type of drop. When dropping the item, the server creates: none, object, pickup, or destroys the item",
-		"SyntaxString": "<item type> <object name/id>"
+		"Description": "Establece el tipo de soltado de un tipo de objeto. Al soltar el objeto, el servidor crea: nada, un objeto o un pickup, o destruye el objeto",
+		"SyntaxString": "<tipo de objeto> <nombre/id del objeto 3D>"
 	},
 	{
 		"Command": "ItemTypeDropModel",
 		"TranslatedCommand": "ItemTypeDropModel",
-		"Description": "Sets the drop model for the object of an item type when dropped",
-		"SyntaxString": "<item type> <object name/id>"
+		"Description": "Establece el modelo del objeto de un tipo de objeto al soltarlo",
+		"SyntaxString": "<tipo de objeto> <nombre/id del objeto 3D>"
 	},
 	{
 		"Command": "ItemTypeDropPosition",
 		"TranslatedCommand": "ItemTypeDropPosition",
-		"Description": "Sets the offset position for the object of an item type when dropped",
-		"SyntaxString": "<item type> [x] [y] [z]"
+		"Description": "Establece la posición de desplazamiento del objeto de un tipo de objeto al soltarlo",
+		"SyntaxString": "<tipo de objeto> [x] [y] [z]"
 	},
 	{
 		"Command": "ItemTypeDropPos",
 		"TranslatedCommand": "ItemTypeDropPos",
-		"Description": "Sets the offset position for the object of an item type when dropped",
-		"SyntaxString": "<item type> [x] [y] [z]"
+		"Description": "Establece la posición de desplazamiento del objeto de un tipo de objeto al soltarlo",
+		"SyntaxString": "<tipo de objeto> [x] [y] [z]"
 	},
 	{
 		"Command": "ItemTypeDropRotation",
 		"TranslatedCommand": "ItemTypeDropRotation",
-		"Description": "Sets the rotation for the object of an item type when dropped",
-		"SyntaxString": "<item type> [x] [y] [z]"
+		"Description": "Establece la rotación del objeto de un tipo de objeto al soltarlo",
+		"SyntaxString": "<tipo de objeto> [x] [y] [z]"
 	},
 	{
 		"Command": "ItemTypeDropRot",
 		"TranslatedCommand": "ItemTypeDropRot",
-		"Description": "Sets the rotation for the object of an item type when dropped",
-		"SyntaxString": "<item type> [x] [y] [z]"
+		"Description": "Establece la rotación del objeto de un tipo de objeto al soltarlo",
+		"SyntaxString": "<tipo de objeto> [x] [y] [z]"
 	},
 	{
 		"Command": "ItemTypeDropScale",
 		"TranslatedCommand": "ItemTypeDropScale",
-		"Description": "Sets the scale for the object of an item type when dropped",
-		"SyntaxString": "<item type> [x] [y] [z]"
+		"Description": "Establece la escala del objeto de un tipo de objeto al soltarlo",
+		"SyntaxString": "<tipo de objeto> [x] [y] [z]"
 	},
 	{
 		"Command": "ItemTypeDropFrontDistance",
 		"TranslatedCommand": "ItemTypeDropFrontDistance",
-		"Description": "Sets how far in front of a player an item type will be dropped",
-		"SyntaxString": "<item type> <distance>"
+		"Description": "Establece a qué distancia delante del jugador se suelta un tipo de objeto",
+		"SyntaxString": "<tipo de objeto> <distancia>"
 	},
 	{
 		"Command": "ItemTypeDropFrontDist",
 		"TranslatedCommand": "ItemTypeDropFrontDist",
-		"Description": "Sets how far in front of a player an item type will be dropped",
-		"SyntaxString": "<item type> <distance>"
+		"Description": "Establece a qué distancia delante del jugador se suelta un tipo de objeto",
+		"SyntaxString": "<tipo de objeto> <distancia>"
 	},
 	{
 		"Command": "ItemTypeMaxValue",
 		"TranslatedCommand": "ItemTypeMaxValue",
-		"Description": "Sets the maximum value an item type can have",
-		"SyntaxString": "<item type> <max value>"
+		"Description": "Establece el valor máximo que puede tener un tipo de objeto",
+		"SyntaxString": "<tipo de objeto> <valor máximo>"
 	},
 	{
 		"Command": "ItemTypeMaxVal",
 		"TranslatedCommand": "ItemTypeMaxVal",
-		"Description": "Sets the maximum value an item type can have",
-		"SyntaxString": "<item type> <max value>"
+		"Description": "Establece el valor máximo que puede tener un tipo de objeto",
+		"SyntaxString": "<tipo de objeto> <valor máximo>"
 	},
 	{
 		"Command": "ItemTypeMass",
 		"TranslatedCommand": "ItemTypeMass",
-		"Description": "Sets the item type's size",
-		"SyntaxString": "<item type> <mass>"
+		"Description": "Establece el tamaño del tipo de objeto",
+		"SyntaxString": "<tipo de objeto> <masa>"
 	},
 	{
 		"Command": "ItemTypeCapacity",
 		"TranslatedCommand": "ItemTypeCapacity",
-		"Description": "Sets an item type's capacity (how much it can hold)",
-		"SyntaxString": "<item type> <capacity>"
+		"Description": "Establece la capacidad de un tipo de objeto (cuánto puede contener)",
+		"SyntaxString": "<tipo de objeto> <capacidad>"
 	},
 	{
 		"Command": "ItemTypeAnimUse",
 		"TranslatedCommand": "ItemTypeAnimUse",
-		"Description": "Sets which animation a player plays when using the item",
-		"SyntaxString": "<item type> <animation name/id>"
+		"Description": "Establece qué animación hace el jugador al usar el objeto",
+		"SyntaxString": "<tipo de objeto> <nombre/id de la animación>"
 	},
 	{
 		"Command": "ItemTypeAnimSwitch",
 		"TranslatedCommand": "ItemTypeAnimSwitch",
-		"Description": "Sets which animation a player plays when switching to the item",
-		"SyntaxString": "<item type> <animation name/id>"
+		"Description": "Establece qué animación hace el jugador al cambiar al objeto",
+		"SyntaxString": "<tipo de objeto> <nombre/id de la animación>"
 	},
 	{
 		"Command": "ItemTypeAnimPut",
 		"TranslatedCommand": "ItemTypeAnimPut",
-		"Description": "Sets which animation a player plays when putting the item into something",
-		"SyntaxString": "<item type> <animation name/id>"
+		"Description": "Establece qué animación hace el jugador al meter el objeto en algo",
+		"SyntaxString": "<tipo de objeto> <nombre/id de la animación>"
 	},
 	{
 		"Command": "ItemTypeAnimTake",
 		"TranslatedCommand": "ItemTypeAnimTake",
-		"Description": "Sets which animation a player plays when taking the item out of something",
-		"SyntaxString": "<item type> <animation name/id>"
+		"Description": "Establece qué animación hace el jugador al sacar el objeto de algo",
+		"SyntaxString": "<tipo de objeto> <nombre/id de la animación>"
 	},
 	{
 		"Command": "ItemTypeAnimDrop",
 		"TranslatedCommand": "ItemTypeAnimDrop",
-		"Description": "Sets which animation a player plays when dropping the item",
-		"SyntaxString": "<item type> <animation name/id>"
+		"Description": "Establece qué animación hace el jugador al soltar el objeto",
+		"SyntaxString": "<tipo de objeto> <nombre/id de la animación>"
 	},
 	{
 		"Command": "ItemTypeAnimPickup",
 		"TranslatedCommand": "ItemTypeAnimPickup",
-		"Description": "Sets which animation a player plays when picking up the item",
-		"SyntaxString": "<item type> <animation name/id>"
+		"Description": "Establece qué animación hace el jugador al recoger el objeto",
+		"SyntaxString": "<tipo de objeto> <nombre/id de la animación>"
 	},
 	{
 		"Command": "ItemTypeTimeUse",
 		"TranslatedCommand": "ItemTypeTimeUse",
-		"Description": "Sets how much time to use the item",
-		"SyntaxString": "<item type> <animation name/id>"
+		"Description": "Establece cuánto tiempo se tarda en usar el objeto",
+		"SyntaxString": "<tipo de objeto> <nombre/id de la animación>"
 	},
 	{
 		"Command": "ItemTypeTimeSwitch",
 		"TranslatedCommand": "ItemTypeTimeSwitch",
-		"Description": "Sets how much time to switch to the item",
-		"SyntaxString": "<item type> <animation name/id>"
+		"Description": "Establece cuánto tiempo se tarda en cambiar al objeto",
+		"SyntaxString": "<tipo de objeto> <nombre/id de la animación>"
 	},
 	{
 		"Command": "ItemTypeTimePut",
 		"TranslatedCommand": "ItemTypeTimePut",
-		"Description": "Sets how much time to put the item into something",
-		"SyntaxString": "<item type> <animation name/id>"
+		"Description": "Establece cuánto tiempo se tarda en meter el objeto en algo",
+		"SyntaxString": "<tipo de objeto> <nombre/id de la animación>"
 	},
 	{
 		"Command": "ItemTypeTimeTake",
 		"TranslatedCommand": "ItemTypeTimeTake",
-		"Description": "Sets how much time to take the item out of something",
-		"SyntaxString": "<item type> <animation name/id>"
+		"Description": "Establece cuánto tiempo se tarda en sacar el objeto de algo",
+		"SyntaxString": "<tipo de objeto> <nombre/id de la animación>"
 	},
 	{
 		"Command": "ItemTypeTimeDrop",
 		"TranslatedCommand": "ItemTypeTimeDrop",
-		"Description": "Sets how much time to drop the item",
-		"SyntaxString": "<item type> <animation name/id>"
+		"Description": "Establece cuánto tiempo se tarda en soltar el objeto",
+		"SyntaxString": "<tipo de objeto> <nombre/id de la animación>"
 	},
 	{
 		"Command": "ItemTypeTimePickup",
 		"TranslatedCommand": "ItemTypeTimePickup",
-		"Description": "Sets how much time to pick up the item",
-		"SyntaxString": "<item type> <animation name/id>"
+		"Description": "Establece cuánto tiempo se tarda en recoger el objeto",
+		"SyntaxString": "<tipo de objeto> <nombre/id de la animación>"
 	},
 	{
 		"Command": "ItemTypeAddIngredient",
 		"TranslatedCommand": "ItemTypeAddIngredient",
-		"Description": "Modifies the item type's recipe, adding a new ingredient required to craft the item",
-		"SyntaxString": "<item type> <ingredient item type name/id>"
+		"Description": "Modifica la receta del tipo de objeto, añadiendo un nuevo ingrediente necesario para fabricarlo",
+		"SyntaxString": "<tipo de objeto> <nombre/id del tipo de objeto ingrediente>"
 	},
 	{
 		"Command": "DelPlrItem",
 		"TranslatedCommand": "DelPlrItem",
-		"Description": "Removes an item by slot from a player's personal inventory",
-		"SyntaxString": "<player name/id> <item slot>"
+		"Description": "Quita un objeto por ranura del inventario personal de un jugador",
+		"SyntaxString": "<nombre/id del jugador> <ranura de objeto>"
 	},
 	{
 		"Command": "DelPlrItems",
 		"TranslatedCommand": "DelPlrItems",
-		"Description": "Removes all items from a player's personal inventory",
-		"SyntaxString": "<player name/id>"
+		"Description": "Quita todos los objetos del inventario personal de un jugador",
+		"SyntaxString": "<nombre/id del jugador>"
 	},
 	{
 		"Command": "TakeJob",
@@ -2280,7 +2280,7 @@
 		"Command": "Equip",
 		"TranslatedCommand": "Equipo",
 		"Description": "Consigue el equipo para tu trabajo",
-		"SyntaxString": "[equipment]"
+		"SyntaxString": "[equipamiento]"
 	},
 	{
 		"Command": "Jobs",
@@ -2327,223 +2327,223 @@
 	{
 		"Command": "AddJob",
 		"TranslatedCommand": "AddJob",
-		"Description": "Creates a new job",
-		"SyntaxString": "<name>"
+		"Description": "Crea un nuevo trabajo",
+		"SyntaxString": "<nombre>"
 	},
 	{
 		"Command": "AddJobLoc",
 		"TranslatedCommand": "AddJobLoc",
-		"Description": "Creates a new job location",
-		"SyntaxString": "<job name/id>"
+		"Description": "Crea una nueva ubicación de trabajo",
+		"SyntaxString": "<nombre/id del trabajo>"
 	},
 	{
 		"Command": "AddJobLocation",
 		"TranslatedCommand": "AddJobLocation",
-		"Description": "Creates a new job location",
-		"SyntaxString": "<job name/id>"
+		"Description": "Crea una nueva ubicación de trabajo",
+		"SyntaxString": "<nombre/id del trabajo>"
 	},
 	{
 		"Command": "AddJobuniform",
 		"TranslatedCommand": "AddJobuniform",
-		"Description": "Creates a new job uniform",
-		"SyntaxString": "<job name/id> <skin name/id>"
+		"Description": "Crea un nuevo uniforme de trabajo",
+		"SyntaxString": "<nombre/id del trabajo> <nombre/id de skin>"
 	},
 	{
 		"Command": "DelJobLoc",
 		"TranslatedCommand": "DelJobLoc",
-		"Description": "Deletes a job location",
+		"Description": "Elimina una ubicación de trabajo",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "DelJobLocation",
 		"TranslatedCommand": "DelJobLocation",
-		"Description": "Deletes a job location",
+		"Description": "Elimina una ubicación de trabajo",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "DelJobUniform",
 		"TranslatedCommand": "DelJobUniform",
-		"Description": "Deletes a job uniform",
-		"SyntaxString": "<job name/id> <skin name/id>"
+		"Description": "Elimina un uniforme de trabajo",
+		"SyntaxString": "<nombre/id del trabajo> <nombre/id de skin>"
 	},
 	{
 		"Command": "AddJobRoute",
 		"TranslatedCommand": "AddJobRoute",
-		"Description": "Creates a new job route",
-		"SyntaxString": "<name>"
+		"Description": "Crea una nueva ruta de trabajo",
+		"SyntaxString": "<nombre>"
 	},
 	{
 		"Command": "AddJobRouteLoc",
 		"TranslatedCommand": "AddJobRouteLoc",
-		"Description": "Creates a new location on a job route",
-		"SyntaxString": "<name>"
+		"Description": "Crea una nueva ubicación en una ruta de trabajo",
+		"SyntaxString": "<nombre>"
 	},
 	{
 		"Command": "AddJobRouteLocation",
 		"TranslatedCommand": "AddJobRouteLocation",
-		"Description": "Creates a new location on a job route",
-		"SyntaxString": "<name>"
+		"Description": "Crea una nueva ubicación en una ruta de trabajo",
+		"SyntaxString": "<nombre>"
 	},
 	{
 		"Command": "DelJobRoute",
 		"TranslatedCommand": "DelJobRoute",
-		"Description": "Deletes a job route",
+		"Description": "Elimina una ruta de trabajo",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "DelJobRouteLoc",
 		"TranslatedCommand": "DelJobRouteLoc",
-		"Description": "Deletes a location on a job route",
+		"Description": "Elimina una ubicación de una ruta de trabajo",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "DelJobRouteLocation",
 		"TranslatedCommand": "DelJobRouteLocation",
-		"Description": "Deletes a location on a job route",
+		"Description": "Elimina una ubicación de una ruta de trabajo",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "AddJobEquip",
 		"TranslatedCommand": "AddJobEquip",
-		"Description": "Creates a new job equipment loadout",
-		"SyntaxString": "<name>"
+		"Description": "Crea un nuevo equipamiento de trabajo",
+		"SyntaxString": "<nombre>"
 	},
 	{
 		"Command": "DelJobEquip",
 		"TranslatedCommand": "DelJobEquip",
-		"Description": "Deletes a job equipment loadout",
-		"SyntaxString": "<name>"
+		"Description": "Elimina un equipamiento de trabajo",
+		"SyntaxString": "<nombre>"
 	},
 	{
 		"Command": "AddJobEquipItem",
 		"TranslatedCommand": "AddJobEquipItem",
-		"Description": "Adds an item to a job equipment loadout",
-		"SyntaxString": "<item name>"
+		"Description": "Añade un objeto a un equipamiento de trabajo",
+		"SyntaxString": "<nombre del objeto>"
 	},
 	{
 		"Command": "DelJobEquipItem",
 		"TranslatedCommand": "DelJobEquipItem",
-		"Description": "Removes an item from a job equipment loadout",
-		"SyntaxString": "<item slot>"
+		"Description": "Quita un objeto de un equipamiento de trabajo",
+		"SyntaxString": "<ranura de objeto>"
 	},
 	{
 		"Command": "JobUniformName",
 		"TranslatedCommand": "JobUniformName",
-		"Description": "Sets a job uniform's name",
-		"SyntaxString": "<uniform id> <name>"
+		"Description": "Establece el nombre de un uniforme de trabajo",
+		"SyntaxString": "<id del uniforme> <nombre>"
 	},
 	{
 		"Command": "JobUniformRank",
 		"TranslatedCommand": "JobUniformRank",
-		"Description": "Sets the minimum rank that can use the job uniform",
-		"SyntaxString": "<uniform id> <rank level>"
+		"Description": "Establece el rango mínimo que puede usar el uniforme de trabajo",
+		"SyntaxString": "<id del uniforme> <nivel de rango>"
 	},
 	{
 		"Command": "JobColour",
 		"TranslatedCommand": "JobColour",
-		"Description": "Sets a job's colour (for coloured names in chat and player list)",
-		"SyntaxString": "<job id/name> <red> <green> <blue>"
+		"Description": "Establece el color de un trabajo (para nombres coloreados en el chat y la lista de jugadores)",
+		"SyntaxString": "<id/nombre del trabajo> <rojo> <verde> <azul>"
 	},
 	{
 		"Command": "JobName",
 		"TranslatedCommand": "JobName",
-		"Description": "Sets a job's name",
-		"SyntaxString": "<new name>"
+		"Description": "Establece el nombre de un trabajo",
+		"SyntaxString": "<nuevo nombre>"
 	},
 	{
 		"Command": "JobBlip",
 		"TranslatedCommand": "JobBlip",
-		"Description": "Sets a job's map icon",
-		"SyntaxString": "<job id/name> <blip id/name>"
+		"Description": "Establece el icono de mapa de un trabajo",
+		"SyntaxString": "<id/nombre del trabajo> <id/nombre del blip>"
 	},
 	{
 		"Command": "JobPickup",
 		"TranslatedCommand": "JobPickup",
-		"Description": "Sets the type of world icon for a job",
-		"SyntaxString": "<job id/name> <pickup id/name>"
+		"Description": "Establece el tipo de icono en el mundo de un trabajo",
+		"SyntaxString": "<id/nombre del trabajo> <id/nombre del pickup>"
 	},
 	{
 		"Command": "JobWL",
 		"TranslatedCommand": "JobWL",
-		"Description": "Sets whether a job is whitelisted or not. Only players on the whitelist can use the job.",
-		"SyntaxString": "[job name/id]"
+		"Description": "Establece si un trabajo usa lista blanca o no. Solo los jugadores de la lista blanca pueden usar el trabajo.",
+		"SyntaxString": "[nombre/id del trabajo]"
 	},
 	{
 		"Command": "JobWhiteList",
 		"TranslatedCommand": "JobWhiteList",
-		"Description": "Sets whether a job is whitelisted or not. Only players on the whitelist can use the job.",
-		"SyntaxString": "[job name/id]"
+		"Description": "Establece si un trabajo usa lista blanca o no. Solo los jugadores de la lista blanca pueden usar el trabajo.",
+		"SyntaxString": "[nombre/id del trabajo]"
 	},
 	{
 		"Command": "JobBlackList",
 		"TranslatedCommand": "JobBlackList",
-		"Description": "Sets whether a job is blacklisted or not. Players on the blacklist can't use the job.",
-		"SyntaxString": "[job name/id]"
+		"Description": "Establece si un trabajo usa lista negra o no. Los jugadores de la lista negra no pueden usar el trabajo.",
+		"SyntaxString": "[nombre/id del trabajo]"
 	},
 	{
 		"Command": "JobBL",
 		"TranslatedCommand": "JobBL",
-		"Description": "Sets whether a job is blacklisted or not. Players on the blacklist can't use the job.",
-		"SyntaxString": "[job name/id]"
+		"Description": "Establece si un trabajo usa lista negra o no. Los jugadores de la lista negra no pueden usar el trabajo.",
+		"SyntaxString": "[nombre/id del trabajo]"
 	},
 	{
 		"Command": "JobEnabled",
 		"TranslatedCommand": "JobEnabled",
-		"Description": "Sets whether a job is enabled or not. If disabled, no players can use the job.",
-		"SyntaxString": "[job name/id]"
+		"Description": "Establece si un trabajo está activado o no. Si está desactivado, ningún jugador puede usarlo.",
+		"SyntaxString": "[nombre/id del trabajo]"
 	},
 	{
 		"Command": "JobAddPlayerWL",
 		"TranslatedCommand": "JobAddPlayerWL",
-		"Description": "Adds a player to a job's whitelist",
-		"SyntaxString": "<player name/id> [job id]"
+		"Description": "Añade a un jugador a la lista blanca de un trabajo",
+		"SyntaxString": "<nombre/id del jugador> [id del trabajo]"
 	},
 	{
 		"Command": "JobAddPlayerBL",
 		"TranslatedCommand": "JobAddPlayerBL",
-		"Description": "Adds a player to a job's blacklist",
-		"SyntaxString": "<player name/id> [job id]"
+		"Description": "Añade a un jugador a la lista negra de un trabajo",
+		"SyntaxString": "<nombre/id del jugador> [id del trabajo]"
 	},
 	{
 		"Command": "JobDelPlayerBL",
 		"TranslatedCommand": "JobDelPlayerBL",
-		"Description": "Removes a player from a job's blacklist",
-		"SyntaxString": "<player name/id> [job id]"
+		"Description": "Quita a un jugador de la lista negra de un trabajo",
+		"SyntaxString": "<nombre/id del jugador> [id del trabajo]"
 	},
 	{
 		"Command": "JobDelPlayerWL",
 		"TranslatedCommand": "JobDelPlayerWL",
-		"Description": "Removes a player from a job's whitelist",
-		"SyntaxString": "<player name/id> [job id]"
+		"Description": "Quita a un jugador de la lista blanca de un trabajo",
+		"SyntaxString": "<nombre/id del jugador> [id del trabajo]"
 	},
 	{
 		"Command": "JobAddPlrWL",
 		"TranslatedCommand": "JobAddPlrWL",
-		"Description": "Adds a player to a job's whitelist",
-		"SyntaxString": "<player name/id> [job id]"
+		"Description": "Añade a un jugador a la lista blanca de un trabajo",
+		"SyntaxString": "<nombre/id del jugador> [id del trabajo]"
 	},
 	{
 		"Command": "JobAddPlayerBL",
 		"TranslatedCommand": "JobAddPlayerBL",
-		"Description": "Adds a player to a job's blacklist",
-		"SyntaxString": "<player name/id> [job id]"
+		"Description": "Añade a un jugador a la lista negra de un trabajo",
+		"SyntaxString": "<nombre/id del jugador> [id del trabajo]"
 	},
 	{
 		"Command": "JobDelPlrBL",
 		"TranslatedCommand": "JobDelPlrBL",
-		"Description": "Removes a player from a job's blacklist",
-		"SyntaxString": "<player name/id> [job id]"
+		"Description": "Quita a un jugador de la lista negra de un trabajo",
+		"SyntaxString": "<nombre/id del jugador> [id del trabajo]"
 	},
 	{
 		"Command": "JobDelPlrWL",
 		"TranslatedCommand": "JobDelPlrWL",
-		"Description": "Removes a player from a job's whitelist",
-		"SyntaxString": "<player name/id> [job id]"
+		"Description": "Quita a un jugador de la lista blanca de un trabajo",
+		"SyntaxString": "<nombre/id del jugador> [id del trabajo]"
 	},
 	{
 		"Command": "JobReloadAll",
 		"TranslatedCommand": "JobReloadAll",
-		"Description": "Reloads all jobs",
+		"Description": "Recarga todos los trabajos",
 		"SyntaxString": ""
 	},
 	{
@@ -2561,170 +2561,170 @@
 	{
 		"Command": "JobLocHidden",
 		"TranslatedCommand": "JobLocHidden",
-		"Description": "Sets whether a job location is hidden or not",
+		"Description": "Establece si una ubicación de trabajo está oculta o no",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "JobRoutes",
 		"TranslatedCommand": "JobRoutes",
-		"Description": "Shows a list of job routes for the nearest job location",
+		"Description": "Muestra la lista de rutas de trabajo de la ubicación de trabajo más cercana",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "JobRouteInfo",
 		"TranslatedCommand": "JobRouteInfo",
-		"Description": "Shows info about a job route",
+		"Description": "Muestra información sobre una ruta de trabajo",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "JobRoutePay",
 		"TranslatedCommand": "JobRoutePay",
-		"Description": "Sets how much a job route pays",
-		"SyntaxString": "<amount>"
+		"Description": "Establece cuánto paga una ruta de trabajo",
+		"SyntaxString": "<cantidad>"
 	},
 	{
 		"Command": "JobRankPublic",
 		"TranslatedCommand": "JobRankPublic",
-		"Description": "Toggles whether a job rank is available to public",
-		"SyntaxString": "<rank name/id>"
+		"Description": "Activa o desactiva si un rango de trabajo está disponible al público",
+		"SyntaxString": "<nombre/id del rango>"
 	},
 	{
 		"Command": "JobRankFlags",
 		"TranslatedCommand": "JobRankFlags",
-		"Description": "Shows or sets a job rank's Flags",
-		"SyntaxString": "<rank name/id> [flag name/id]"
+		"Description": "Muestra o establece los flags de un rango de trabajo",
+		"SyntaxString": "<nombre/id del rango> [nombre/id del flag]"
 	},
 	{
 		"Command": "JobRankPay",
 		"TranslatedCommand": "JobRankPay",
-		"Description": "Sets a job rank's wage",
-		"SyntaxString": "<rank name/id> <amount per payday>"
+		"Description": "Establece el salario de un rango de trabajo",
+		"SyntaxString": "<nombre/id del rango> <cantidad por día de pago>"
 	},
 	{
 		"Command": "JobRankName",
 		"TranslatedCommand": "JobRankName",
-		"Description": "Sets a job rank's name",
-		"SyntaxString": "<rank name/id> <new name>"
+		"Description": "Establece el nombre de un rango de trabajo",
+		"SyntaxString": "<nombre/id del rango> <nuevo nombre>"
 	},
 	{
 		"Command": "JobRankLevel",
 		"TranslatedCommand": "JobRankLevel",
-		"Description": "Sets a job rank's level",
-		"SyntaxString": "<rank name/id> <level number>"
+		"Description": "Establece el nivel de un rango de trabajo",
+		"SyntaxString": "<nombre/id del rango> <número de nivel>"
 	},
 	{
 		"Command": "JobRankRoutesForPromotion",
 		"TranslatedCommand": "JobRankRoutesForPromotion",
-		"Description": "Sets how many job routes need to be completed for a player to rank up.",
-		"SyntaxString": "<rank name/id> <amount of routes>"
+		"Description": "Establece cuántas rutas de trabajo debe completar un jugador para subir de rango.",
+		"SyntaxString": "<nombre/id del rango> <cantidad de rutas>"
 	},
 	{
 		"Command": "JobRankRoutePay",
 		"TranslatedCommand": "JobRankRoutePay",
-		"Description": "Sets the multiplier for route pay for a job Rank",
-		"SyntaxString": "<rank name/id> <pay multiplier>"
+		"Description": "Establece el multiplicador de paga por ruta de un rango de trabajo",
+		"SyntaxString": "<nombre/id del rango> <multiplicador de paga>"
 	},
 	{
 		"Command": "AddJobRank",
 		"TranslatedCommand": "AddJobRank",
-		"Description": "Creates a job Rank",
-		"SyntaxString": "<level> <name>"
+		"Description": "Crea un rango de trabajo",
+		"SyntaxString": "<nivel> <nombre>"
 	},
 	{
 		"Command": "DelJobRank",
 		"TranslatedCommand": "DelJobRank",
-		"Description": "Removes a job Rank",
-		"SyntaxString": "<name>"
+		"Description": "Elimina un rango de trabajo",
+		"SyntaxString": "<nombre>"
 	},
 	{
 		"Command": "JobRank",
 		"TranslatedCommand": "JobRank",
-		"Description": "Sets a player's job Rank",
-		"SyntaxString": "<player name/id> <rank name/id>"
+		"Description": "Establece el rango de trabajo de un jugador",
+		"SyntaxString": "<nombre/id del jugador> <nombre/id del rango>"
 	},
 	{
 		"Command": "JobSetRank",
 		"TranslatedCommand": "JobSetRank",
-		"Description": "Sets a player's job Rank",
-		"SyntaxString": "<player name/id> <rank name/id>"
+		"Description": "Establece el rango de trabajo de un jugador",
+		"SyntaxString": "<nombre/id del jugador> <nombre/id del rango>"
 	},
 	{
 		"Command": "JobInvite",
 		"TranslatedCommand": "JobInvite",
-		"Description": "Invites a player to a job",
-		"SyntaxString": "<player name/id>"
+		"Description": "Invita a un jugador a un trabajo",
+		"SyntaxString": "<nombre/id del jugador>"
 	},
 	{
 		"Command": "JobHire",
 		"TranslatedCommand": "JobHire",
-		"Description": "Invites a player to a job",
-		"SyntaxString": "<player name/id>"
+		"Description": "Invita a un jugador a un trabajo",
+		"SyntaxString": "<nombre/id del jugador>"
 	},
 	{
 		"Command": "JobUninvite",
 		"TranslatedCommand": "JobUninvite",
-		"Description": "Removes a player from their job",
-		"SyntaxString": "<player name/id>"
+		"Description": "Expulsa a un jugador de su trabajo",
+		"SyntaxString": "<nombre/id del jugador>"
 	},
 	{
 		"Command": "JobFire",
 		"TranslatedCommand": "JobFire",
-		"Description": "Removes a player from their job",
-		"SyntaxString": "<player name/id>"
+		"Description": "Expulsa a un jugador de su trabajo",
+		"SyntaxString": "<nombre/id del jugador>"
 	},
 	{
 		"Command": "JobRanks",
 		"TranslatedCommand": "JobRanks",
-		"Description": "Shows a list of all ranks in your job",
+		"Description": "Muestra la lista de todos los rangos de tu trabajo",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "JobMembers",
 		"TranslatedCommand": "JobMembers",
-		"Description": "Shows a list of all members with your job",
+		"Description": "Muestra la lista de todos los miembros de tu trabajo",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "JobRouteLocAttach",
 		"TranslatedCommand": "JobRouteLocAttach",
-		"Description": "Attaches a job route location to another so they start at the same time",
-		"SyntaxString": "<job route location name/id> <job route location name/id>"
+		"Description": "Vincula una ubicación de ruta de trabajo a otra para que empiecen a la vez",
+		"SyntaxString": "<nombre/id de la ubicación de ruta> <nombre/id de la ubicación de ruta>"
 	},
 	{
 		"Command": "JobRouteLocNexttype",
 		"TranslatedCommand": "JobRouteLocNexttype",
-		"Description": "Sets the location type for the next job route location",
-		"SyntaxString": "<type name/id>"
+		"Description": "Establece el tipo de ubicación para la siguiente ubicación de ruta de trabajo",
+		"SyntaxString": "<nombre del tipo/id>"
 	},
 	{
 		"Command": "JobRouteVehColours",
 		"TranslatedCommand": "JobRouteVehColours",
-		"Description": "Sets the colours for a job route's vehicle",
-		"SyntaxString": "<colour 1> <colour 2> [colour 3] [colour 4]"
+		"Description": "Establece los colores del vehículo de una ruta de trabajo",
+		"SyntaxString": "<color 1> <color 2> [color 3] [color 4]"
 	},
 	{
 		"Command": "BindKey",
 		"TranslatedCommand": "BindKey",
-		"Description": "Binds a key to a command and optional parameters",
-		"SyntaxString": "<key id/name> <command> [params]"
+		"Description": "Asigna una tecla a un comando con parámetros opcionales",
+		"SyntaxString": "<id/nombre de la tecla> <comando> [parámetros]"
 	},
 	{
 		"Command": "UnbindKey",
 		"TranslatedCommand": "UnbindKey",
-		"Description": "Removes an existing keybind from your account",
-		"SyntaxString": "<key id/name>"
+		"Description": "Elimina una asignación de tecla existente de tu cuenta",
+		"SyntaxString": "<id/nombre de la tecla>"
 	},
 	{
 		"Command": "KeyBinds",
 		"TranslatedCommand": "KeyBinds",
-		"Description": "Shows a list of all your current keybinds",
+		"Description": "Muestra la lista de todas tus asignaciones de teclas actuales",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Lang",
 		"TranslatedCommand": "Lang",
-		"Description": "Sets your language",
-		"SyntaxString": "<language name>"
+		"Description": "Establece tu idioma",
+		"SyntaxString": "<nombre del idioma>"
 	},
 	{
 		"Command": "Language",
@@ -2735,19 +2735,19 @@
 	{
 		"Command": "Locale",
 		"TranslatedCommand": "Locale",
-		"Description": "Sets your language",
-		"SyntaxString": "<language name>"
+		"Description": "Establece tu idioma",
+		"SyntaxString": "<nombre del idioma>"
 	},
 	{
 		"Command": "SetLang",
 		"TranslatedCommand": "SetLang",
-		"Description": "Sets your language",
-		"SyntaxString": "<language name>"
+		"Description": "Establece tu idioma",
+		"SyntaxString": "<nombre del idioma>"
 	},
 	{
 		"Command": "Locales",
 		"TranslatedCommand": "Locales",
-		"Description": "Shows a list of available languages",
+		"Description": "Muestra la lista de idiomas disponibles",
 		"SyntaxString": ""
 	},
 	{
@@ -2759,116 +2759,128 @@
 	{
 		"Command": "AddLoc",
 		"TranslatedCommand": "AddLoc",
-		"Description": "Creates a location",
-		"SyntaxString": "<location type> <distance> <name>"
+		"Description": "Crea una ubicación",
+		"SyntaxString": "<tipo de ubicación> <distancia> <nombre>"
 	},
 	{
 		"Command": "DelLoc",
 		"TranslatedCommand": "DelLoc",
-		"Description": "Deletes a location",
-		"SyntaxString": "<location name>"
+		"Description": "Elimina una ubicación",
+		"SyntaxString": "<nombre de la ubicación>"
 	},
 	{
 		"Command": "AddLocation",
 		"TranslatedCommand": "AddLocation",
-		"Description": "Creates a location",
-		"SyntaxString": "<location type> <distance> <name>"
+		"Description": "Crea una ubicación",
+		"SyntaxString": "<tipo de ubicación> <distancia> <nombre>"
 	},
 	{
 		"Command": "DelLocation",
 		"TranslatedCommand": "DelLocation",
-		"Description": "Deletes a location",
-		"SyntaxString": "<location name>"
+		"Description": "Elimina una ubicación",
+		"SyntaxString": "<nombre de la ubicación>"
 	},
 	{
 		"Command": "LocJob",
 		"TranslatedCommand": "LocJob",
-		"Description": "Sets a location's owner to a job",
-		"SyntaxString": "<location name/id> <job name/id>"
+		"Description": "Asigna la propiedad de una ubicación a un trabajo",
+		"SyntaxString": "<nombre/id de la ubicación> <nombre/id del trabajo>"
 	},
 	{
 		"Command": "LocClan",
 		"TranslatedCommand": "LocClan",
-		"Description": "Sets a location's owner to a clan",
-		"SyntaxString": "<location name/id> <clan name/id>"
+		"Description": "Asigna la propiedad de una ubicación a un clan",
+		"SyntaxString": "<nombre/id de la ubicación> <nombre/id del clan>"
 	},
 	{
 		"Command": "LocBiz",
 		"TranslatedCommand": "LocBiz",
-		"Description": "Sets a location's owner to a business",
-		"SyntaxString": "<location name/id> <business name/id>"
+		"Description": "Asigna la propiedad de una ubicación a un negocio",
+		"SyntaxString": "<nombre/id de la ubicación> <nombre/id del negocio>"
 	},
 	{
 		"Command": "LocHouse",
 		"TranslatedCommand": "LocHouse",
-		"Description": "Sets a location's owner to a house",
-		"SyntaxString": "<location name/id> <house name/id>"
+		"Description": "Asigna la propiedad de una ubicación a una casa",
+		"SyntaxString": "<nombre/id de la ubicación> <nombre/id de la casa>"
 	},
 	{
 		"Command": "LocPlr",
 		"TranslatedCommand": "LocPlr",
-		"Description": "Sets a location's owner to a player (character)",
-		"SyntaxString": "<location name/id> <player name/id>"
+		"Description": "Asigna la propiedad de una ubicación a un jugador (personaje)",
+		"SyntaxString": "<nombre/id de la ubicación> <nombre/id del jugador>"
 	},
 	{
 		"Command": "LocInfo",
 		"TranslatedCommand": "LocInfo",
-		"Description": "Shows information about a location",
-		"SyntaxString": "<location name/id>"
+		"Description": "Muestra información sobre una ubicación",
+		"SyntaxString": "<nombre/id de la ubicación>"
 	},
 	{
 		"Command": "NearLoc",
 		"TranslatedCommand": "NearLoc",
-		"Description": "Shows locations within specified distance of your position",
-		"SyntaxString": "[distance]"
+		"Description": "Muestra las ubicaciones a la distancia indicada de tu posición",
+		"SyntaxString": "[distancia]"
 	},
 	{
 		"Command": "LocDistance",
 		"TranslatedCommand": "LocDistance",
-		"Description": "Sets a location's usable distance",
-		"SyntaxString": "<location name/id> [distance]"
+		"Description": "Establece la distancia de uso de una ubicación",
+		"SyntaxString": "<nombre/id de la ubicación> [distancia]"
 	},
 	{
 		"Command": "LocIconDistance",
 		"TranslatedCommand": "LocIconDistance",
-		"Description": "Sets a location's icon render distance",
-		"SyntaxString": "<location name/id> [icon distance]"
+		"Description": "Establece la distancia de renderizado del icono de una ubicación",
+		"SyntaxString": "<nombre/id de la ubicación> [distancia del icono]"
 	},
 	{
 		"Command": "LocLabelDistance",
 		"TranslatedCommand": "LocLabelDistance",
-		"Description": "Sets a location's label render distance",
-		"SyntaxString": "<location name/id> [label distance]"
+		"Description": "Establece la distancia de renderizado de la etiqueta de una ubicación",
+		"SyntaxString": "<nombre/id de la ubicación> [distancia de la etiqueta]"
 	},
 	{
 		"Command": "LocDetail",
 		"TranslatedCommand": "LocDetail",
-		"Description": "Sets a location's detail value",
-		"SyntaxString": "<location name/id> <detail/message> (use 'none' without quotes to remove)"
+		"Description": "Establece el valor de detalle de una ubicación",
+		"SyntaxString": "<nombre/id de la ubicación> <detalle/mensaje> (usa 'none' sin comillas para quitarlo)"
 	},
 	{
 		"Command": "LocTitle",
 		"TranslatedCommand": "LocTitle",
-		"Description": "Sets a location's label title",
-		"SyntaxString": "<location name/id> <title> (use 'none' without quotes to remove)"
+		"Description": "Establece el título de la etiqueta de una ubicación",
+		"SyntaxString": "<nombre/id de la ubicación> <título> (usa 'none' sin comillas para quitarlo)"
+	},
+	{
+		"Command": "LocEventLimit",
+		"TranslatedCommand": "LocEventLimit",
+		"Description": "Establece cuántos eventos de jugadores (/EventHost) iniciados desde una ubicación de evento pueden ejecutarse a la vez",
+		"SyntaxString": "<nombre/id de la ubicación> <cantidad> (0 para sin límite)"
+	},
+	{
+		"Command": "LocEventTask",
+		"TranslatedCommand": "LocEventTask",
+		"Description": "Activa o desactiva si los jugadores organizan una tarea (/EventHost) desde la ubicación de evento en la que estás, en lugar de la más cercana a su primer paso",
+		"SyntaxString": "<nombre/id de la tarea>"
 	},
 	{
 		"Command": "Pos",
 		"TranslatedCommand": "Pos",
-		"Description": "Shows your current coordinates",
+		"Description": "Muestra tus coordenadas actuales",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Idea",
 		"TranslatedCommand": "Idea",
-		"Description": "Sends an suggestion/idea to the developers",
-		"SyntaxString": "<message>"
+		"Description": "Envía una sugerencia/idea a los desarrolladores",
+		"SyntaxString": "<mensaje>"
 	},
 	{
 		"Command": "Bug",
 		"TranslatedCommand": "Bug",
-		"Description": "Submits a bug report",
-		"SyntaxString": "<message>"
+		"Description": "Envía un informe de error",
+		"SyntaxString": "<mensaje>"
 	},
 	{
 		"Command": "Enter",
@@ -2922,13 +2934,13 @@
 		"Command": "GPS",
 		"TranslatedCommand": "GPS",
 		"Description": "Le muestra ubicaciones de lugares especiales o dónde comprar artículos.",
-		"SyntaxString": "<name>"
+		"SyntaxString": "<nombre>"
 	},
 	{
 		"Command": "Speak",
 		"TranslatedCommand": "Speak",
 		"Description": "Hace que tu peatón diga algo con su voz de juego (solo IV)",
-		"SyntaxString": "<speech name>"
+		"SyntaxString": "<nombre del diálogo>"
 	},
 	{
 		"Command": "Lock",
@@ -3029,13 +3041,13 @@
 	{
 		"Command": "BRB",
 		"TranslatedCommand": "BRB",
-		"Description": "Sets your AFK status",
+		"Description": "Establece tu estado AFK",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Away",
 		"TranslatedCommand": "Away",
-		"Description": "Sets your AFK status",
+		"Description": "Establece tu estado AFK",
 		"SyntaxString": ""
 	},
 	{
@@ -3048,7 +3060,7 @@
 		"Command": "Buy",
 		"TranslatedCommand": "Comprar",
 		"Description": "Compra un artículo de una empresa o NPC",
-		"SyntaxString": "<slot id>"
+		"SyntaxString": "<id de ranura>"
 	},
 	{
 		"Command": "Stats",
@@ -3113,13 +3125,13 @@
 	{
 		"Command": "Blip",
 		"TranslatedCommand": "Blip",
-		"Description": "Shows a temporary RP blip on the map",
-		"SyntaxString": "<blip name/id>"
+		"Description": "Muestra un blip de RP temporal en el mapa",
+		"SyntaxString": "<nombre/id del blip>"
 	},
 	{
 		"Command": "ServerStats",
 		"TranslatedCommand": "ServerStats",
-		"Description": "Shows server's statistics",
+		"Description": "Muestra las estadísticas del servidor",
 		"SyntaxString": ""
 	},
 	{
@@ -3131,80 +3143,80 @@
 	{
 		"Command": "AddNPC",
 		"TranslatedCommand": "AddNPC",
-		"Description": "Creates an NPC with the specified skin",
-		"SyntaxString": "<skin id/name>"
+		"Description": "Crea un NPC con la skin indicada",
+		"SyntaxString": "<id/nombre de skin>"
 	},
 	{
 		"Command": "DelNPC",
 		"TranslatedCommand": "DelNPC",
-		"Description": "Deletes the nearest NPC",
+		"Description": "Elimina el NPC más cercano",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "NPCInfo",
 		"TranslatedCommand": "NPCInfo",
-		"Description": "Shows info about the nearest NPC",
+		"Description": "Muestra información sobre el NPC más cercano",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "NPCAnim",
 		"TranslatedCommand": "NPCAnim",
-		"Description": "Plays the specified animation on the nearest NPC",
-		"SyntaxString": "<animation name>"
+		"Description": "Reproduce la animación indicada en el NPC más cercano",
+		"SyntaxString": "<nombre de la animación>"
 	},
 	{
 		"Command": "NPCName",
 		"TranslatedCommand": "NPCName",
-		"Description": "Sets the name of the nearest NPC",
-		"SyntaxString": "<name>"
+		"Description": "Establece el nombre del NPC más cercano",
+		"SyntaxString": "<nombre>"
 	},
 	{
 		"Command": "NPCLookatPlr",
 		"TranslatedCommand": "NPCLookatPlr",
-		"Description": "Makes the NPC look at the closest player",
-		"SyntaxString": "<name>"
+		"Description": "Hace que el NPC mire al jugador más cercano",
+		"SyntaxString": "<nombre>"
 	},
 	{
 		"Command": "NPCScenario",
 		"TranslatedCommand": "NPCScenario",
-		"Description": "Sets an NPC to a scenario",
-		"SyntaxString": "<scenario>"
+		"Description": "Asigna un escenario a un NPC",
+		"SyntaxString": "<escenario>"
 	},
 	{
 		"Command": "NPCWeapon",
 		"TranslatedCommand": "NPCWeapon",
-		"Description": "Gives an NPC a weapon",
-		"SyntaxString": "<weapon ID>"
+		"Description": "Da un arma a un NPC",
+		"SyntaxString": "<ID del arma>"
 	},
 	{
 		"Command": "NPCDealer",
 		"TranslatedCommand": "NPCDealer",
-		"Description": "Sets an NPC as a drug dealer",
+		"Description": "Convierte a un NPC en traficante de drogas",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "NPCProduceItem",
 		"TranslatedCommand": "NPCProduceItem",
-		"Description": "Sets the drug the NPC produces (has more stock of and is cheaper to buy)",
-		"SyntaxString": "<drug item name/ID>"
+		"Description": "Establece la droga que produce el NPC (tiene más existencias y es más barata)",
+		"SyntaxString": "<nombre/ID del objeto de droga>"
 	},
 	{
 		"Command": "NPCDesiredItem",
 		"TranslatedCommand": "NPCDesiredItem",
-		"Description": "Sets the drug the NPC wants most (will have less stock of and is expensive to buy)",
-		"SyntaxString": "<drug item name/ID>"
+		"Description": "Establece la droga que el NPC más desea (tendrá menos existencias y es cara)",
+		"SyntaxString": "<nombre/ID del objeto de droga>"
 	},
 	{
 		"Command": "NPCSkin",
 		"TranslatedCommand": "NPCSkin",
-		"Description": "Sets the NPC skin and enters the skin customization if available",
-		"SyntaxString": "<skin name/ID>"
+		"Description": "Establece la skin del NPC y abre la personalización de skin si está disponible",
+		"SyntaxString": "<nombre/ID de skin>"
 	},
 	{
 		"Command": "AddPayphone",
 		"TranslatedCommand": "AddPayphone",
-		"Description": "Creates an payphone with optional number (random number if not added)",
-		"SyntaxString": "[number]"
+		"Description": "Crea un teléfono público con número opcional (número aleatorio si no se indica)",
+		"SyntaxString": "[número]"
 	},
 	{
 		"Command": "DelPayphone",
@@ -3251,910 +3263,922 @@
 	{
 		"Command": "NearPayphone",
 		"TranslatedCommand": "NearPayphone",
-		"Description": "Shows a list of all nearby phones within certain range",
-		"SyntaxString": "[range]"
+		"Description": "Muestra la lista de todos los teléfonos cercanos dentro de cierto rango",
+		"SyntaxString": "[rango]"
 	},
 	{
 		"Command": "NearPayphones",
 		"TranslatedCommand": "NearPayphones",
-		"Description": "Shows a list of all nearby phones within certain range",
-		"SyntaxString": "[range]"
+		"Description": "Muestra la lista de todos los teléfonos cercanos dentro de cierto rango",
+		"SyntaxString": "[rango]"
 	},
 	{
 		"Command": "PayphoneInfo",
 		"TranslatedCommand": "PayphoneInfo",
-		"Description": "Shows info of nearest payphone (or of payphone with number)",
-		"SyntaxString": "[number]"
+		"Description": "Muestra información del teléfono público más cercano (o del que tiene ese número)",
+		"SyntaxString": "[número]"
 	},
 	{
 		"Command": "ResetPayphones",
 		"TranslatedCommand": "ResetPayphones",
-		"Description": "Resets all payphone states",
+		"Description": "Restablece el estado de todos los teléfonos públicos",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "FixPayphones",
 		"TranslatedCommand": "FixPayphones",
-		"Description": "Resets all payphone states",
+		"Description": "Restablece el estado de todos los teléfonos públicos",
+		"SyntaxString": ""
+	},
+	{
+		"Command": "Operator",
+		"TranslatedCommand": "Operator",
+		"Description": "Llama a la operadora desde el teléfono público más cercano, que puede comunicarte con los servicios de emergencia o con un jugador/negocio por nombre",
+		"SyntaxString": ""
+	},
+	{
+		"Command": "911",
+		"TranslatedCommand": "911",
+		"Description": "Marca directamente a los servicios de emergencia desde el teléfono público más cercano (solo en épocas con marcación directa de emergencias)",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Countdown",
 		"TranslatedCommand": "Countdown",
-		"Description": "Starts a countdown for all players",
+		"Description": "Inicia una cuenta atrás para todos los jugadores",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "RadioStation",
 		"TranslatedCommand": "RadioStation",
-		"Description": "Plays a radio station in your vehicle, house, or business (depending on which one you're in)",
-		"SyntaxString": "<radio station id>"
+		"Description": "Reproduce una emisora de radio en tu vehículo, casa o negocio (según en cuál estés)",
+		"SyntaxString": "<id de la emisora de radio>"
 	},
 	{
 		"Command": "RadioStations",
 		"TranslatedCommand": "RadioStations",
-		"Description": "Shows a list of all available radio stations",
+		"Description": "Muestra la lista de todas las emisoras de radio disponibles",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "RadioVolume",
 		"TranslatedCommand": "RadioVolume",
-		"Description": "Sets the radio streaming volume (for your game only).",
-		"SyntaxString": "<volume level 0-100>"
+		"Description": "Establece el volumen de la radio (solo para tu juego).",
+		"SyntaxString": "<nivel de volumen 0-100>"
 	},
 	{
 		"Command": "RadioVol",
 		"TranslatedCommand": "RadioVol",
-		"Description": "Sets the radio streaming volume (for your game only).",
-		"SyntaxString": "<volume level 0-100>"
+		"Description": "Establece el volumen de la radio (solo para tu juego).",
+		"SyntaxString": "<nivel de volumen 0-100>"
 	},
 	{
 		"Command": "RadioReloadAll",
 		"TranslatedCommand": "RadioReloadAll",
-		"Description": "Reloads all radio stations from database (use after making changes)",
+		"Description": "Recarga todas las emisoras de radio desde la base de datos (úsalo tras hacer cambios)",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "AddScenario",
 		"TranslatedCommand": "AddScenario",
-		"Description": "Creates a scenario",
-		"SyntaxString": "<scenario name>"
+		"Description": "Crea un escenario",
+		"SyntaxString": "<nombre del escenario>"
 	},
 	{
 		"Command": "DelScenario",
 		"TranslatedCommand": "DelScenario",
-		"Description": "Deletes a scenario",
-		"SyntaxString": "<scenario name>"
+		"Description": "Elimina un escenario",
+		"SyntaxString": "<nombre del escenario>"
 	},
 	{
 		"Command": "ScenarioEnable",
 		"TranslatedCommand": "ScenarioEnable",
-		"Description": "Enables a scenario",
-		"SyntaxString": "<scenario name>"
+		"Description": "Activa un escenario",
+		"SyntaxString": "<nombre del escenario>"
 	},
 	{
 		"Command": "ScenarioDisable",
 		"TranslatedCommand": "ScenarioDisable",
-		"Description": "Disables a scenario",
-		"SyntaxString": "<scenario name>"
+		"Description": "Desactiva un escenario",
+		"SyntaxString": "<nombre del escenario>"
 	},
 	{
 		"Command": "ScenarioEnableAll",
 		"TranslatedCommand": "ScenarioEnableAll",
-		"Description": "Enables all scenarios",
-		"SyntaxString": "<scenario name>"
+		"Description": "Activa todos los escenarios",
+		"SyntaxString": "<nombre del escenario>"
 	},
 	{
 		"Command": "ScenarioDisableAll",
 		"TranslatedCommand": "ScenarioDisableAll",
-		"Description": "Disables all scenarios",
-		"SyntaxString": "<scenario name>"
+		"Description": "Desactiva todos los escenarios",
+		"SyntaxString": "<nombre del escenario>"
 	},
 	{
 		"Command": "ScenarioChance",
 		"TranslatedCommand": "ScenarioChance",
-		"Description": "Sets the chance of a scenario being enabled when randomization is on",
-		"SyntaxString": "<scenario name> <0-100 percent>"
+		"Description": "Establece la probabilidad de que un escenario se active cuando la aleatorización está activa",
+		"SyntaxString": "<nombre del escenario> <porcentaje 0-100>"
 	},
 	{
 		"Command": "ScenarioRandom",
 		"TranslatedCommand": "ScenarioRandom",
-		"Description": "Sets whether a scenarios can be randomly turned on or off",
-		"SyntaxString": "<scenario name>"
+		"Description": "Establece si un escenario puede activarse o desactivarse aleatoriamente",
+		"SyntaxString": "<nombre del escenario>"
 	},
 	{
 		"Command": "ScenarioRandomAll",
 		"TranslatedCommand": "ScenarioRandomAll",
-		"Description": "Sets whether all scenarios can be randomly turned on or off",
-		"SyntaxString": "<scenario name>"
+		"Description": "Establece si todos los escenarios pueden activarse o desactivarse aleatoriamente",
+		"SyntaxString": "<nombre del escenario>"
 	},
 	{
 		"Command": "ScenarioInfo",
 		"TranslatedCommand": "ScenarioInfo",
-		"Description": "Shows the information for a scenario",
-		"SyntaxString": "<scenario name>"
+		"Description": "Muestra la información de un escenario",
+		"SyntaxString": "<nombre del escenario>"
 	},
 	{
 		"Command": "AdminChat",
 		"TranslatedCommand": "AdminChat",
-		"Description": "Sends an OOC chat message to other admins",
-		"SyntaxString": "<message>"
+		"Description": "Envía un mensaje de chat OOC a los demás administradores",
+		"SyntaxString": "<mensaje>"
 	},
 	{
 		"Command": "A",
 		"TranslatedCommand": "A",
-		"Description": "Sends an OOC chat message to other admins",
-		"SyntaxString": "<message>"
+		"Description": "Envía un mensaje de chat OOC a los demás administradores",
+		"SyntaxString": "<mensaje>"
 	},
 	{
 		"Command": "Achat",
 		"TranslatedCommand": "Achat",
-		"Description": "Sends an OOC chat message to other admins",
-		"SyntaxString": "<message>"
+		"Description": "Envía un mensaje de chat OOC a los demás administradores",
+		"SyntaxString": "<mensaje>"
 	},
 	{
 		"Command": "Kick",
 		"TranslatedCommand": "Kick",
-		"Description": "Kicks a player from the server",
-		"SyntaxString": "<player name/id> [reason]"
+		"Description": "Expulsa a un jugador del servidor",
+		"SyntaxString": "<nombre/id del jugador> [motivo]"
 	},
 	{
 		"Command": "Mute",
 		"TranslatedCommand": "Mute",
-		"Description": "Mutes a player, preventing them from using any chat.",
-		"SyntaxString": "<player name/id> [reason]"
+		"Description": "Silencia a un jugador, impidiéndole usar cualquier chat.",
+		"SyntaxString": "<nombre/id del jugador> [motivo]"
 	},
 	{
 		"Command": "Freeze",
 		"TranslatedCommand": "Freeze",
-		"Description": "Freeze a player, preventing them from moving.",
-		"SyntaxString": "<player name/id> [reason]"
+		"Description": "Congela a un jugador, impidiéndole moverse.",
+		"SyntaxString": "<nombre/id del jugador> [motivo]"
 	},
 	{
 		"Command": "UnMute",
 		"TranslatedCommand": "UnMute",
-		"Description": "Unmutes a player, allowing them to chat again.",
-		"SyntaxString": "<player name/id> [reason]"
+		"Description": "Quita el silencio a un jugador, permitiéndole volver a chatear.",
+		"SyntaxString": "<nombre/id del jugador> [motivo]"
 	},
 	{
 		"Command": "UnFreeze",
 		"TranslatedCommand": "UnFreeze",
-		"Description": "Unfreezes a player, allowing them to move again.",
-		"SyntaxString": "<player name/id> [reason]"
+		"Description": "Descongela a un jugador, permitiéndole volver a moverse.",
+		"SyntaxString": "<nombre/id del jugador> [motivo]"
 	},
 	{
 		"Command": "Goto",
 		"TranslatedCommand": "ir",
-		"Description": "Teleports you to a player.",
-		"SyntaxString": "<player name/id>"
+		"Description": "Te teletransporta hasta un jugador.",
+		"SyntaxString": "<nombre/id del jugador>"
 	},
 	{
 		"Command": "GetHere",
 		"TranslatedCommand": "traer",
-		"Description": "Teleports a player to you.",
-		"SyntaxString": "<player name/id>"
+		"Description": "Teletransporta a un jugador hasta ti.",
+		"SyntaxString": "<nombre/id del jugador>"
 	},
 	{
 		"Command": "GetVeh",
 		"TranslatedCommand": "GetVeh",
-		"Description": "Teleports a vehicle to you.",
-		"SyntaxString": "<Vehicle id>"
+		"Description": "Teletransporta un vehículo hasta ti.",
+		"SyntaxString": "<id del vehículo>"
 	},
 	{
 		"Command": "GotoBizExit",
 		"TranslatedCommand": "GotoBizExit",
-		"Description": "Teleports you to the exit of the current interior.",
+		"Description": "Te teletransporta a la salida del interior actual.",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "GotoHouseExit",
 		"TranslatedCommand": "GotoHouseExit",
-		"Description": "Teleports you to the exit of the current interior.",
+		"Description": "Te teletransporta a la salida del interior actual.",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "WarpInVeh",
 		"TranslatedCommand": "WarpInVeh",
-		"SyntaxString": "[Vehicle id]"
+		"SyntaxString": "[id del vehículo]"
 	},
 	{
 		"Command": "ReturnPlr",
 		"TranslatedCommand": "ReturnPlr",
-		"Description": "Returns a player to their previous position.",
-		"SyntaxString": "<player name/id>"
+		"Description": "Devuelve a un jugador a su posición anterior.",
+		"SyntaxString": "<nombre/id del jugador>"
 	},
 	{
 		"Command": "ReturnPlayer",
 		"TranslatedCommand": "ReturnPlayer",
-		"Description": "Returns a player to their previous position.",
-		"SyntaxString": "<player name/id>"
+		"Description": "Devuelve a un jugador a su posición anterior.",
+		"SyntaxString": "<nombre/id del jugador>"
 	},
 	{
 		"Command": "GotoPos",
 		"TranslatedCommand": "GotoPos",
-		"Description": "Teleports you to specific coordinates with optional interior and dimension.",
+		"Description": "Te teletransporta a coordenadas concretas con interior y dimensión opcionales.",
 		"SyntaxString": "<x> <y> <z> [int] [vw]"
 	},
 	{
 		"Command": "GotoVeh",
 		"TranslatedCommand": "GotoVeh",
-		"Description": "Teleports you to a vehicle by ID.",
-		"SyntaxString": "<Vehicle id>"
+		"Description": "Te teletransporta a un vehículo por ID.",
+		"SyntaxString": "<id del vehículo>"
 	},
 	{
 		"Command": "GotoVehicle",
 		"TranslatedCommand": "GotoVehicle",
-		"Description": "Teleports you to a vehicle by ID.",
-		"SyntaxString": "<Vehicle id>"
+		"Description": "Te teletransporta a un vehículo por ID.",
+		"SyntaxString": "<id del vehículo>"
 	},
 	{
 		"Command": "GotoPayPhone",
 		"TranslatedCommand": "GotoPayPhone",
-		"Description": "Teleports you to a payphone by ID or phone number.",
-		"SyntaxString": "<business id/number>"
+		"Description": "Te teletransporta a un teléfono público por ID o número de teléfono.",
+		"SyntaxString": "<id/número del negocio>"
 	},
 	{
 		"Command": "VehVW",
 		"TranslatedCommand": "VehVW",
-		"Description": "Sets a vehicle's virtual world",
-		"SyntaxString": "<Vehicle id> <virtual world id>"
+		"Description": "Establece el mundo virtual de un vehículo",
+		"SyntaxString": "<id del vehículo> <id del mundo virtual>"
 	},
 	{
 		"Command": "VehDimension",
 		"TranslatedCommand": "VehDimension",
-		"Description": "Sets a vehicle's virtual world",
-		"SyntaxString": "<Vehicle id> <virtual world id>"
+		"Description": "Establece el mundo virtual de un vehículo",
+		"SyntaxString": "<id del vehículo> <id del mundo virtual>"
 	},
 	{
 		"Command": "VehInt",
 		"TranslatedCommand": "VehInt",
-		"Description": "Sets a vehicle's interior ID",
-		"SyntaxString": "<Vehicle id> <interior id>"
+		"Description": "Establece el ID de interior de un vehículo",
+		"SyntaxString": "<id del vehículo> <id del interior>"
 	},
 	{
 		"Command": "VehInterior",
 		"TranslatedCommand": "VehInterior",
-		"Description": "Sets a vehicle's interior ID",
-		"SyntaxString": "<Vehicle id> <interior id>"
+		"Description": "Establece el ID de interior de un vehículo",
+		"SyntaxString": "<id del vehículo> <id del interior>"
 	},
 	{
 		"Command": "GotoBiz",
 		"TranslatedCommand": "GotoBiz",
-		"Description": "Teleports you to a business by ID or name.",
-		"SyntaxString": "<business id/name>"
+		"Description": "Te teletransporta a un negocio por ID o nombre.",
+		"SyntaxString": "<id/nombre del negocio>"
 	},
 	{
 		"Command": "GotoBusiness",
 		"TranslatedCommand": "GotoBusiness",
-		"Description": "Teleports you to a business by ID or name.",
-		"SyntaxString": "<business id/name>"
+		"Description": "Te teletransporta a un negocio por ID o nombre.",
+		"SyntaxString": "<id/nombre del negocio>"
 	},
 	{
 		"Command": "GotoHouse",
 		"TranslatedCommand": "GotoHouse",
-		"Description": "Teleports you to a house by ID or description.",
-		"SyntaxString": "<house id/name>"
+		"Description": "Te teletransporta a una casa por ID o descripción.",
+		"SyntaxString": "<id/nombre de la casa>"
 	},
 	{
 		"Command": "GotoJob",
 		"TranslatedCommand": "GotoJob",
-		"Description": "Teleports you to a job location by name and location ID.",
-		"SyntaxString": "<job id/name> <location id>"
+		"Description": "Te teletransporta a una ubicación de trabajo por nombre e ID de ubicación.",
+		"SyntaxString": "<id/nombre del trabajo> <id de la ubicación>"
 	},
 	{
 		"Command": "GotoLoc",
 		"TranslatedCommand": "GotoLoc",
-		"Description": "Teleports you to a game location by name.",
-		"SyntaxString": "<location name>"
+		"Description": "Te teletransporta a una ubicación del juego por nombre.",
+		"SyntaxString": "<nombre de la ubicación>"
 	},
 	{
 		"Command": "GotoSpawn",
 		"TranslatedCommand": "GotoSpawn",
-		"Description": "Teleports you to the new player spawn location",
+		"Description": "Te teletransporta a la ubicación de aparición de jugadores nuevos",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Front",
 		"TranslatedCommand": "Front",
-		"Description": "Teleports you forward a certain distance in meters.",
-		"SyntaxString": "[distance in meters]"
+		"Description": "Te teletransporta hacia delante cierta distancia en metros.",
+		"SyntaxString": "[distancia en metros]"
 	},
 	{
 		"Command": "Back",
 		"TranslatedCommand": "Back",
-		"Description": "Teleports you backward a certain distance in meters.",
-		"SyntaxString": "[distance in meters]"
+		"Description": "Te teletransporta hacia atrás cierta distancia en metros.",
+		"SyntaxString": "[distancia en metros]"
 	},
 	{
 		"Command": "Left",
 		"TranslatedCommand": "Left",
-		"Description": "Teleports you to the left a certain distance in meters.",
-		"SyntaxString": "[distance in meters]"
+		"Description": "Te teletransporta hacia la izquierda cierta distancia en metros.",
+		"SyntaxString": "[distancia en metros]"
 	},
 	{
 		"Command": "Right",
 		"TranslatedCommand": "Right",
-		"Description": "Teleports you to the right a certain distance in meters.",
-		"SyntaxString": "[distance in meters]"
+		"Description": "Te teletransporta hacia la derecha cierta distancia en metros.",
+		"SyntaxString": "[distancia en metros]"
 	},
 	{
 		"Command": "Up",
 		"TranslatedCommand": "Up",
-		"Description": "Teleports you upward a certain distance in meters.",
-		"SyntaxString": "[distance in meters]"
+		"Description": "Te teletransporta hacia arriba cierta distancia en metros.",
+		"SyntaxString": "[distancia en metros]"
 	},
 	{
 		"Command": "Down",
 		"TranslatedCommand": "Down",
-		"Description": "Teleports you downward a certain distance in meters.",
-		"SyntaxString": "[distance in meters]"
+		"Description": "Te teletransporta hacia abajo cierta distancia en metros.",
+		"SyntaxString": "[distancia en metros]"
 	},
 	{
 		"Command": "Int",
 		"TranslatedCommand": "Int",
-		"Description": "Gets or sets a player's game interior.",
-		"SyntaxString": "<player name/id> [interior id]"
+		"Description": "Consulta o establece el interior del juego de un jugador.",
+		"SyntaxString": "<nombre/id del jugador> [id del interior]"
 	},
 	{
 		"Command": "VW",
 		"TranslatedCommand": "VW",
-		"Description": "Gets or sets a player's virtual world/dimension.",
-		"SyntaxString": "<player name/id> [virtual world id]"
+		"Description": "Consulta o establece el mundo virtual/dimensión de un jugador.",
+		"SyntaxString": "<nombre/id del jugador> [id del mundo virtual]"
 	},
 	{
 		"Command": "AddPlrStaffFlag",
 		"TranslatedCommand": "AddPlrStaffFlag",
-		"Description": "Gives a player a staff flag by name (this server only).",
-		"SyntaxString": "<player name/id> <flag name>"
+		"Description": "Da a un jugador un flag de staff por nombre (solo en este servidor).",
+		"SyntaxString": "<nombre/id del jugador> <nombre del flag>"
 	},
 	{
 		"Command": "AddPlayerStaffFlag",
 		"TranslatedCommand": "AddPlayerStaffFlag",
-		"Description": "Gives a player a staff flag by name (this server only).",
-		"SyntaxString": "<player name/id> <flag name>"
+		"Description": "Da a un jugador un flag de staff por nombre (solo en este servidor).",
+		"SyntaxString": "<nombre/id del jugador> <nombre del flag>"
 	},
 	{
 		"Command": "AddStaffFlag",
 		"TranslatedCommand": "AddStaffFlag",
-		"Description": "Gives a player a staff flag by name (this server only).",
-		"SyntaxString": "<player name/id> <flag name>"
+		"Description": "Da a un jugador un flag de staff por nombre (solo en este servidor).",
+		"SyntaxString": "<nombre/id del jugador> <nombre del flag>"
 	},
 	{
 		"Command": "DelPlrStaffFlag",
 		"TranslatedCommand": "DelPlrStaffFlag",
-		"Description": "Takes a player's staff flag by name (this server only).",
-		"SyntaxString": "<player name/id> <flag name>"
+		"Description": "Quita a un jugador un flag de staff por nombre (solo en este servidor).",
+		"SyntaxString": "<nombre/id del jugador> <nombre del flag>"
 	},
 	{
 		"Command": "DelStaffFlag",
 		"TranslatedCommand": "DelStaffFlag",
-		"Description": "Takes a player's staff flag by name (this server only).",
-		"SyntaxString": "<player name/id> <flag name>"
+		"Description": "Quita a un jugador un flag de staff por nombre (solo en este servidor).",
+		"SyntaxString": "<nombre/id del jugador> <nombre del flag>"
 	},
 	{
 		"Command": "GetPlrStaffFlags",
 		"TranslatedCommand": "GetPlrStaffFlags",
-		"Description": "Shows a list of all staff flags a player has (this server only).",
-		"SyntaxString": "<player name/id>"
+		"Description": "Muestra la lista de todos los flags de staff de un jugador (solo en este servidor).",
+		"SyntaxString": "<nombre/id del jugador>"
 	},
 	{
 		"Command": "DelPlrStaffFlags",
 		"TranslatedCommand": "DelPlrStaffFlags",
-		"Description": "Removes all staff flags for a player (this server only).",
-		"SyntaxString": "<player name/id>"
+		"Description": "Quita todos los flags de staff de un jugador (solo en este servidor).",
+		"SyntaxString": "<nombre/id del jugador>"
 	},
 	{
 		"Command": "DelStaffFlags",
 		"TranslatedCommand": "DelStaffFlags",
-		"Description": "Removes all staff flags for a player (this server only).",
-		"SyntaxString": "<player name/id>"
+		"Description": "Quita todos los flags de staff de un jugador (solo en este servidor).",
+		"SyntaxString": "<nombre/id del jugador>"
 	},
 	{
 		"Command": "AllStaffFlags",
 		"TranslatedCommand": "AllStaffFlags",
-		"Description": "Shows a list of all valid staff flag names.",
+		"Description": "Muestra la lista de todos los nombres de flags de staff válidos.",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "StaffFlags",
 		"TranslatedCommand": "StaffFlags",
-		"Description": "Shows a list of all valid staff flag names.",
+		"Description": "Muestra la lista de todos los nombres de flags de staff válidos.",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "PlrStaffTitle",
 		"TranslatedCommand": "PlrStaffTitle",
-		"Description": "Sets a player's staff title.",
-		"SyntaxString": "<player name/id> <new title>"
+		"Description": "Establece el título de staff de un jugador.",
+		"SyntaxString": "<nombre/id del jugador> <nuevo título>"
 	},
 	{
 		"Command": "PlayerStaffTitle",
 		"TranslatedCommand": "PlayerStaffTitle",
-		"Description": "Sets a player's staff title.",
-		"SyntaxString": "<player name/id> <new title>"
+		"Description": "Establece el título de staff de un jugador.",
+		"SyntaxString": "<nombre/id del jugador> <nuevo título>"
 	},
 	{
 		"Command": "StaffTitle",
 		"TranslatedCommand": "StaffTitle",
-		"Description": "Sets a player's staff title.",
-		"SyntaxString": "<player name/id> <new title>"
+		"Description": "Establece el título de staff de un jugador.",
+		"SyntaxString": "<nombre/id del jugador> <nuevo título>"
 	},
 	{
 		"Command": "GiveMoney",
 		"TranslatedCommand": "GiveMoney",
-		"SyntaxString": "<player name/id> <amount>"
+		"SyntaxString": "<nombre/id del jugador> <cantidad>"
 	},
 	{
 		"Command": "NonRPName",
 		"TranslatedCommand": "NonRPName",
-		"Description": "Forces a player to change their current character's name.",
-		"SyntaxString": "<player name/id>"
+		"Description": "Obliga a un jugador a cambiar el nombre de su personaje actual.",
+		"SyntaxString": "<nombre/id del jugador>"
 	},
 	{
 		"Command": "SetName",
 		"TranslatedCommand": "SetName",
-		"Description": "Changes a character's name directly.",
-		"SyntaxString": "<player name/id> <first name> <last name>"
+		"Description": "Cambia directamente el nombre de un personaje.",
+		"SyntaxString": "<nombre/id del jugador> <nombre> <apellido>"
 	},
 	{
 		"Command": "SetSkin",
 		"TranslatedCommand": "SetSkin",
-		"Description": "Changes a character's skin.",
-		"SyntaxString": "<player name/id> <skin id/name>"
+		"Description": "Cambia la skin de un personaje.",
+		"SyntaxString": "<nombre/id del jugador> <id/nombre de skin>"
 	},
 	{
 		"Command": "SetAccent",
 		"TranslatedCommand": "SetAccent",
-		"Description": "Changes a character's accent.",
-		"SyntaxString": "<player name/id> <accent name>"
+		"Description": "Cambia el acento de un personaje.",
+		"SyntaxString": "<nombre/id del jugador> <nombre del acento>"
 	},
 	{
 		"Command": "SetFightStyle",
 		"TranslatedCommand": "SetFightStyle",
-		"Description": "Changes a character's fight style.",
-		"SyntaxString": "<player name/id> <fight style name>"
+		"Description": "Cambia el estilo de pelea de un personaje.",
+		"SyntaxString": "<nombre/id del jugador> <nombre del estilo de pelea>"
 	},
 	{
 		"Command": "SetStars",
 		"TranslatedCommand": "SetStars",
-		"Description": "Forces a player to have a wanted level",
-		"SyntaxString": "<player name/id> <wanted level>"
+		"Description": "Obliga a un jugador a tener un nivel de búsqueda",
+		"SyntaxString": "<nombre/id del jugador> <nivel de búsqueda>"
 	},
 	{
 		"Command": "PlrInfo",
 		"TranslatedCommand": "PlrInfo",
-		"Description": "Shows basic info about the specified player",
-		"SyntaxString": "<player name/id>"
+		"Description": "Muestra información básica del jugador indicado",
+		"SyntaxString": "<nombre/id del jugador>"
 	},
 	{
 		"Command": "PlayerInfo",
 		"TranslatedCommand": "PlayerInfo",
-		"Description": "Shows basic info about the specified player",
-		"SyntaxString": "<player name/id>"
+		"Description": "Muestra información básica del jugador indicado",
+		"SyntaxString": "<nombre/id del jugador>"
 	},
 	{
 		"Command": "GetPlrHouses",
 		"TranslatedCommand": "GetPlrHouses",
-		"Description": "Shows a list of all houses owned by the player",
-		"SyntaxString": "<player name/id>"
+		"Description": "Muestra la lista de todas las casas que posee el jugador",
+		"SyntaxString": "<nombre/id del jugador>"
 	},
 	{
 		"Command": "GetPlrBizs",
 		"TranslatedCommand": "GetPlrBizs",
-		"Description": "Shows a list of all businesses owned by the player",
-		"SyntaxString": "<player name/id>"
+		"Description": "Muestra la lista de todos los negocios que posee el jugador",
+		"SyntaxString": "<nombre/id del jugador>"
 	},
 	{
 		"Command": "GetPlrBusinesses",
 		"TranslatedCommand": "GetPlrBusinesses",
-		"Description": "Shows a list of all businesses owned by the player",
-		"SyntaxString": "<player name/id>"
+		"Description": "Muestra la lista de todos los negocios que posee el jugador",
+		"SyntaxString": "<nombre/id del jugador>"
 	},
 	{
 		"Command": "GetPlrVehs",
 		"TranslatedCommand": "GetPlrVehs",
-		"Description": "Shows a list of all vehicles owned by the player",
-		"SyntaxString": "<player name/id>"
+		"Description": "Muestra la lista de todos los vehículos que posee el jugador",
+		"SyntaxString": "<nombre/id del jugador>"
 	},
 	{
 		"Command": "GetPlrVehicles",
 		"TranslatedCommand": "GetPlrVehicles",
-		"Description": "Shows a list of all vehicles owned by the player",
-		"SyntaxString": "<player name/id>"
+		"Description": "Muestra la lista de todos los vehículos que posee el jugador",
+		"SyntaxString": "<nombre/id del jugador>"
 	},
 	{
 		"Command": "GetPlayerHouses",
 		"TranslatedCommand": "GetPlayerHouses",
-		"Description": "Shows a list of all houses owned by the player",
-		"SyntaxString": "<player name/id>"
+		"Description": "Muestra la lista de todas las casas que posee el jugador",
+		"SyntaxString": "<nombre/id del jugador>"
 	},
 	{
 		"Command": "GetPlayerBizs",
 		"TranslatedCommand": "GetPlayerBizs",
-		"Description": "Shows a list of all businesses owned by the player",
-		"SyntaxString": "<player name/id>"
+		"Description": "Muestra la lista de todos los negocios que posee el jugador",
+		"SyntaxString": "<nombre/id del jugador>"
 	},
 	{
 		"Command": "GetPlayerBusinesses",
 		"TranslatedCommand": "GetPlayerBusinesses",
-		"Description": "Shows a list of all businesses owned by the player",
-		"SyntaxString": "<player name/id>"
+		"Description": "Muestra la lista de todos los negocios que posee el jugador",
+		"SyntaxString": "<nombre/id del jugador>"
 	},
 	{
 		"Command": "GetPlayerVehs",
 		"TranslatedCommand": "GetPlayerVehs",
-		"Description": "Shows a list of all vehicles owned by the player",
-		"SyntaxString": "<player name/id>"
+		"Description": "Muestra la lista de todos los vehículos que posee el jugador",
+		"SyntaxString": "<nombre/id del jugador>"
 	},
 	{
 		"Command": "GetPlayerVehicles",
 		"TranslatedCommand": "GetPlayerVehicles",
-		"Description": "Shows a list of all vehicles owned by the player",
-		"SyntaxString": "<player name/id>"
+		"Description": "Muestra la lista de todos los vehículos que posee el jugador",
+		"SyntaxString": "<nombre/id del jugador>"
 	},
 	{
 		"Command": "GeoIP",
 		"TranslatedCommand": "GeoIP",
-		"Description": "Retrieves GeoIP information on a player (country & city)",
-		"SyntaxString": "<player name/id>"
+		"Description": "Obtiene la información GeoIP de un jugador (país y ciudad)",
+		"SyntaxString": "<nombre/id del jugador>"
 	},
 	{
 		"Command": "IP",
 		"TranslatedCommand": "IP",
-		"Description": "Retrieves IP information on a player",
-		"SyntaxString": "<player name/id>"
+		"Description": "Obtiene la información de IP de un jugador",
+		"SyntaxString": "<nombre/id del jugador>"
 	},
 	{
 		"Command": "GetGeoIP",
 		"TranslatedCommand": "GetGeoIP",
-		"Description": "Retrieves GeoIP information on a player (country & city)",
-		"SyntaxString": "<player name/id>"
+		"Description": "Obtiene la información GeoIP de un jugador (país y ciudad)",
+		"SyntaxString": "<nombre/id del jugador>"
 	},
 	{
 		"Command": "GetIP",
 		"TranslatedCommand": "GetIP",
-		"Description": "Retrieves IP information on a player",
-		"SyntaxString": "<player name/id>"
+		"Description": "Obtiene la información de IP de un jugador",
+		"SyntaxString": "<nombre/id del jugador>"
 	},
 	{
 		"Command": "PlrSync",
 		"TranslatedCommand": "PlrSync",
-		"Description": "Sets whether elements spawned by a player are synced (traffic, peds, etc)",
-		"SyntaxString": "<player name/id>"
+		"Description": "Establece si los elementos generados por un jugador se sincronizan (tráfico, peatones, etc.)",
+		"SyntaxString": "<nombre/id del jugador>"
 	},
 	{
 		"Command": "Health",
 		"TranslatedCommand": "Health",
-		"Description": "Sets a player's health",
-		"SyntaxString": "<player name/id> <health"
+		"Description": "Establece la salud de un jugador",
+		"SyntaxString": "<nombre/id del jugador> <salud>"
 	},
 	{
 		"Command": "Armour",
 		"TranslatedCommand": "Armour",
-		"Description": "Sets a player's armour",
-		"SyntaxString": "<player name/id> <armour>"
+		"Description": "Establece el blindaje de un jugador",
+		"SyntaxString": "<nombre/id del jugador> <blindaje>"
 	},
 	{
 		"Command": "SetHealth",
 		"TranslatedCommand": "SetHealth",
-		"Description": "Sets a player's health",
-		"SyntaxString": "<player name/id> <health"
+		"Description": "Establece la salud de un jugador",
+		"SyntaxString": "<nombre/id del jugador> <salud>"
 	},
 	{
 		"Command": "SetArmour",
 		"TranslatedCommand": "SetArmour",
-		"Description": "Sets a player's armour",
-		"SyntaxString": "<player name/id> <armour>"
+		"Description": "Establece el blindaje de un jugador",
+		"SyntaxString": "<nombre/id del jugador> <blindaje>"
 	},
 	{
 		"Command": "InfiniteRun",
 		"TranslatedCommand": "InfiniteRun",
-		"Description": "Toggles a player's infinite sprint",
-		"SyntaxString": "<player name/id> <state>"
+		"Description": "Activa o desactiva el sprint infinito de un jugador",
+		"SyntaxString": "<nombre/id del jugador> <estado>"
 	},
 	{
 		"Command": "AtBiz",
 		"TranslatedCommand": "AtBiz",
-		"Description": "Gets which business a player is at/in",
-		"SyntaxString": "<player name/id>"
+		"Description": "Muestra en qué negocio está un jugador",
+		"SyntaxString": "<nombre/id del jugador>"
 	},
 	{
 		"Command": "AtBusiness",
 		"TranslatedCommand": "AtBusiness",
-		"Description": "Gets which business a player is at/in",
-		"SyntaxString": "<player name/id>"
+		"Description": "Muestra en qué negocio está un jugador",
+		"SyntaxString": "<nombre/id del jugador>"
 	},
 	{
 		"Command": "AtHouse",
 		"TranslatedCommand": "AtHouse",
-		"Description": "Gets which house a player is at/in",
-		"SyntaxString": "<player name/id>"
+		"Description": "Muestra en qué casa está un jugador",
+		"SyntaxString": "<nombre/id del jugador>"
 	},
 	{
 		"Command": "Biz",
 		"TranslatedCommand": "Biz",
-		"Description": "Gets which business a player is at/in",
-		"SyntaxString": "<player name/id>"
+		"Description": "Muestra en qué negocio está un jugador",
+		"SyntaxString": "<nombre/id del jugador>"
 	},
 	{
 		"Command": "Business",
 		"TranslatedCommand": "Business",
-		"Description": "Gets which business a player is at/in",
-		"SyntaxString": "<player name/id>"
+		"Description": "Muestra en qué negocio está un jugador",
+		"SyntaxString": "<nombre/id del jugador>"
 	},
 	{
 		"Command": "House",
 		"TranslatedCommand": "House",
-		"Description": "Gets which house a player is at/in",
-		"SyntaxString": "<player name/id>"
+		"Description": "Muestra en qué casa está un jugador",
+		"SyntaxString": "<nombre/id del jugador>"
 	},
 	{
 		"Command": "ForceResetPass",
 		"TranslatedCommand": "ForceResetPass",
-		"SyntaxString": "<player name/id>"
+		"SyntaxString": "<nombre/id del jugador>"
 	},
 	{
 		"Command": "ChatType",
 		"TranslatedCommand": "ChatType",
-		"Description": "Sets the normal chat type for the server",
-		"SyntaxString": "<chat type name>"
+		"Description": "Establece el tipo de chat normal del servidor",
+		"SyntaxString": "<nombre del tipo de chat>"
 	},
 	{
 		"Command": "VehEngineAll",
 		"TranslatedCommand": "VehEngineAll",
-		"Description": "Sets the normal chat type for the server",
-		"SyntaxString": "<state 0/1/2>"
+		"Description": "Fuerza todos los motores de vehículos a encendido o apagado (0 = sin forzar, 1 = apagado, 2 = encendido)",
+		"SyntaxString": "<estado 0/1/2>"
 	},
 	{
 		"Command": "GodMode",
 		"TranslatedCommand": "GodMode",
-		"Description": "Toggles god-mode on/off for a player",
-		"SyntaxString": "<player id/name>"
+		"Description": "Activa o desactiva el modo dios de un jugador",
+		"SyntaxString": "<id/nombre del jugador>"
 	},
 	{
 		"Command": "GetNPC",
 		"TranslatedCommand": "GetNPC",
-		"Description": "Moves an NPC to your position",
-		"SyntaxString": "<npc name/id>"
+		"Description": "Mueve un NPC a tu posición",
+		"SyntaxString": "<nombre/id del NPC>"
 	},
 	{
 		"Command": "PlrAlias",
 		"TranslatedCommand": "PlrAlias",
-		"Description": "Sets an account as an alias of a player",
-		"SyntaxString": "<player name/id> <account name>"
+		"Description": "Establece una cuenta como alias de un jugador",
+		"SyntaxString": "<nombre/id del jugador> <nombre de la cuenta>"
 	},
 	{
 		"Command": "AcctAlias",
 		"TranslatedCommand": "AcctAlias",
-		"Description": "Sets an account as an alias of another account",
-		"SyntaxString": "<account name> <alias>"
+		"Description": "Establece una cuenta como alias de otra cuenta",
+		"SyntaxString": "<nombre de la cuenta> <alias>"
 	},
 	{
 		"Command": "ModFlags",
 		"TranslatedCommand": "ModFlags",
-		"Description": "Shows or sets the moderation flags for a player",
-		"SyntaxString": "<player name/id> <flag name>"
+		"Description": "Muestra o establece los flags de moderación de un jugador",
+		"SyntaxString": "<nombre/id del jugador> <nombre del flag>"
 	},
 	{
 		"Command": "ClearPlrChat",
 		"TranslatedCommand": "ClearPlrChat",
-		"Description": "Clears another player's chat (leave blank to clear all players chat)",
-		"SyntaxString": "[player name/id]"
+		"Description": "Borra el chat de otro jugador (déjalo en blanco para borrar el chat de todos los jugadores)",
+		"SyntaxString": "[nombre/id del jugador]"
 	},
 	{
 		"Command": "GlobalOOC",
 		"TranslatedCommand": "GlobalOOC",
-		"Description": "Turns global OOC chat on or off",
+		"Description": "Activa o desactiva el chat OOC global",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "SwitchChar",
 		"TranslatedCommand": "SwitchChar",
-		"Description": "Switches to another character",
+		"Description": "Cambia a otro personaje",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "NewChar",
 		"TranslatedCommand": "NewChar",
-		"Description": "Creates a new character",
-		"SyntaxString": "<first name> <last name>"
+		"Description": "Crea un nuevo personaje",
+		"SyntaxString": "<nombre> <apellido>"
 	},
 	{
 		"Command": "UseChar",
 		"TranslatedCommand": "UseChar",
-		"Description": "Uses a character",
-		"SyntaxString": "<character id>"
+		"Description": "Usa un personaje",
+		"SyntaxString": "<id del personaje>"
 	},
 	{
 		"Command": "CharDesc",
 		"TranslatedCommand": "CharDesc",
-		"Description": "Sets a character's description",
-		"SyntaxString": "<description>"
+		"Description": "Establece la descripción de un personaje",
+		"SyntaxString": "<descripción>"
 	},
 	{
 		"Command": "ViewChar",
 		"TranslatedCommand": "ViewChar",
-		"Description": "Views a character's description",
-		"SyntaxString": "<player name/id>"
+		"Description": "Muestra la descripción de un personaje",
+		"SyntaxString": "<nombre/id del jugador>"
 	},
 	{
 		"Command": "AddTask",
 		"TranslatedCommand": "AddTask",
-		"Description": "Creates a new task",
-		"SyntaxString": "<name>"
+		"Description": "Crea una nueva tarea",
+		"SyntaxString": "<nombre>"
 	},
 	{
 		"Command": "AddTaskStep",
 		"TranslatedCommand": "AddTaskStep",
-		"Description": "Creates a new task step",
-		"SyntaxString": "<name>"
+		"Description": "Crea un nuevo paso de tarea",
+		"SyntaxString": "<nombre>"
 	},
 	{
 		"Command": "DelTask",
 		"TranslatedCommand": "DelTask",
-		"Description": "Deletes a task",
+		"Description": "Elimina una tarea",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "DelTaskStep",
 		"TranslatedCommand": "DelTaskStep",
-		"Description": "Deletes a task step",
+		"Description": "Elimina un paso de tarea",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "TaskStepAttach",
 		"TranslatedCommand": "TaskStepAttach",
-		"Description": "Attaches a task step to another so they start at the same time",
-		"SyntaxString": "<task step name/id> <task step name/id>"
+		"Description": "Vincula un paso de tarea a otro para que empiecen a la vez",
+		"SyntaxString": "<nombre/id del paso de la tarea> <nombre/id del paso de la tarea>"
 	},
 	{
 		"Command": "TaskInfo",
 		"TranslatedCommand": "TaskInfo",
-		"Description": "Shows info about a task",
+		"Description": "Muestra información sobre una tarea",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "TaskStepPos",
 		"TranslatedCommand": "TaskStepPos",
-		"Description": "Sets the position of a task step",
+		"Description": "Establece la posición de un paso de tarea",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "TaskName",
 		"TranslatedCommand": "TaskName",
-		"Description": "Sets the name of a task",
-		"SyntaxString": "<name>"
+		"Description": "Establece el nombre de una tarea",
+		"SyntaxString": "<nombre>"
 	},
 	{
 		"Command": "TaskRespawnVeh",
 		"TranslatedCommand": "TaskRespawnVeh",
-		"Description": "Toggles whether a task vehicle respawns when destroyed",
+		"Description": "Activa o desactiva si el vehículo de una tarea reaparece al ser destruido",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "TaskPay",
 		"TranslatedCommand": "TaskPay",
-		"Description": "Sets the pay for a task",
-		"SyntaxString": "<amount>"
+		"Description": "Establece la paga de una tarea",
+		"SyntaxString": "<cantidad>"
 	},
 	{
 		"Command": "TaskStartMsg",
 		"TranslatedCommand": "TaskStartMsg",
-		"Description": "Sets the message shown when a task is started",
-		"SyntaxString": "<new message>"
+		"Description": "Establece el mensaje que se muestra al iniciar una tarea",
+		"SyntaxString": "<nuevo mensaje>"
 	},
 	{
 		"Command": "TaskFinishMsg",
 		"TranslatedCommand": "TaskFinishMsg",
-		"Description": "Sets the message shown when a task is finished",
-		"SyntaxString": "<new message>"
+		"Description": "Establece el mensaje que se muestra al terminar una tarea",
+		"SyntaxString": "<nuevo mensaje>"
 	},
 	{
 		"Command": "TaskArriveMsg",
 		"TranslatedCommand": "TaskArriveMsg",
-		"Description": "Sets the message shown when a task step is arrived at",
-		"SyntaxString": "<new message>"
+		"Description": "Establece el mensaje que se muestra al llegar a un paso de tarea",
+		"SyntaxString": "<nuevo mensaje>"
 	},
 	{
 		"Command": "TaskNextMsg",
 		"TranslatedCommand": "TaskNextMsg",
-		"Description": "Sets the message shown when a task step is next",
-		"SyntaxString": "<new message>"
+		"Description": "Establece el mensaje que se muestra cuando un paso de tarea es el siguiente",
+		"SyntaxString": "<nuevo mensaje>"
 	},
 	{
 		"Command": "TaskStepStartMsg",
 		"TranslatedCommand": "TaskStepStartMsg",
-		"Description": "Sets the message shown when a task step is started",
-		"SyntaxString": "<new message>"
+		"Description": "Establece el mensaje que se muestra al iniciar un paso de tarea",
+		"SyntaxString": "<nuevo mensaje>"
 	},
 	{
 		"Command": "TaskStepFinishMsg",
 		"TranslatedCommand": "TaskStepFinishMsg",
-		"Description": "Sets the message shown when a task step is finished",
-		"SyntaxString": "<new message>"
+		"Description": "Establece el mensaje que se muestra al terminar un paso de tarea",
+		"SyntaxString": "<nuevo mensaje>"
 	},
 	{
 		"Command": "TaskEnabled",
 		"TranslatedCommand": "TaskEnabled",
-		"Description": "Toggles whether a task is enabled or not",
+		"Description": "Activa o desactiva una tarea",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "TaskVehColours",
 		"TranslatedCommand": "TaskVehColours",
-		"Description": "Sets the vehicle colours for a task",
-		"SyntaxString": "<colour 1> <colour 2>"
+		"Description": "Establece los colores del vehículo de una tarea",
+		"SyntaxString": "<color 1> <color 2>"
 	},
 	{
 		"Command": "TaskDelays",
 		"TranslatedCommand": "TaskDelays",
-		"Description": "Sets the delay for all task steps",
-		"SyntaxString": "<time in milliseconds>"
+		"Description": "Establece el retraso de todos los pasos de una tarea",
+		"SyntaxString": "<tiempo en milisegundos>"
 	},
 	{
 		"Command": "TaskStepDelay",
 		"TranslatedCommand": "TaskStepDelay",
-		"Description": "Sets the delay for a task step",
-		"SyntaxString": "<time in milliseconds>"
+		"Description": "Establece el retraso de un paso de tarea",
+		"SyntaxString": "<tiempo en milisegundos>"
 	},
 	{
 		"Command": "TaskStepType",
 		"TranslatedCommand": "TaskStepType",
-		"Description": "Sets the type of a task step",
-		"SyntaxString": "<type name>"
+		"Description": "Establece el tipo de un paso de tarea",
+		"SyntaxString": "<nombre del tipo>"
 	},
 	{
 		"Command": "TaskJob",
 		"TranslatedCommand": "TaskJob",
-		"Description": "Sets a task to be owned by a job",
-		"SyntaxString": "<task name/id> <job name/id>"
+		"Description": "Asigna la propiedad de una tarea a un trabajo",
+		"SyntaxString": "<nombre/id de la tarea> <nombre/id del trabajo>"
 	},
 	{
 		"Command": "AddVeh",
 		"TranslatedCommand": "AddVeh",
-		"Description": "Creates a permanent vehicle (saves to database)",
-		"SyntaxString": "<model id/name>"
+		"Description": "Crea un vehículo permanente (se guarda en la base de datos)",
+		"SyntaxString": "<id/nombre del modelo>"
 	},
 	{
 		"Command": "TempVeh",
 		"TranslatedCommand": "TempVeh",
-		"Description": "Creates a temporary vehicle (does not save to database)",
-		"SyntaxString": "<model id/name>"
+		"Description": "Crea un vehículo temporal (no se guarda en la base de datos)",
+		"SyntaxString": "<id/nombre del modelo>"
 	},
 	{
 		"Command": "DelVeh",
 		"TranslatedCommand": "DelVeh",
-		"Description": "Deletes a vehicle",
+		"Description": "Elimina un vehículo",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "NearVeh",
 		"TranslatedCommand": "NearVeh",
-		"Description": "Shows a list of all vehicles within a distance",
+		"Description": "Muestra la lista de todos los vehículos dentro de una distancia",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "OldVeh",
 		"TranslatedCommand": "OldVeh",
-		"Description": "Shows information for the last vehicle you were in",
+		"Description": "Muestra información del último vehículo en el que estuviste",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "LastVeh",
 		"TranslatedCommand": "LastVeh",
-		"Description": "Shows information for last vehicle you were in",
+		"Description": "Muestra información del último vehículo en el que estuviste",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "OldCar",
 		"TranslatedCommand": "OldCar",
-		"Description": "Shows information for the last vehicle you were in",
+		"Description": "Muestra información del último vehículo en el que estuviste",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "LastCar",
 		"TranslatedCommand": "LastCar",
-		"Description": "Shows information for last vehicle you were in",
+		"Description": "Muestra información del último vehículo en el que estuviste",
 		"SyntaxString": ""
 	},
 	{
@@ -4184,217 +4208,217 @@
 	{
 		"Command": "VehRoofLight",
 		"TranslatedCommand": "VehRoofLight",
-		"Description": "Toggle the interior light of a vehicle",
+		"Description": "Enciende o apaga la luz interior de un vehículo",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehHazards",
 		"TranslatedCommand": "estacionarias",
-		"Description": "Toggle the hazard lights of a vehicle",
+		"Description": "Enciende o apaga las luces de emergencia de un vehículo",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehHazardLight",
 		"TranslatedCommand": "VehHazardLight",
-		"Description": "Toggle the hazard lights of a vehicle",
+		"Description": "Enciende o apaga las luces de emergencia de un vehículo",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehHazardLights",
 		"TranslatedCommand": "VehHazardLights",
-		"Description": "Toggle the hazard lights of a vehicle",
+		"Description": "Enciende o apaga las luces de emergencia de un vehículo",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehOwner",
 		"TranslatedCommand": "VehOwner",
-		"Description": "Sets a vehicle to be owned by a player",
-		"SyntaxString": "<player id/name>"
+		"Description": "Asigna la propiedad de un vehículo a un jugador",
+		"SyntaxString": "<id/nombre del jugador>"
 	},
 	{
 		"Command": "VehPublic",
 		"TranslatedCommand": "VehPublic",
-		"Description": "Sets a vehicle to be public",
+		"Description": "Hace público un vehículo",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehClan",
 		"TranslatedCommand": "VehClan",
-		"Description": "Sets a vehicle to be owned by a clan",
-		"SyntaxString": "<clan id/name>"
+		"Description": "Asigna la propiedad de un vehículo a un clan",
+		"SyntaxString": "<id/nombre del clan>"
 	},
 	{
 		"Command": "VehBiz",
 		"TranslatedCommand": "VehBiz",
-		"Description": "Sets a vehicle to be owned by a business",
+		"Description": "Asigna la propiedad de un vehículo a un negocio",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehJob",
 		"TranslatedCommand": "VehJob",
-		"Description": "Sets a vehicle to be owned by a job",
-		"SyntaxString": "[job id/name]"
+		"Description": "Asigna la propiedad de un vehículo a un trabajo",
+		"SyntaxString": "[id/nombre del trabajo]"
 	},
 	{
 		"Command": "VehDelOwner",
 		"TranslatedCommand": "VehDelOwner",
-		"Description": "Removes the owner of a vehicle",
+		"Description": "Quita el dueño de un vehículo",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehRank",
 		"TranslatedCommand": "VehRank",
-		"Description": "Sets the minimum job/clan rank required to use a vehicle",
-		"SyntaxString": "<rank id/name>"
+		"Description": "Establece el rango mínimo de trabajo/clan necesario para usar un vehículo",
+		"SyntaxString": "<id/nombre del rango>"
 	},
 	{
 		"Command": "VehicleRank",
 		"TranslatedCommand": "VehicleRank",
-		"Description": "Sets the minimum job/clan rank required to use a vehicle",
-		"SyntaxString": "<rank id/name>"
+		"Description": "Establece el rango mínimo de trabajo/clan necesario para usar un vehículo",
+		"SyntaxString": "<id/nombre del rango>"
 	},
 	{
 		"Command": "VehInfo",
 		"TranslatedCommand": "VehInfo",
-		"Description": "Shows information about a vehicle",
+		"Description": "Muestra información sobre un vehículo",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehicleInfo",
 		"TranslatedCommand": "VehicleInfo",
-		"Description": "Shows information about a vehicle",
+		"Description": "Muestra información sobre un vehículo",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehPark",
 		"TranslatedCommand": "VehPark",
-		"Description": "Sets whether a vehicle will spawn at its current location or wherever a player leaves it",
+		"Description": "Establece si un vehículo aparece en su ubicación actual o donde lo deje un jugador",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ParkVeh",
 		"TranslatedCommand": "ParkVeh",
-		"Description": "Sets whether a vehicle will spawn at its current location or wherever a player leaves it",
+		"Description": "Establece si un vehículo aparece en su ubicación actual o donde lo deje un jugador",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehiclePark",
 		"TranslatedCommand": "VehiclePark",
-		"Description": "Sets whether a vehicle will spawn at its current location or wherever a player leaves it",
+		"Description": "Establece si un vehículo aparece en su ubicación actual o donde lo deje un jugador",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ParkVehicle",
 		"TranslatedCommand": "ParkVehicle",
-		"Description": "Sets whether a vehicle will spawn at its current location or wherever a player leaves it",
+		"Description": "Establece si un vehículo aparece en su ubicación actual o donde lo deje un jugador",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehRespawnAll",
 		"TranslatedCommand": "VehRespawnAll",
-		"Description": "Respawns all vehicles (also respawns all traffic vehicles)",
+		"Description": "Reaparece todos los vehículos (también los vehículos de tráfico)",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehRespawnEmpty",
 		"TranslatedCommand": "VehRespawnEmpty",
-		"Description": "Respawns all empty/unoccupied vehicles",
+		"Description": "Reaparece todos los vehículos vacíos/desocupados",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehRespawnJob",
 		"TranslatedCommand": "VehRespawnJob",
-		"Description": "Respawns all job vehicles",
+		"Description": "Reaparece todos los vehículos de trabajo",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehRespawnPlr",
 		"TranslatedCommand": "VehRespawnPlr",
-		"Description": "Respawns all player-owned vehicles",
+		"Description": "Reaparece todos los vehículos de jugadores",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehRespawnClan",
 		"TranslatedCommand": "VehRespawnClan",
-		"Description": "Respawns all clan-owned vehicles",
+		"Description": "Reaparece todos los vehículos de clanes",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehRespawnPublic",
 		"TranslatedCommand": "VehRespawnPublic",
-		"Description": "Respawns all public vehicles",
+		"Description": "Reaparece todos los vehículos públicos",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehRespawnBiz",
 		"TranslatedCommand": "VehRespawnBiz",
-		"Description": "Respawns all business-owned vehicles",
+		"Description": "Reaparece todos los vehículos de negocios",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehRespawn",
 		"TranslatedCommand": "VehRespawn",
-		"Description": "Respawns your current vehicle",
+		"Description": "Reaparece tu vehículo actual",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehReloadAll",
 		"TranslatedCommand": "VehReloadAll",
-		"Description": "Deletes and reloads all vehicles from database",
+		"Description": "Elimina y recarga todos los vehículos desde la base de datos",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "CarRespawnAll",
 		"TranslatedCommand": "CarRespawnAll",
-		"Description": "Respawns all vehicles (also respawns all traffic vehicles)",
+		"Description": "Reaparece todos los vehículos (también los vehículos de tráfico)",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "CarRespawnEmpty",
 		"TranslatedCommand": "CarRespawnEmpty",
-		"Description": "Respawns all empty/unoccupied vehicles",
+		"Description": "Reaparece todos los vehículos vacíos/desocupados",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "CarRespawnJob",
 		"TranslatedCommand": "CarRespawnJob",
-		"Description": "Respawns all job vehicles",
+		"Description": "Reaparece todos los vehículos de trabajo",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "CarRespawnPlr",
 		"TranslatedCommand": "CarRespawnPlr",
-		"Description": "Respawns all player-owned vehicles",
+		"Description": "Reaparece todos los vehículos de jugadores",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "CarRespawnClan",
 		"TranslatedCommand": "CarRespawnClan",
-		"Description": "Respawns all clan-owned vehicles",
+		"Description": "Reaparece todos los vehículos de clanes",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "CarRespawnPublic",
 		"TranslatedCommand": "CarRespawnPublic",
-		"Description": "Respawns all public vehicles",
+		"Description": "Reaparece todos los vehículos públicos",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "CarRespawnBiz",
 		"TranslatedCommand": "CarRespawnBiz",
-		"Description": "Respawns all business-owned vehicles",
+		"Description": "Reaparece todos los vehículos de negocios",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "CarRespawn",
 		"TranslatedCommand": "CarRespawn",
-		"Description": "Respawns your current vehicle",
+		"Description": "Reaparece tu vehículo actual",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "CarReloadAll",
 		"TranslatedCommand": "CarReloadAll",
-		"Description": "Deletes and reloads all vehicles from database",
+		"Description": "Elimina y recarga todos los vehículos desde la base de datos",
 		"SyntaxString": ""
 	},
 	{
@@ -4424,43 +4448,43 @@
 	{
 		"Command": "VehRentprice",
 		"TranslatedCommand": "VehRentprice",
-		"Description": "Sets your vehicle's rent price",
-		"SyntaxString": ""
+		"Description": "Establece el precio de alquiler de tu vehículo",
+		"SyntaxString": "<cantidad>"
 	},
 	{
 		"Command": "VehBuyprice",
 		"TranslatedCommand": "VehBuyprice",
-		"Description": "Sets your vehicle's rent price",
-		"SyntaxString": ""
+		"Description": "Establece el precio de compra del vehículo de concesionario en el que estás",
+		"SyntaxString": "<cantidad>"
 	},
 	{
 		"Command": "VehicleBuyprice",
 		"TranslatedCommand": "VehicleBuyprice",
-		"Description": "Sets your vehicle's rent price",
+		"Description": "Establece el precio de alquiler de tu vehículo",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehPrice",
 		"TranslatedCommand": "VehPrice",
-		"Description": "Sets your vehicle's rent price",
+		"Description": "Establece el precio de alquiler de tu vehículo",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehiclePrice",
 		"TranslatedCommand": "VehiclePrice",
-		"Description": "Sets your vehicle's rent price",
+		"Description": "Establece el precio de alquiler de tu vehículo",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "RentPriceVeh",
 		"TranslatedCommand": "RentPriceVeh",
-		"Description": "Sets your vehicle's rent price",
+		"Description": "Establece el precio de alquiler de tu vehículo",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BuyPriceVeh",
 		"TranslatedCommand": "BuyPriceVeh",
-		"Description": "Sets your vehicle's rent price",
+		"Description": "Establece el precio de alquiler de tu vehículo",
 		"SyntaxString": ""
 	},
 	{
@@ -4478,7 +4502,7 @@
 	{
 		"Command": "VehicleRentPrice",
 		"TranslatedCommand": "VehicleRentPrice",
-		"Description": "Sets your vehicle's rent price",
+		"Description": "Establece el precio de alquiler de tu vehículo",
 		"SyntaxString": ""
 	},
 	{
@@ -4521,31 +4545,31 @@
 		"Command": "VehicleColour",
 		"TranslatedCommand": "VehicleColour",
 		"Description": "Establece el color de un vehículo",
-		"SyntaxString": "<colour1> <colour2>"
+		"SyntaxString": "<color1> <color2>"
 	},
 	{
 		"Command": "VehicleUpgrade",
 		"TranslatedCommand": "VehicleUpgrade",
-		"Description": "Sets a vehicle's upgrades",
-		"SyntaxString": "<slot 0-13> <upgrade 0-2>"
+		"Description": "Establece las mejoras de un vehículo",
+		"SyntaxString": "<ranura 0-13> <mejora 0-2>"
 	},
 	{
 		"Command": "VehUpgrade",
 		"TranslatedCommand": "VehUpgrade",
-		"Description": "Sets a vehicle's upgrades",
-		"SyntaxString": "<slot 0-13> <upgrade 0-2>"
+		"Description": "Establece las mejoras de un vehículo",
+		"SyntaxString": "<ranura 0-13> <mejora 0-2>"
 	},
 	{
 		"Command": "VehLivery",
 		"TranslatedCommand": "VehLivery",
-		"Description": "Sets your vehicle's livery/paintjob",
-		"SyntaxString": "<livery id>"
+		"Description": "Establece la librea/pintura de tu vehículo",
+		"SyntaxString": "<id de la librea>"
 	},
 	{
 		"Command": "VehicleLivery",
 		"TranslatedCommand": "VehicleLivery",
-		"Description": "Sets your vehicle's livery/paintjob",
-		"SyntaxString": "<livery id>"
+		"Description": "Establece la librea/pintura de tu vehículo",
+		"SyntaxString": "<id de la librea>"
 	},
 	{
 		"Command": "VehRepair",
@@ -4574,7 +4598,7 @@
 	{
 		"Command": "Passenger",
 		"TranslatedCommand": "Passenger",
-		"Description": "Enters a vehicle as passenger",
+		"Description": "Entra en un vehículo como pasajero",
 		"SyntaxString": ""
 	},
 	{
@@ -4646,19 +4670,19 @@
 	{
 		"Command": "VehScenario",
 		"TranslatedCommand": "VehScenario",
-		"Description": "Sets your vehicle to a scenario",
-		"SyntaxString": "<scenario name/id>"
+		"Description": "Asigna un escenario a tu vehículo",
+		"SyntaxString": "<nombre/id del escenario>"
 	},
 	{
 		"Command": "VehExport",
 		"TranslatedCommand": "VehExport",
-		"Description": "Sells your vehicle to export service",
+		"Description": "Vende tu vehículo al servicio de exportación",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ExportVeh",
 		"TranslatedCommand": "ExportVeh",
-		"Description": "Sells your vehicle to export service",
+		"Description": "Vende tu vehículo al servicio de exportación",
 		"SyntaxString": ""
 	},
 	{
@@ -4682,61 +4706,157 @@
 	{
 		"Command": "DriveToBiz",
 		"TranslatedCommand": "DriveToBiz",
-		"Description": "Drives your vehicle to a business",
+		"Description": "Conduce tu vehículo hasta un negocio",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "DriveToLoc",
 		"TranslatedCommand": "DriveToLoc",
-		"Description": "Drives your vehicle to a location",
+		"Description": "Conduce tu vehículo hasta una ubicación",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehTypeMass",
 		"TranslatedCommand": "VehTypeMass",
-		"Description": "Sets the mass of a vehicle (used for towing)",
+		"Description": "Establece la masa de un vehículo (se usa para remolcar)",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehTypeHorsePower",
 		"TranslatedCommand": "VehTypeHorsePower",
-		"Description": "Sets the horsepower of a vehicle (used for towing)",
+		"Description": "Establece los caballos de potencia de un vehículo (se usa para remolcar)",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehTypeTrunkDistance",
 		"TranslatedCommand": "VehTypeTrunkDistance",
-		"Description": "Sets the distance to use a vehicle's trunk",
+		"Description": "Establece la distancia para usar el maletero de un vehículo",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehTypeTrunkCapacity",
 		"TranslatedCommand": "VehTypeTrunkCapacity",
-		"Description": "Sets the capacity of a vehicle's trunk (in kilograms)",
+		"Description": "Establece la capacidad del maletero de un vehículo (en kilogramos)",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehTypeDashCapacity",
 		"TranslatedCommand": "VehTypeDashCapacity",
-		"Description": "Sets the capacity of a vehicle's dash compartment (in kilograms)",
+		"Description": "Establece la capacidad de la guantera de un vehículo (en kilogramos)",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehTypeFuelCapacity",
 		"TranslatedCommand": "VehTypeFuelCapacity",
-		"Description": "Sets the fuel capacity of a vehicle (in liters)",
+		"Description": "Establece la capacidad de combustible de un vehículo (en litros)",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehTypeFuelConsumption",
 		"TranslatedCommand": "VehTypeFuelConsumption",
-		"Description": "Sets the fuel consumption of a vehicle (in liters per 100km)",
+		"Description": "Establece el consumo de combustible de un vehículo (en litros cada 100 km)",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehTypeLockable",
 		"TranslatedCommand": "VehTypeLockable",
-		"Description": "Sets whether a vehicle type can be locked (usually disabled for motorcycles)",
+		"Description": "Establece si un tipo de vehículo se puede cerrar con llave (normalmente desactivado en motos)",
 		"SyntaxString": ""
+	},
+	{
+		"Command": "TaskLaps",
+		"TranslatedCommand": "TaskLaps",
+		"Description": "Establece cuántas vueltas deben completar los corredores (cruzando el paso RaceFinish) en una tarea de carrera",
+		"SyntaxString": "<cantidad>"
+	},
+	{
+		"Command": "TaskFlags",
+		"TranslatedCommand": "TaskFlags",
+		"Description": "Establece los flags de una tarea (StartableByPlayers permite a los jugadores organizarla con /EventHost)",
+		"SyntaxString": "[nombre del flag]"
+	},
+	{
+		"Command": "TaskOwnVehTypes",
+		"TranslatedCommand": "TaskOwnVehTypes",
+		"Description": "Activa o desactiva un tipo de vehículo que los jugadores pueden traer como propio para una tarea (requiere el flag de tarea AllowOwnVehicle). Sin tipos se permite cualquier vehículo",
+		"SyntaxString": "[nombre/id del tipo de vehículo | clear]"
+	},
+	{
+		"Command": "TaskRequireBizType",
+		"TranslatedCommand": "TaskRequireBizType",
+		"Description": "Activa o desactiva un tipo de negocio que los jugadores (o su clan) deben poseer para iniciar una tarea (requiere el flag de tarea RequireBusiness). Sin tipos se permite cualquier negocio",
+		"SyntaxString": "[tipo de negocio | clear]"
+	},
+	{
+		"Command": "EventList",
+		"TranslatedCommand": "EventList",
+		"Description": "Muestra los eventos que se organizan en la ubicación de evento en la que estás",
+		"SyntaxString": ""
+	},
+	{
+		"Command": "EventHost",
+		"TranslatedCommand": "EventHost",
+		"Description": "Organiza un evento de jugadores (carreras, etc.) en la ubicación de evento en la que estás",
+		"SyntaxString": "<nombre>"
+	},
+	{
+		"Command": "EventJoin",
+		"TranslatedCommand": "EventJoin",
+		"Description": "Te une al evento que se organiza en la ubicación de evento en la que estás",
+		"SyntaxString": ""
+	},
+	{
+		"Command": "EventLeave",
+		"TranslatedCommand": "EventLeave",
+		"Description": "Abandona el evento en el que estás",
+		"SyntaxString": ""
+	},
+	{
+		"Command": "EventStart",
+		"TranslatedCommand": "EventStart",
+		"Description": "Inicia el evento que organizas para todos los que se unieron",
+		"SyntaxString": ""
+	},
+	{
+		"Command": "EventGo",
+		"TranslatedCommand": "EventGo",
+		"Description": "Inicia la cuenta atrás de la carrera del evento que organizas",
+		"SyntaxString": ""
+	},
+	{
+		"Command": "EventKick",
+		"TranslatedCommand": "EventKick",
+		"Description": "Expulsa a un jugador del evento que organizas (expulsar al organizador de una sala la cancela)",
+		"SyntaxString": "<nombre/id del jugador> [motivo]"
+	},
+	{
+		"Command": "EventCancel",
+		"TranslatedCommand": "EventCancel",
+		"Description": "Cancela el evento que organizas",
+		"SyntaxString": ""
+	},
+	{
+		"Command": "TaskStepDistance",
+		"TranslatedCommand": "TaskStepDistance",
+		"Description": "Establece lo cerca que deben llegar los jugadores para alcanzar un paso de tarea (tu paso actual o el indicado)",
+		"SyntaxString": "<distancia> [nombre/id del paso]"
+	},
+	{
+		"Command": "EventMinPlayers",
+		"TranslatedCommand": "EventMinPlayers",
+		"Description": "Establece el mínimo de jugadores necesarios para iniciar el evento de una tarea (tu tarea actual o la indicada)",
+		"SyntaxString": "<cantidad> [nombre/id de la tarea]"
+	},
+	{
+		"Command": "EventMaxPlayers",
+		"TranslatedCommand": "EventMaxPlayers",
+		"Description": "Establece el máximo de jugadores que pueden unirse al evento de una tarea (tu tarea actual o la indicada)",
+		"SyntaxString": "<cantidad, 0 para el tamaño de la parrilla de salida> [nombre/id de la tarea]"
+	},
+	{
+		"Command": "VehTask",
+		"TranslatedCommand": "VehTask",
+		"Description": "Asigna la propiedad de un vehículo a una tarea (solo la pueden conducir sus participantes una vez iniciada la tarea/evento)",
+		"SyntaxString": "<nombre/id de la tarea>"
 	}
 ]

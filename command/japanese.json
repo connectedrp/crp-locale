@@ -2,1417 +2,1417 @@
 	{
 		"Command": "Accent",
 		"TranslatedCommand": "Accent",
-		"Description": "Sets your character's accent",
-		"SyntaxString": "<accent name/id>"
+		"Description": "キャラクターのアクセントを設定します",
+		"SyntaxString": "<アクセント名/ID>"
 	},
 	{
 		"Command": "Accents",
 		"TranslatedCommand": "Accents",
-		"Description": "Shows a list of all available accents",
+		"Description": "利用可能なアクセントの一覧を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "AccentList",
 		"TranslatedCommand": "AccentList",
-		"Description": "Shows a list of all available accents",
+		"Description": "利用可能なアクセントの一覧を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Login",
 		"TranslatedCommand": "Login",
-		"Description": "Login to an account",
-		"SyntaxString": "<password>"
+		"Description": "アカウントにログインします",
+		"SyntaxString": "<パスワード>"
 	},
 	{
 		"Command": "Register",
 		"TranslatedCommand": "Register",
-		"Description": "Creates an account",
-		"SyntaxString": "<password>"
+		"Description": "アカウントを作成します",
+		"SyntaxString": "<パスワード>"
 	},
 	{
 		"Command": "ChangePass",
 		"TranslatedCommand": "ChangePass",
-		"Description": "Change an account password",
-		"SyntaxString": "<old password> <new password>"
+		"Description": "アカウントのパスワードを変更します",
+		"SyntaxString": "<旧パスワード> <新パスワード>"
 	},
 	{
 		"Command": "IPLogin",
 		"TranslatedCommand": "IPLogin",
-		"Description": "Toggle whether to automatically login if you join with the same IP as your last join",
+		"Description": "前回と同じIPで接続した場合に自動ログインするかを切り替えます",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "GUI",
 		"TranslatedCommand": "GUI",
-		"Description": "Toggle whether to use GUI. If GUI is disabled on the server, it won't show even if you have GUI enabled.",
+		"Description": "GUIを使用するかを切り替えます。サーバーでGUIが無効になっている場合、GUIを有効にしていても表示されません。",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "2FA",
 		"TranslatedCommand": "2FA",
-		"Description": "Set up and use two-factor authentication.",
+		"Description": "二段階認証 (2FA) を設定・使用します。",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "SetEmail",
 		"TranslatedCommand": "SetEmail",
-		"Description": "Sets your email. To reset your password, you must have a valid email set and verified.",
-		"SyntaxString": "<email address>"
+		"Description": "メールアドレスを設定します。パスワードをリセットするには、有効なメールアドレスを設定して認証する必要があります。",
+		"SyntaxString": "<メールアドレス>"
 	},
 	{
 		"Command": "VerifyEmail",
 		"TranslatedCommand": "VerifyEmail",
-		"Description": "Confirms/verifies your email.",
-		"SyntaxString": "<verification code>"
+		"Description": "メールアドレスを確認・認証します。",
+		"SyntaxString": "<認証コード>"
 	},
 	{
 		"Command": "NoTips",
 		"TranslatedCommand": "NoTips",
-		"Description": "Turn on and off random tips",
+		"Description": "ランダムなヒントの表示をオン/オフします",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "LoginAlert",
 		"TranslatedCommand": "LoginAlert",
-		"Description": "Turn on and off email notifications for attempts to login to your account",
+		"Description": "アカウントへのログイン試行時のメール通知をオン/オフします",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ScrollLines",
 		"TranslatedCommand": "ScrollLines",
-		"Description": "Sets how many chatbox lines to scroll at a time when using pageup/pagedown",
-		"SyntaxString": "<number of lines>"
+		"Description": "pageup/pagedown 使用時に一度にスクロールするチャットボックスの行数を設定します",
+		"SyntaxString": "<行数>"
 	},
 	{
 		"Command": "ChatScrollLines",
 		"TranslatedCommand": "ChatScrollLines",
-		"Description": "Sets how many chatbox lines to scroll at a time when using pageup/pagedown",
-		"SyntaxString": "<number of lines>"
+		"Description": "pageup/pagedown 使用時に一度にスクロールするチャットボックスの行数を設定します",
+		"SyntaxString": "<行数>"
 	},
 	{
 		"Command": "ChatScroll",
 		"TranslatedCommand": "ChatScroll",
-		"Description": "Sets how many chatbox lines to scroll at a time when using pageup/pagedown",
-		"SyntaxString": "<number of lines>"
+		"Description": "pageup/pagedown 使用時に一度にスクロールするチャットボックスの行数を設定します",
+		"SyntaxString": "<行数>"
 	},
 	{
 		"Command": "ChatAutoHide",
 		"TranslatedCommand": "ChatAutoHide",
-		"Description": "Sets how long to wait to hide the chatbox after last use (in seconds)",
-		"SyntaxString": "<time in seconds>"
+		"Description": "最後に使用してからチャットボックスを非表示にするまでの時間を設定します (秒)",
+		"SyntaxString": "<秒数>"
 	},
 	{
 		"Command": "ChatTimeStamp",
 		"TranslatedCommand": "ChatTimeStamp",
-		"Description": "Turns on/off timestamps in the chatbox",
+		"Description": "チャットボックスのタイムスタンプをオン/オフします",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ChatTimeStamps",
 		"TranslatedCommand": "ChatTimeStamps",
-		"Description": "Turns on/off timestamps in the chatbox",
+		"Description": "チャットボックスのタイムスタンプをオン/オフします",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ChatTime",
 		"TranslatedCommand": "ChatTime",
-		"Description": "Turns on/off timestamps in the chatbox",
+		"Description": "チャットボックスのタイムスタンプをオン/オフします",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ChatTimes",
 		"TranslatedCommand": "ChatTimes",
-		"Description": "Turns on/off timestamps in the chatbox",
+		"Description": "チャットボックスのタイムスタンプをオン/オフします",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ChatFilter",
 		"TranslatedCommand": "ChatFilter",
-		"Description": "Turns on/off profanity filter",
+		"Description": "不適切な言葉のフィルターをオン/オフします",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ChatEmoji",
 		"TranslatedCommand": "ChatEmoji",
-		"Description": "Turns on/off automatic emoji",
+		"Description": "自動絵文字をオン/オフします",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Emoji",
 		"TranslatedCommand": "Emoji",
-		"Description": "Turns on/off automatic emoji",
+		"Description": "自動絵文字をオン/オフします",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ResetActionTips",
 		"TranslatedCommand": "ResetActionTips",
-		"Description": "Resets all your action tips (messages that show when needed",
+		"Description": "アクションヒント (必要な時に表示されるメッセージ) をすべてリセットします",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "HUD",
 		"TranslatedCommand": "HUD",
-		"Description": "Toggles whether to use custom HUD or not",
+		"Description": "カスタムHUDを使用するかを切り替えます",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Screenshot",
 		"TranslatedCommand": "Screenshot",
-		"Description": "Toggles screenshot mode on or off (hides HUD and chat)",
+		"Description": "スクリーンショットモードのオン/オフを切り替えます (HUDとチャットを非表示)",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Settings",
 		"TranslatedCommand": "Settings",
-		"Description": "Shows account settings or toggles them on and off",
-		"SyntaxString": "[setting name]"
+		"Description": "アカウント設定を表示、またはオン/オフを切り替えます",
+		"SyntaxString": "[設定名]"
 	},
 	{
 		"Command": "ResetKeyBinds",
 		"TranslatedCommand": "ResetKeyBinds",
-		"Description": "Resets all your keybinds to default",
+		"Description": "すべてのキー割り当てをデフォルトにリセットします",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "AddActivity",
 		"TranslatedCommand": "AddActivity",
-		"Description": "Creates a activity",
-		"SyntaxString": "<activity name>"
+		"Description": "アクティビティを作成します",
+		"SyntaxString": "<アクティビティ名>"
 	},
 	{
 		"Command": "DelActivity",
 		"TranslatedCommand": "DelActivity",
-		"Description": "Deletes a activity",
-		"SyntaxString": "<activity name>"
+		"Description": "アクティビティを削除します",
+		"SyntaxString": "<アクティビティ名>"
 	},
 	{
 		"Command": "ActivityEnable",
 		"TranslatedCommand": "ActivityEnable",
-		"Description": "Enables a activity",
-		"SyntaxString": "<activity name>"
+		"Description": "アクティビティを有効にします",
+		"SyntaxString": "<アクティビティ名>"
 	},
 	{
 		"Command": "ActivityDisable",
 		"TranslatedCommand": "ActivityDisable",
-		"Description": "Disables a activity",
-		"SyntaxString": "<activity name>"
+		"Description": "アクティビティを無効にします",
+		"SyntaxString": "<アクティビティ名>"
 	},
 	{
 		"Command": "ActivityChance",
 		"TranslatedCommand": "ActivityChance",
-		"Description": "Sets the chance of a activity being enabled when randomization is on",
-		"SyntaxString": "<activity name> <0-100 percent>"
+		"Description": "ランダム化がオンの時にアクティビティが有効になる確率を設定します",
+		"SyntaxString": "<アクティビティ名> <0-100 パーセント>"
 	},
 	{
 		"Command": "ActivityRandom",
 		"TranslatedCommand": "ActivityRandom",
-		"Description": "Sets whether a activities can be randomly turned on or off",
-		"SyntaxString": "<activity name>"
+		"Description": "アクティビティをランダムにオン/オフできるかを設定します",
+		"SyntaxString": "<アクティビティ名>"
 	},
 	{
 		"Command": "ActivityRandomall",
 		"TranslatedCommand": "ActivityRandomall",
-		"Description": "Sets whether all activities can be randomly turned on or off",
+		"Description": "すべてのアクティビティをランダムにオン/オフできるかを設定します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ActivityInfo",
 		"TranslatedCommand": "ActivityInfo",
-		"Description": "Shows the information for a activity",
-		"SyntaxString": "<activity name>"
+		"Description": "アクティビティの情報を表示します",
+		"SyntaxString": "<アクティビティ名>"
 	},
 	{
 		"Command": "ActivityType",
 		"TranslatedCommand": "ActivityType",
-		"Description": "Shows the information for a activity",
-		"SyntaxString": "<activity name>"
+		"Description": "アクティビティの情報を表示します",
+		"SyntaxString": "<アクティビティ名>"
 	},
 	{
 		"Command": "ActivityPlayerStart",
 		"TranslatedCommand": "ActivityPlayerStart",
-		"Description": "Shows the information for a activity",
-		"SyntaxString": "<activity name>"
+		"Description": "アクティビティの情報を表示します",
+		"SyntaxString": "<アクティビティ名>"
 	},
 	{
 		"Command": "ActivityStartPos",
 		"TranslatedCommand": "ActivityStartPos",
-		"Description": "Sets the start position for the activity",
-		"SyntaxString": "<activity name>"
+		"Description": "アクティビティの開始位置を設定します",
+		"SyntaxString": "<アクティビティ名>"
 	},
 	{
 		"Command": "ActivityMaxPlayers",
 		"TranslatedCommand": "ActivityMaxPlayers",
-		"Description": "Sets how many players can join an activity",
-		"SyntaxString": "<activity name> <amount>"
+		"Description": "アクティビティに参加できるプレイヤー数を設定します",
+		"SyntaxString": "<アクティビティ名> <人数>"
 	},
 	{
 		"Command": "Anim",
 		"TranslatedCommand": "Anim",
-		"Description": "Makes your player ped use an animation",
-		"SyntaxString": "<animation name>"
+		"Description": "プレイヤーキャラクターにアニメーションを再生させます",
+		"SyntaxString": "<アニメーション名>"
 	},
 	{
 		"Command": "An",
 		"TranslatedCommand": "An",
-		"Description": "Makes your player ped use an animation",
-		"SyntaxString": "<animation name>"
+		"Description": "プレイヤーキャラクターにアニメーションを再生させます",
+		"SyntaxString": "<アニメーション名>"
 	},
 	{
 		"Command": "E",
 		"TranslatedCommand": "E",
-		"Description": "Makes your player ped use an animation",
-		"SyntaxString": "<animation name>"
+		"Description": "プレイヤーキャラクターにアニメーションを再生させます",
+		"SyntaxString": "<アニメーション名>"
 	},
 	{
 		"Command": "Anims",
 		"TranslatedCommand": "Anims",
-		"Description": "Shows a list of animations",
+		"Description": "アニメーションの一覧を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "AnimList",
 		"TranslatedCommand": "AnimList",
-		"Description": "Shows a list of animations",
+		"Description": "アニメーションの一覧を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "StopAnim",
 		"TranslatedCommand": "StopAnim",
-		"Description": "Stops your current animation",
+		"Description": "現在のアニメーションを停止します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ABan",
 		"TranslatedCommand": "ABan",
-		"Description": "Bans a player's account.",
-		"SyntaxString": "<player name/id> <reason>"
+		"Description": "プレイヤーのアカウントをBANします。",
+		"SyntaxString": "<プレイヤー名/ID> <理由>"
 	},
 	{
 		"Command": "AcctBan",
 		"TranslatedCommand": "AcctBan",
-		"Description": "Bans a player's account.",
-		"SyntaxString": "<player name/id> <reason>"
+		"Description": "プレイヤーのアカウントをBANします。",
+		"SyntaxString": "<プレイヤー名/ID> <理由>"
 	},
 	{
 		"Command": "CBan",
 		"TranslatedCommand": "CBan",
-		"Description": "Bans a player's character.",
-		"SyntaxString": "<player name/id> <reason>"
+		"Description": "プレイヤーのキャラクターをBANします。",
+		"SyntaxString": "<プレイヤー名/ID> <理由>"
 	},
 	{
 		"Command": "CharBan",
 		"TranslatedCommand": "CharBan",
-		"Description": "Bans a player's character.",
-		"SyntaxString": "<player name/id> <reason>"
+		"Description": "プレイヤーのキャラクターをBANします。",
+		"SyntaxString": "<プレイヤー名/ID> <理由>"
 	},
 	{
 		"Command": "SABan",
 		"TranslatedCommand": "SABan",
-		"Description": "Bans a player's character (subaccount).",
-		"SyntaxString": "<player name/id> <reason>"
+		"Description": "プレイヤーのキャラクター (サブアカウント) をBANします。",
+		"SyntaxString": "<プレイヤー名/ID> <理由>"
 	},
 	{
 		"Command": "IPBan",
 		"TranslatedCommand": "IPBan",
-		"Description": "Bans a player's IP.",
-		"SyntaxString": "<player name/id> <reason>"
+		"Description": "プレイヤーのIPをBANします。",
+		"SyntaxString": "<プレイヤー名/ID> <理由>"
 	},
 	{
 		"Command": "SubnetBan",
 		"TranslatedCommand": "SubnetBan",
-		"Description": "Bans a player's subnet.",
-		"SyntaxString": "<player name/id> <range> <reason>"
+		"Description": "プレイヤーのサブネットをBANします。",
+		"SyntaxString": "<プレイヤー名/ID> <範囲> <理由>"
 	},
 	{
 		"Command": "BankBalance",
 		"TranslatedCommand": "BankBalance",
-		"Description": "Shows how much money you have in your bank account",
+		"Description": "銀行口座の残高を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BankWithdraw",
 		"TranslatedCommand": "BankWithdraw",
-		"Description": "Takes money from your bank account",
-		"SyntaxString": "<amount>"
+		"Description": "銀行口座からお金を引き出します",
+		"SyntaxString": "<金額>"
 	},
 	{
 		"Command": "BankDeposit",
 		"TranslatedCommand": "BankDeposit",
-		"Description": "Puts money into your bank account",
-		"SyntaxString": "<amount>"
+		"Description": "銀行口座にお金を預けます",
+		"SyntaxString": "<金額>"
 	},
 	{
 		"Command": "ClanBankBalance",
 		"TranslatedCommand": "ClanBankBalance",
-		"Description": "Shows how much money you have in your clan's bank account",
+		"Description": "クランの銀行口座の残高を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ClanBankWithdraw",
 		"TranslatedCommand": "ClanBankWithdraw",
-		"Description": "Takes money from your clan's bank account",
-		"SyntaxString": "<amount>"
+		"Description": "クランの銀行口座からお金を引き出します",
+		"SyntaxString": "<金額>"
 	},
 	{
 		"Command": "ClanBankDeposit",
 		"TranslatedCommand": "ClanBankDeposit",
-		"Description": "Puts money into your clan's bank account",
-		"SyntaxString": "<amount>"
+		"Description": "クランの銀行口座にお金を預けます",
+		"SyntaxString": "<金額>"
 	},
 	{
 		"Command": "AddBiz",
 		"TranslatedCommand": "AddBiz",
-		"Description": "Creates a business",
-		"SyntaxString": "<name>"
+		"Description": "ビジネスを作成します",
+		"SyntaxString": "<名前>"
 	},
 	{
 		"Command": "DelBiz",
 		"TranslatedCommand": "DelBiz",
-		"Description": "Deletes a business",
-		"SyntaxString": "[id]"
+		"Description": "ビジネスを削除します",
+		"SyntaxString": "[ID]"
 	},
 	{
 		"Command": "BizReloadAll",
 		"TranslatedCommand": "BizReloadAll",
-		"Description": "Reloads all businesses from the database",
+		"Description": "データベースからすべてのビジネスを再読み込みします",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizBuy",
 		"TranslatedCommand": "BizBuy",
-		"Description": "Purchases a business",
+		"Description": "ビジネスを購入します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizFee",
 		"TranslatedCommand": "BizFee",
-		"Description": "Sets a fee to charge players when they enter the business.",
-		"SyntaxString": "<amount>"
+		"Description": "ビジネスに入る際にプレイヤーに課す入場料を設定します。",
+		"SyntaxString": "<金額>"
 	},
 	{
 		"Command": "BizEntranceFee",
 		"TranslatedCommand": "BizEntranceFee",
-		"Description": "Sets a fee to charge players when they enter the business.",
-		"SyntaxString": "<amount>"
+		"Description": "ビジネスに入る際にプレイヤーに課す入場料を設定します。",
+		"SyntaxString": "<金額>"
 	},
 	{
 		"Command": "BizTill",
 		"TranslatedCommand": "BizTill",
-		"Description": "Shows the business's till (cash register) amount",
+		"Description": "ビジネスのレジの金額を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizBalance",
 		"TranslatedCommand": "BizBalance",
-		"Description": "Shows the business's till (cash register) amount",
+		"Description": "ビジネスのレジの金額を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizWithdraw",
 		"TranslatedCommand": "BizWithdraw",
-		"Description": "Take money out of the business till (cash register)",
-		"SyntaxString": "<amount>"
+		"Description": "ビジネスのレジからお金を引き出します",
+		"SyntaxString": "<金額>"
 	},
 	{
 		"Command": "BizDeposit",
 		"TranslatedCommand": "BizDeposit",
-		"Description": "Put money into the business till (cash register)",
-		"SyntaxString": "<amount>"
+		"Description": "ビジネスのレジにお金を入れます",
+		"SyntaxString": "<金額>"
 	},
 	{
 		"Command": "BizStock",
 		"TranslatedCommand": "BizStock",
-		"Description": "Uses storage items to restock the business with.",
-		"SyntaxString": "<item name> <amount> <sell price>"
+		"Description": "倉庫のアイテムを使ってビジネスの在庫を補充します。",
+		"SyntaxString": "<アイテム名> <数量> <販売価格>"
 	},
 	{
 		"Command": "BizStore",
 		"TranslatedCommand": "BizStore",
-		"Description": "Moves items from the business to the business storage",
-		"SyntaxString": "<item name> <amount>"
+		"Description": "ビジネスのアイテムをビジネスの倉庫に移動します",
+		"SyntaxString": "<アイテム名> <数量>"
 	},
 	{
 		"Command": "BizOrder",
 		"TranslatedCommand": "BizOrder",
-		"Description": "Orders items to sell from a business",
-		"SyntaxString": "<item name> <amount>"
+		"Description": "ビジネスで販売するアイテムを発注します",
+		"SyntaxString": "<アイテム名> <数量>"
 	},
 	{
 		"Command": "BizItemPrice",
 		"TranslatedCommand": "BizItemPrice",
-		"Description": "Sets the purchase price of a business item",
-		"SyntaxString": "<item slot> <sell price>"
+		"Description": "ビジネスのアイテムの購入価格を設定します",
+		"SyntaxString": "<アイテムスロット> <販売価格>"
 	},
 	{
 		"Command": "BizName",
 		"TranslatedCommand": "BizName",
-		"Description": "Changes a business name",
-		"SyntaxString": "<name>"
+		"Description": "ビジネス名を変更します",
+		"SyntaxString": "<名前>"
 	},
 	{
 		"Command": "BizOwner",
 		"TranslatedCommand": "BizOwner",
-		"Description": "Changes the owner of a business",
-		"SyntaxString": "<player name/id>"
+		"Description": "ビジネスのオーナーを変更します",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "BizDelOwner",
 		"TranslatedCommand": "BizDelOwner",
-		"Description": "Removes the owner of a business",
+		"Description": "ビジネスのオーナーを削除します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizPublic",
 		"TranslatedCommand": "BizPublic",
-		"Description": "Changes a business to public (city hall, govt buildings, etc)",
+		"Description": "ビジネスを公共施設 (市役所、官公庁など) に変更します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizJob",
 		"TranslatedCommand": "BizJob",
-		"Description": "Changes the owner of a business to a job",
+		"Description": "ビジネスのオーナーを職業に変更します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizRank",
 		"TranslatedCommand": "BizRank",
-		"Description": "Changes the job/clan rank required to use the business",
+		"Description": "ビジネスの使用に必要な職業・クランのランクを変更します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizClan",
 		"TranslatedCommand": "BizClan",
-		"Description": "Changes the owner of a business to a clan",
+		"Description": "ビジネスのオーナーをクランに変更します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizBuyPrice",
 		"TranslatedCommand": "BizBuyPrice",
-		"Description": "Changes the price to buy the business",
-		"SyntaxString": "<amount>"
+		"Description": "ビジネスの購入価格を変更します",
+		"SyntaxString": "<金額>"
 	},
 	{
 		"Command": "BizForSale",
 		"TranslatedCommand": "BizForSale",
-		"Description": "Toggles whether the business is for sale",
+		"Description": "ビジネスを売りに出すかを切り替えます",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizBlip",
 		"TranslatedCommand": "BizBlip",
-		"Description": "Sets the business blip display",
-		"SyntaxString": "<type name/model id>"
+		"Description": "ビジネスのブリップ表示を設定します",
+		"SyntaxString": "<タイプ名/モデルID>"
 	},
 	{
 		"Command": "BizPickup",
 		"TranslatedCommand": "BizPickup",
-		"Description": "Sets the business pickup display",
-		"SyntaxString": "<type name/model id>"
+		"Description": "ビジネスのピックアップ表示を設定します",
+		"SyntaxString": "<タイプ名/モデルID>"
 	},
 	{
 		"Command": "BizInfo",
 		"TranslatedCommand": "BizInfo",
-		"Description": "Shows business information",
-		"SyntaxString": "[business id]"
+		"Description": "ビジネスの情報を表示します",
+		"SyntaxString": "[ビジネスID]"
 	},
 	{
 		"Command": "BizFloorItems",
 		"TranslatedCommand": "BizFloorItems",
-		"Description": "Shows all business floor items (for sale) to a player",
-		"SyntaxString": "[business id]"
+		"Description": "ビジネスの売り場のアイテム (販売中) をすべてプレイヤーに表示します",
+		"SyntaxString": "[ビジネスID]"
 	},
 	{
 		"Command": "BizStorageItems",
 		"TranslatedCommand": "BizStorageItems",
-		"Description": "Shows all business storage items (i.e. back room) to a player",
-		"SyntaxString": "[business id]"
+		"Description": "ビジネスの倉庫のアイテム (バックルーム) をすべてプレイヤーに表示します",
+		"SyntaxString": "[ビジネスID]"
 	},
 	{
 		"Command": "BizEntrance",
 		"TranslatedCommand": "BizEntrance",
-		"Description": "Moves the entrance (exterior point) of the business",
+		"Description": "ビジネスの入口 (外側の地点) を移動します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizExit",
 		"TranslatedCommand": "BizExit",
-		"Description": "Moves the exit (interior point) of the business",
+		"Description": "ビジネスの出口 (内側の地点) を移動します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizIntType",
 		"TranslatedCommand": "BizIntType",
-		"Description": "Changes the business interior",
-		"SyntaxString": "<interior template name/business id>"
+		"Description": "ビジネスのインテリアを変更します",
+		"SyntaxString": "<インテリアテンプレート名/ビジネスID>"
 	},
 	{
 		"Command": "BizDefaultItems",
 		"TranslatedCommand": "BizDefaultItems",
-		"Description": "Gives the business the default items based on template name",
-		"SyntaxString": "<item template>"
+		"Description": "テンプレート名に基づいてビジネスにデフォルトのアイテムを与えます",
+		"SyntaxString": "<アイテムテンプレート>"
 	},
 	{
 		"Command": "BizDelFloorItems",
 		"TranslatedCommand": "BizDelFloorItems",
-		"Description": "Destroys all items on the business floor (for-sale items)",
+		"Description": "ビジネスの売り場のアイテム (販売中のアイテム) をすべて破棄します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizDelStorageItems",
 		"TranslatedCommand": "BizDelStorageItems",
-		"Description": "Destroys all items in the business's storage",
+		"Description": "ビジネスの倉庫のアイテムをすべて破棄します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "NearBiz",
 		"TranslatedCommand": "NearBiz",
-		"Description": "Shows all businesses within X meters",
-		"SyntaxString": "[distance]"
+		"Description": "X メートル以内のすべてのビジネスを表示します",
+		"SyntaxString": "[距離]"
 	},
 	{
 		"Command": "NearBizs",
 		"TranslatedCommand": "NearBizs",
-		"Description": "Shows all businesses within X meters",
-		"SyntaxString": "[distance]"
+		"Description": "X メートル以内のすべてのビジネスを表示します",
+		"SyntaxString": "[距離]"
 	},
 	{
 		"Command": "NearBusiness",
 		"TranslatedCommand": "NearBusiness",
-		"Description": "Shows all businesses within X meters",
-		"SyntaxString": "[distance]"
+		"Description": "X メートル以内のすべてのビジネスを表示します",
+		"SyntaxString": "[距離]"
 	},
 	{
 		"Command": "NearBusinesses",
 		"TranslatedCommand": "NearBusinesses",
-		"Description": "Shows all businesses within X meters",
-		"SyntaxString": "[distance]"
+		"Description": "X メートル以内のすべてのビジネスを表示します",
+		"SyntaxString": "[距離]"
 	},
 	{
 		"Command": "MyBizs",
 		"TranslatedCommand": "MyBizs",
-		"Description": "Shows all businesses you own",
-		"SyntaxString": "[distance]"
+		"Description": "所有しているすべてのビジネスを表示します",
+		"SyntaxString": "[距離]"
 	},
 	{
 		"Command": "MyBiz",
 		"TranslatedCommand": "MyBiz",
-		"Description": "Shows all businesses you own",
-		"SyntaxString": "[distance]"
+		"Description": "所有しているすべてのビジネスを表示します",
+		"SyntaxString": "[距離]"
 	},
 	{
 		"Command": "MyBusinesses",
 		"TranslatedCommand": "MyBusinesses",
-		"Description": "Shows all businesses you own",
-		"SyntaxString": "[distance]"
+		"Description": "所有しているすべてのビジネスを表示します",
+		"SyntaxString": "[距離]"
 	},
 	{
 		"Command": "MyBusiness",
 		"TranslatedCommand": "MyBusiness",
-		"Description": "Shows all businesses you own",
-		"SyntaxString": "[distance]"
+		"Description": "所有しているすべてのビジネスを表示します",
+		"SyntaxString": "[距離]"
 	},
 	{
 		"Command": "ClanBizs",
 		"TranslatedCommand": "ClanBizs",
-		"Description": "Shows all businesses owned by your clan",
+		"Description": "クランが所有するすべてのビジネスを表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ClanBiz",
 		"TranslatedCommand": "ClanBiz",
-		"Description": "Shows all businesses owned by your clan",
+		"Description": "クランが所有するすべてのビジネスを表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ClanBusinesses",
 		"TranslatedCommand": "ClanBusinesses",
-		"Description": "Shows all businesses owned by your clan",
+		"Description": "クランが所有するすべてのビジネスを表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "JobBizs",
 		"TranslatedCommand": "JobBizs",
-		"Description": "Shows all businesses owned by your job",
+		"Description": "職業が所有するすべてのビジネスを表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "JobBiz",
 		"TranslatedCommand": "JobBiz",
-		"Description": "Shows all businesses owned by your job",
+		"Description": "職業が所有するすべてのビジネスを表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "JobBusinesses",
 		"TranslatedCommand": "JobBusinesses",
-		"Description": "Shows all businesses owned by your job",
+		"Description": "職業が所有するすべてのビジネスを表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizVeh",
 		"TranslatedCommand": "BizVeh",
-		"Description": "Shows all vehicles owned by your business",
+		"Description": "ビジネスが所有するすべての車両を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizVehicles",
 		"TranslatedCommand": "BizVehicles",
-		"Description": "Shows all vehicles owned by your business",
+		"Description": "ビジネスが所有するすべての車両を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizAllowVeh",
 		"TranslatedCommand": "BizAllowVeh",
-		"Description": "Toggles whether vehicles are allowed to enter/exit the business",
+		"Description": "車両でのビジネスへの出入りを許可するかを切り替えます",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizCombineItems",
 		"TranslatedCommand": "BizCombineItems",
-		"Description": "Combines two sets of a for-sale item into one",
-		"SyntaxString": "<item slot 1> <item slot 2>"
+		"Description": "販売中アイテムの2つのセットを1つにまとめます",
+		"SyntaxString": "<アイテムスロット1> <アイテムスロット2>"
 	},
 	{
 		"Command": "BizExitDistance",
 		"TranslatedCommand": "BizExitDistance",
-		"Description": "Sets the max distance the exit location to allow exiting a business",
-		"SyntaxString": "<distance>"
+		"Description": "ビジネスから出られる出口地点からの最大距離を設定します",
+		"SyntaxString": "<距離>"
 	},
 	{
 		"Command": "BizEnterDistance",
 		"TranslatedCommand": "BizEnterDistance",
-		"Description": "Sets the max distance from the entrance location to allow entering a business",
-		"SyntaxString": "<distance>"
+		"Description": "ビジネスに入れる入口地点からの最大距離を設定します",
+		"SyntaxString": "<距離>"
 	},
 	{
 		"Command": "BizExiticonDistance",
 		"TranslatedCommand": "BizExiticonDistance",
-		"Description": "Sets how far to show the business' exit icon",
-		"SyntaxString": "<distance>"
+		"Description": "ビジネスの出口アイコンの表示距離を設定します",
+		"SyntaxString": "<距離>"
 	},
 	{
 		"Command": "BizEnterpickupDistance",
 		"TranslatedCommand": "BizEnterpickupDistance",
-		"Description": "Sets how far to show the business' entrance pickup",
-		"SyntaxString": "<distance>"
+		"Description": "ビジネスの入口ピックアップの表示距離を設定します",
+		"SyntaxString": "<距離>"
 	},
 	{
 		"Command": "BizEnterblipDistance",
 		"TranslatedCommand": "BizEnterblipDistance",
-		"Description": "Sets how far to show the business' entrance blip",
-		"SyntaxString": "<distance>"
+		"Description": "ビジネスの入口ブリップの表示距離を設定します",
+		"SyntaxString": "<距離>"
 	},
 	{
 		"Command": "BizAutoExit",
 		"TranslatedCommand": "BizAutoExit",
-		"Description": "Sets whether to automatically make a player exit when they get within exit range",
+		"Description": "出口の範囲内に入ったプレイヤーを自動的に退出させるかを設定します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizAutoEnter",
 		"TranslatedCommand": "BizAutoEnter",
-		"Description": "Sets whether to automatically make a player enter when they get within entrance range",
+		"Description": "入口の範囲内に入ったプレイヤーを自動的に入場させるかを設定します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizType",
 		"TranslatedCommand": "BizType",
-		"Description": "Sets a business's type",
-		"SyntaxString": "<type name/id>"
+		"Description": "ビジネスのタイプを設定します",
+		"SyntaxString": "<タイプ名/ID>"
 	},
 	{
 		"Command": "BizScene",
 		"TranslatedCommand": "BizScene",
-		"Description": "Sets a business's scene description (shows to player when they enter)",
-		"SyntaxString": "<new scene description>"
+		"Description": "ビジネスのシーン説明 (入場時にプレイヤーに表示) を設定します",
+		"SyntaxString": "<新しいシーンの説明>"
 	},
 	{
 		"Command": "DealCard",
 		"TranslatedCommand": "DealCard",
-		"Description": "Deals a card to a player",
+		"Description": "プレイヤーにカードを配ります",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Me",
 		"TranslatedCommand": "Me",
-		"Description": "Shows a custom action message in chat",
-		"SyntaxString": "<message>"
+		"Description": "チャットにカスタムアクションメッセージを表示します",
+		"SyntaxString": "<メッセージ>"
 	},
 	{
 		"Command": "Do",
 		"TranslatedCommand": "Do",
-		"Description": "Shows a custom action description in chat",
-		"SyntaxString": "<message>"
+		"Description": "チャットにカスタムアクションの説明を表示します",
+		"SyntaxString": "<メッセージ>"
 	},
 	{
 		"Command": "Try",
 		"TranslatedCommand": "Try",
-		"Description": "Attempts a custom action message in chat",
-		"SyntaxString": "<message>"
+		"Description": "チャットでカスタムアクションを試みます",
+		"SyntaxString": "<メッセージ>"
 	},
 	{
 		"Command": "S",
 		"TranslatedCommand": "S",
-		"Description": "Shout a message to others in the area",
-		"SyntaxString": "<message>"
+		"Description": "周囲の人にメッセージを叫びます",
+		"SyntaxString": "<メッセージ>"
 	},
 	{
 		"Command": "Shout",
 		"TranslatedCommand": "Shout",
-		"Description": "Shout a message to others in the area",
-		"SyntaxString": "<message>"
+		"Description": "周囲の人にメッセージを叫びます",
+		"SyntaxString": "<メッセージ>"
 	},
 	{
 		"Command": "Talk",
 		"TranslatedCommand": "Talk",
-		"Description": "Say a message to others nearby",
-		"SyntaxString": "<message>"
+		"Description": "近くの人にメッセージを話します",
+		"SyntaxString": "<メッセージ>"
 	},
 	{
 		"Command": "Local",
 		"TranslatedCommand": "Local",
-		"Description": "Say a message to others nearby",
-		"SyntaxString": "<message>"
+		"Description": "近くの人にメッセージを話します",
+		"SyntaxString": "<メッセージ>"
 	},
 	{
 		"Command": "L",
 		"TranslatedCommand": "L",
-		"Description": "Say a message to others nearby",
-		"SyntaxString": "<message>"
+		"Description": "近くの人にメッセージを話します",
+		"SyntaxString": "<メッセージ>"
 	},
 	{
 		"Command": "W",
 		"TranslatedCommand": "W",
-		"Description": "Whisper a message to players very close to you",
-		"SyntaxString": "<message>"
+		"Description": "すぐ近くのプレイヤーにメッセージをささやきます",
+		"SyntaxString": "<メッセージ>"
 	},
 	{
 		"Command": "Whisper",
 		"TranslatedCommand": "Whisper",
-		"Description": "Whisper a message to players very close to you",
-		"SyntaxString": "<message>"
+		"Description": "すぐ近くのプレイヤーにメッセージをささやきます",
+		"SyntaxString": "<メッセージ>"
 	},
 	{
 		"Command": "Clanchat",
 		"TranslatedCommand": "Clanchat",
-		"Description": "Sends an OOC chat message to members in your clan",
-		"SyntaxString": "<message>"
+		"Description": "クランのメンバーにOOCチャットメッセージを送信します",
+		"SyntaxString": "<メッセージ>"
 	},
 	{
 		"Command": "Clan",
 		"TranslatedCommand": "Clan",
-		"Description": "Sends an OOC chat message to members in your clan",
-		"SyntaxString": "<message>"
+		"Description": "クランのメンバーにOOCチャットメッセージを送信します",
+		"SyntaxString": "<メッセージ>"
 	},
 	{
 		"Command": "C",
 		"TranslatedCommand": "C",
-		"Description": "Sends an OOC chat message to members in your clan",
-		"SyntaxString": "<message>"
+		"Description": "クランのメンバーにOOCチャットメッセージを送信します",
+		"SyntaxString": "<メッセージ>"
 	},
 	{
 		"Command": "M",
 		"TranslatedCommand": "M",
-		"Description": "Shouts a message over a megaphone (portable bullhorn/loudspeaker)",
-		"SyntaxString": "<message>"
+		"Description": "メガホン (携帯拡声器) でメッセージを叫びます",
+		"SyntaxString": "<メッセージ>"
 	},
 	{
 		"Command": "Megaphone",
 		"TranslatedCommand": "Megaphone",
-		"Description": "Shouts a message over a megaphone (portable bullhorn/loudspeaker)",
-		"SyntaxString": "<message>"
+		"Description": "メガホン (携帯拡声器) でメッセージを叫びます",
+		"SyntaxString": "<メッセージ>"
 	},
 	{
 		"Command": "PM",
 		"TranslatedCommand": "PM",
-		"Description": "Sends a private message to a player",
-		"SyntaxString": "<player name/id> <message>"
+		"Description": "プレイヤーにプライベートメッセージを送信します",
+		"SyntaxString": "<プレイヤー名/ID> <メッセージ>"
 	},
 	{
 		"Command": "DM",
 		"TranslatedCommand": "DM",
-		"Description": "Sends a private message to a player",
-		"SyntaxString": "<player name/id> <message>"
+		"Description": "プレイヤーにプライベートメッセージを送信します",
+		"SyntaxString": "<プレイヤー名/ID> <メッセージ>"
 	},
 	{
 		"Command": "Msg",
 		"TranslatedCommand": "Msg",
-		"Description": "Sends a private message to a player",
-		"SyntaxString": "<player name/id> <message>"
+		"Description": "プレイヤーにプライベートメッセージを送信します",
+		"SyntaxString": "<プレイヤー名/ID> <メッセージ>"
 	},
 	{
 		"Command": "Reply",
 		"TranslatedCommand": "Reply",
-		"Description": "Replies to the last private message you received",
-		"SyntaxString": "<message>"
+		"Description": "最後に受け取ったプライベートメッセージに返信します",
+		"SyntaxString": "<メッセージ>"
 	},
 	{
 		"Command": "B",
 		"TranslatedCommand": "B",
-		"Description": "Local OOC (out of character) chat, shows to players in proximity",
-		"SyntaxString": "<message>"
+		"Description": "ローカルOOC (キャラクター外) チャット。近くのプレイヤーに表示されます",
+		"SyntaxString": "<メッセージ>"
 	},
 	{
 		"Command": "O",
 		"TranslatedCommand": "O",
-		"Description": "Global OOC (out of character) chat, shows to all players",
-		"SyntaxString": "<message>"
+		"Description": "グローバルOOC (キャラクター外) チャット。全プレイヤーに表示されます",
+		"SyntaxString": "<メッセージ>"
 	},
 	{
 		"Command": "AME",
 		"TranslatedCommand": "AME",
-		"Description": "Shows a custom action message above your head",
-		"SyntaxString": "<message>"
+		"Description": "頭上にカスタムアクションメッセージを表示します",
+		"SyntaxString": "<メッセージ>"
 	},
 	{
 		"Command": "AddClan",
 		"TranslatedCommand": "AddClan",
-		"Description": "Creates an new empty, unowned clan.",
-		"SyntaxString": "<name>"
+		"Description": "オーナーのいない新しい空のクランを作成します。",
+		"SyntaxString": "<名前>"
 	},
 	{
 		"Command": "DelClan",
 		"TranslatedCommand": "DelClan",
-		"Description": "Deletes a clan by ID or name",
-		"SyntaxString": "<clan id>"
+		"Description": "IDまたは名前でクランを削除します",
+		"SyntaxString": "<クランID>"
 	},
 	{
 		"Command": "Clans",
 		"TranslatedCommand": "Clans",
-		"Description": "List clans (search by partial name, if provided)",
-		"SyntaxString": "[search text]"
+		"Description": "クランの一覧を表示します (名前の一部で検索可能)",
+		"SyntaxString": "[検索テキスト]"
 	},
 	{
 		"Command": "ClanRanks",
 		"TranslatedCommand": "ClanRanks",
-		"Description": "Shows a list of a clan's ranks",
-		"SyntaxString": "[clan name]"
+		"Description": "クランのランク一覧を表示します",
+		"SyntaxString": "[クラン名]"
 	},
 	{
 		"Command": "ClanFlags",
 		"TranslatedCommand": "ClanFlags",
-		"Description": "Shows a list of clan permission flags",
+		"Description": "クランの権限フラグの一覧を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "AddClanRank",
 		"TranslatedCommand": "AddClanRank",
-		"Description": "Adds a clan rank",
-		"SyntaxString": "<name> <level>"
+		"Description": "クランのランクを追加します",
+		"SyntaxString": "<名前> <レベル>"
 	},
 	{
 		"Command": "DelClanRank",
 		"TranslatedCommand": "DelClanRank",
-		"Description": "Removes a clan rank",
-		"SyntaxString": "<name>"
+		"Description": "クランのランクを削除します",
+		"SyntaxString": "<名前>"
 	},
 	{
 		"Command": "ClanWebhook",
 		"TranslatedCommand": "ClanWebhook",
-		"Description": "Sets a discord webhook for the clan",
-		"SyntaxString": "<url>"
+		"Description": "クランのDiscord Webhookを設定します",
+		"SyntaxString": "<URL>"
 	},
 	{
 		"Command": "ClanWebhookFlags",
 		"TranslatedCommand": "ClanWebhookFlags",
-		"Description": "Sets which events are sent to the clan's discord webhook",
-		"SyntaxString": "<flag name>"
+		"Description": "クランのDiscord Webhookに送信するイベントを設定します",
+		"SyntaxString": "<フラグ名>"
 	},
 	{
 		"Command": "ClanOwner",
 		"TranslatedCommand": "ClanOwner",
-		"Description": "Gives ownership of the clan to a player",
-		"SyntaxString": "<player name/id> <clan name/id>"
+		"Description": "クランの所有権をプレイヤーに譲渡します",
+		"SyntaxString": "<プレイヤー名/ID> <クラン名/ID>"
 	},
 	{
 		"Command": "ClanTag",
 		"TranslatedCommand": "ClanTag",
-		"Description": "Sets a clan's main tag",
-		"SyntaxString": "<tag>"
+		"Description": "クランのメインタグを設定します",
+		"SyntaxString": "<タグ>"
 	},
 	{
 		"Command": "ClanName",
 		"TranslatedCommand": "ClanName",
-		"Description": "Sets a clan's name",
-		"SyntaxString": "<name>"
+		"Description": "クランの名前を設定します",
+		"SyntaxString": "<名前>"
 	},
 	{
 		"Command": "ClanRankTag",
 		"TranslatedCommand": "ClanRankTag",
-		"Description": "Sets a clan rank's custom tag",
-		"SyntaxString": "<rank name/id> <tag>"
+		"Description": "クランランクのカスタムタグを設定します",
+		"SyntaxString": "<ランク名/ID> <タグ>"
 	},
 	{
 		"Command": "ClanRankWage",
 		"TranslatedCommand": "ClanRankWage",
-		"Description": "Sets a clan rank's pay (paid every payday from clan bank)",
-		"SyntaxString": "<rank name/id> <amount per payday>"
+		"Description": "クランランクの給料を設定します (給料日ごとにクランの銀行から支払われます)",
+		"SyntaxString": "<ランク名/ID> <給料日ごとの金額>"
 	},
 	{
 		"Command": "ClanRankPay",
 		"TranslatedCommand": "ClanRankPay",
-		"Description": "Sets a clan rank's pay (paid every payday from clan bank)",
-		"SyntaxString": "<rank name/id> <amount per payday>"
+		"Description": "クランランクの給料を設定します (給料日ごとにクランの銀行から支払われます)",
+		"SyntaxString": "<ランク名/ID> <給料日ごとの金額>"
 	},
 	{
 		"Command": "ClanRankName",
 		"TranslatedCommand": "ClanRankName",
-		"Description": "Sets a clan rank's title",
-		"SyntaxString": "<rank name/id> <new name>"
+		"Description": "クランランクの肩書きを設定します",
+		"SyntaxString": "<ランク名/ID> <新しい名前>"
 	},
 	{
 		"Command": "ClanRankLevel",
 		"TranslatedCommand": "ClanRankLevel",
-		"Description": "Sets a clan rank's level",
-		"SyntaxString": "<rank name/id> <new level>"
+		"Description": "クランランクのレベルを設定します",
+		"SyntaxString": "<ランク名/ID> <新しいレベル>"
 	},
 	{
 		"Command": "AddClanRankFlag",
 		"TranslatedCommand": "AddClanRankFlag",
-		"Description": "Gives a clan rank a clan permission.",
-		"SyntaxString": "<rank name/id> <flag name>"
+		"Description": "クランランクにクランの権限を付与します。",
+		"SyntaxString": "<ランク名/ID> <フラグ名>"
 	},
 	{
 		"Command": "ClanRankFlags",
 		"TranslatedCommand": "ClanRankFlags",
-		"Description": "Lists a clan rank's permission flags",
-		"SyntaxString": "<rank name/id>"
+		"Description": "クランランクの権限フラグを一覧表示します",
+		"SyntaxString": "<ランク名/ID>"
 	},
 	{
 		"Command": "DelClanRankFlag",
 		"TranslatedCommand": "DelClanRankFlag",
-		"Description": "Takes a clan permission from a clan rank",
-		"SyntaxString": "<rank name/id> <flag name>"
+		"Description": "クランランクからクランの権限を剥奪します",
+		"SyntaxString": "<ランク名/ID> <フラグ名>"
 	},
 	{
 		"Command": "ClanSetRank",
 		"TranslatedCommand": "ClanSetRank",
-		"Description": "Sets the rank of a clan member",
-		"SyntaxString": "<player name/id> <rank name>"
+		"Description": "クランメンバーのランクを設定します",
+		"SyntaxString": "<プレイヤー名/ID> <ランク名>"
 	},
 	{
 		"Command": "ClanRank",
 		"TranslatedCommand": "ClanRank",
-		"Description": "Sets the rank of a clan member",
-		"SyntaxString": "<player name/id> <rank name>"
+		"Description": "クランメンバーのランクを設定します",
+		"SyntaxString": "<プレイヤー名/ID> <ランク名>"
 	},
 	{
 		"Command": "ClanInvite",
 		"TranslatedCommand": "ClanInvite",
-		"Description": "Invites a player to a clan",
-		"SyntaxString": "<player name/id>"
+		"Description": "プレイヤーをクランに招待します",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "ClanHire",
 		"TranslatedCommand": "ClanHire",
-		"Description": "Invites a player to a clan",
-		"SyntaxString": "<player name/id>"
+		"Description": "プレイヤーをクランに招待します",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "ClanUninvite",
 		"TranslatedCommand": "ClanUninvite",
-		"Description": "Removes a player from their clan",
-		"SyntaxString": "<player name/id>"
+		"Description": "プレイヤーをクランから除名します",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "ClanFire",
 		"TranslatedCommand": "ClanFire",
-		"Description": "Removes a player from their clan",
-		"SyntaxString": "<player name/id>"
+		"Description": "プレイヤーをクランから除名します",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "LeaveClan",
 		"TranslatedCommand": "LeaveClan",
-		"Description": "Removes you from your clan",
+		"Description": "クランから脱退します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "QuitClan",
 		"TranslatedCommand": "QuitClan",
-		"Description": "Removes you from your clan",
+		"Description": "クランから脱退します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ClanLeave",
 		"TranslatedCommand": "ClanLeave",
-		"Description": "Removes you from your clan",
+		"Description": "クランから脱退します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ClanMembers",
 		"TranslatedCommand": "ClanMembers",
-		"Description": "Shows a list of all clan members",
+		"Description": "クランの全メンバーの一覧を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ClanInfo",
 		"TranslatedCommand": "ClanInfo",
-		"Description": "Shows information about a clan",
-		"SyntaxString": "[clan name/id]"
+		"Description": "クランの情報を表示します",
+		"SyntaxString": "[クラン名/ID]"
 	},
 	{
 		"Command": "ClanTax",
 		"TranslatedCommand": "ClanTax",
-		"Description": "Shows your clan's current tax",
+		"Description": "クランの現在の税金を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "CMDTypeEnable",
 		"TranslatedCommand": "CMDTypeEnable",
-		"Description": "Enables all commands by type.",
-		"SyntaxString": "<type>"
+		"Description": "タイプごとにすべてのコマンドを有効にします。",
+		"SyntaxString": "<タイプ>"
 	},
 	{
 		"Command": "CMDTypeDisable",
 		"TranslatedCommand": "CMDTypeDisable",
-		"Description": "Disables all commands by type.",
-		"SyntaxString": "<type>"
+		"Description": "タイプごとにすべてのコマンドを無効にします。",
+		"SyntaxString": "<タイプ>"
 	},
 	{
 		"Command": "CMDEnable",
 		"TranslatedCommand": "CMDEnable",
-		"Description": "Enable a specific command",
-		"SyntaxString": "<command>"
+		"Description": "特定のコマンドを有効にします",
+		"SyntaxString": "<コマンド>"
 	},
 	{
 		"Command": "CMDDisable",
 		"TranslatedCommand": "CMDDisable",
-		"Description": "Disables a specific command",
-		"SyntaxString": "<command>"
+		"Description": "特定のコマンドを無効にします",
+		"SyntaxString": "<コマンド>"
 	},
 	{
 		"Command": "Time",
 		"TranslatedCommand": "Time",
-		"Description": "Gets or sets the time. If setting, hours are required, minute is optional and will default to 0",
-		"SyntaxString": "<hour> [minute]"
+		"Description": "時刻を取得または設定します。設定する場合、時は必須、分は省略可能で、省略時は0になります",
+		"SyntaxString": "<時> [分]"
 	},
 	{
 		"Command": "MinuteDuration",
 		"TranslatedCommand": "MinuteDuration",
-		"Description": "Gets or sets how long a minute lasts in milliseconds. 60000 is real time.",
-		"SyntaxString": "<time in ms>"
+		"Description": "1分の長さをミリ秒単位で取得または設定します。60000でリアルタイムです。",
+		"SyntaxString": "<ミリ秒数>"
 	},
 	{
 		"Command": "Weather",
 		"TranslatedCommand": "Weather",
-		"Description": "Change the weather to specified type.",
-		"SyntaxString": "<weather id/name>"
+		"Description": "天候を指定したタイプに変更します。",
+		"SyntaxString": "<天候ID/名前>"
 	},
 	{
 		"Command": "Snow",
 		"TranslatedCommand": "Snow",
-		"Description": "Toggles winter/snow",
-		"SyntaxString": "<falling snow> <ground snow>"
+		"Description": "冬モード (雪) を切り替えます",
+		"SyntaxString": "<降雪> <積雪>"
 	},
 	{
 		"Command": "LogoGlobal",
 		"TranslatedCommand": "LogoGlobal",
-		"Description": "Toggles the corner server logo display on/off",
-		"SyntaxString": "<0/1 state>"
+		"Description": "画面隅のサーバーロゴ表示をオン/オフします",
+		"SyntaxString": "<0/1 状態>"
 	},
 	{
 		"Command": "GUIGlobal",
 		"TranslatedCommand": "GUIGlobal",
-		"Description": "Toggles server GUI on/off",
-		"SyntaxString": "<0/1 state>"
+		"Description": "サーバーGUIをオン/オフします",
+		"SyntaxString": "<0/1 状態>"
 	},
 	{
 		"Command": "GUIColours",
 		"TranslatedCommand": "GUIColours",
-		"SyntaxString": "<red> <green> <blue>"
+		"SyntaxString": "<赤> <緑> <青>"
 	},
 	{
 		"Command": "NewCharSpawn",
 		"TranslatedCommand": "NewCharSpawn",
-		"Description": "Sets the starting spawn position for new characters",
+		"Description": "新規キャラクターの初期スポーン位置を設定します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "NewCharCash",
 		"TranslatedCommand": "NewCharCash",
-		"Description": "Sets the starting money for new characters",
-		"SyntaxString": "<amount>"
+		"Description": "新規キャラクターの初期所持金を設定します",
+		"SyntaxString": "<金額>"
 	},
 	{
 		"Command": "NewCharSkin",
 		"TranslatedCommand": "NewCharSkin",
-		"Description": "Sets the default skin for new characters",
-		"SyntaxString": "[skin id]"
+		"Description": "新規キャラクターのデフォルトスキンを設定します",
+		"SyntaxString": "[スキンID]"
 	},
 	{
 		"Command": "ReloadConfig",
 		"TranslatedCommand": "ReloadConfig",
-		"Description": "Loads and applies the server configuration",
+		"Description": "サーバー設定を読み込んで適用します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ReloadEmailConfig",
 		"TranslatedCommand": "ReloadEmailConfig",
-		"Description": "Loads and applies the email configuration",
+		"Description": "メール設定を読み込んで適用します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ReloadDatabaseConfig",
 		"TranslatedCommand": "ReloadDatabaseConfig",
-		"Description": "Loads and applies the database configuration",
+		"Description": "データベース設定を読み込んで適用します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ReloadLocaleConfig",
 		"TranslatedCommand": "ReloadLocaleConfig",
-		"Description": "Loads and applies the locale configuration and texts",
+		"Description": "ロケール設定とテキストを読み込んで適用します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ReloadAccentConfig",
 		"TranslatedCommand": "ReloadAccentConfig",
-		"Description": "Loads and applies the accent configuration and texts",
+		"Description": "アクセント設定とテキストを読み込んで適用します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizBlips",
 		"TranslatedCommand": "BizBlips",
-		"Description": "Toggles all business blips on/off",
-		"SyntaxString": "<0/1 state>"
+		"Description": "すべてのビジネスのブリップをオン/オフします",
+		"SyntaxString": "<0/1 状態>"
 	},
 	{
 		"Command": "BusinessBlips",
 		"TranslatedCommand": "BusinessBlips",
-		"Description": "Toggles all business blips on/off",
-		"SyntaxString": "<0/1 state>"
+		"Description": "すべてのビジネスのブリップをオン/オフします",
+		"SyntaxString": "<0/1 状態>"
 	},
 	{
 		"Command": "HouseBlips",
 		"TranslatedCommand": "HouseBlips",
-		"Description": "Toggles all house blips on/off",
-		"SyntaxString": "<0/1 state>"
+		"Description": "すべての家のブリップをオン/オフします",
+		"SyntaxString": "<0/1 状態>"
 	},
 	{
 		"Command": "JobBlips",
 		"TranslatedCommand": "JobBlips",
-		"Description": "Toggles all job blips on/off",
-		"SyntaxString": "<0/1 state>"
+		"Description": "すべての職業のブリップをオン/オフします",
+		"SyntaxString": "<0/1 状態>"
 	},
 	{
 		"Command": "BizPickups",
 		"TranslatedCommand": "BizPickups",
-		"Description": "Toggles all business pickups on/off",
-		"SyntaxString": "<0/1 state>"
+		"Description": "すべてのビジネスのピックアップをオン/オフします",
+		"SyntaxString": "<0/1 状態>"
 	},
 	{
 		"Command": "BusinessPickups",
 		"TranslatedCommand": "BusinessPickups",
-		"Description": "Toggles all business pickups on/off",
-		"SyntaxString": "<0/1 state>"
+		"Description": "すべてのビジネスのピックアップをオン/オフします",
+		"SyntaxString": "<0/1 状態>"
 	},
 	{
 		"Command": "HousePickups",
 		"TranslatedCommand": "HousePickups",
-		"Description": "Toggles all house pickups on/off",
-		"SyntaxString": "<0/1 state>"
+		"Description": "すべての家のピックアップをオン/オフします",
+		"SyntaxString": "<0/1 状態>"
 	},
 	{
 		"Command": "JobPickups",
 		"TranslatedCommand": "JobPickups",
-		"Description": "Toggles all job pickups on/off",
-		"SyntaxString": "<0/1 state>"
+		"Description": "すべての職業のピックアップをオン/オフします",
+		"SyntaxString": "<0/1 状態>"
 	},
 	{
 		"Command": "NametagDistance",
 		"TranslatedCommand": "NametagDistance",
-		"Description": "Sets the distance at which name tags are displayed",
-		"SyntaxString": "<distance>"
+		"Description": "ネームタグが表示される距離を設定します",
+		"SyntaxString": "<距離>"
 	},
 	{
 		"Command": "Paydays",
 		"TranslatedCommand": "Paydays",
-		"Description": "Turns on/off paydays",
+		"Description": "給料日をオン/オフします",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Timecycle",
 		"TranslatedCommand": "Timecycle",
-		"Description": "Turns on/off time cycle",
+		"Description": "時間の経過をオン/オフします",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizRobberyCooldown",
 		"TranslatedCommand": "BizRobberyCooldown",
-		"Description": "Sets the business robbery cooldown time (in seconds)",
-		"SyntaxString": "<time in seconds>"
+		"Description": "ビジネス強盗のクールダウン時間を設定します (秒)",
+		"SyntaxString": "<秒数>"
 	},
 	{
 		"Command": "AdvertisementCost",
 		"TranslatedCommand": "AdvertisementCost",
-		"Description": "Sets the cost of an advertisement",
-		"SyntaxString": "<amount per ad>"
+		"Description": "広告の料金を設定します",
+		"SyntaxString": "<広告1件あたりの金額>"
 	},
 	{
 		"Command": "WordOnTheStreet",
 		"TranslatedCommand": "WordOnTheStreet",
-		"Description": "Sets the server's {ALTCOLOUR}Word on the Street{MAINCOLOUR} message",
-		"SyntaxString": "<message> (use 'none' without quotes to remove the message)"
+		"Description": "サーバーの{ALTCOLOUR}Word on the Street{MAINCOLOUR}メッセージを設定します",
+		"SyntaxString": "<メッセージ> (メッセージを削除するには 'none' を引用符なしで入力)"
 	},
 	{
 		"Command": "WOTS",
 		"TranslatedCommand": "WOTS",
-		"Description": "Sets the server's {ALTCOLOUR}Word on the Street{MAINCOLOUR} message",
-		"SyntaxString": "<message> (use 'none' without quotes to remove the message)"
+		"Description": "サーバーの{ALTCOLOUR}Word on the Street{MAINCOLOUR}メッセージを設定します",
+		"SyntaxString": "<メッセージ> (メッセージを削除するには 'none' を引用符なしで入力)"
 	},
 	{
 		"Command": "Lottery",
 		"TranslatedCommand": "Lottery",
-		"Description": "Gets or sets the lottery prize amount",
-		"SyntaxString": "[amount]"
+		"Description": "宝くじの賞金額を取得または設定します",
+		"SyntaxString": "[金額]"
 	},
 	{
 		"Command": "LotteryPrize",
 		"TranslatedCommand": "LotteryPrize",
-		"Description": "Gets or sets the lottery prize amount",
-		"SyntaxString": "[amount]"
+		"Description": "宝くじの賞金額を取得または設定します",
+		"SyntaxString": "[金額]"
 	},
 	{
 		"Command": "LotteryPrizeIncrease",
 		"TranslatedCommand": "LotteryPrizeIncrease",
-		"Description": "Gets or sets how much the lottery prize increases each time it's not won",
-		"SyntaxString": "[amount]"
+		"Description": "宝くじが当選しなかった場合に毎回増える賞金額を取得または設定します",
+		"SyntaxString": "[金額]"
 	},
 	{
 		"Command": "LotteryPrizeStart",
 		"TranslatedCommand": "LotteryPrizeStart",
-		"Description": "Gets or sets the starting lottery prize (the amount it restarts with after somebody wins it)",
-		"SyntaxString": "[amount]"
+		"Description": "宝くじの初期賞金 (誰かが当選した後に戻る金額) を取得または設定します",
+		"SyntaxString": "[金額]"
 	},
 	{
 		"Command": "LotteryPrizeMax",
 		"TranslatedCommand": "LotteryPrizeMax",
-		"Description": "Gets or sets the maximum lottery prize",
-		"SyntaxString": "[amount]"
+		"Description": "宝くじの最大賞金を取得または設定します",
+		"SyntaxString": "[金額]"
 	},
 	{
 		"Command": "DBQuery",
 		"TranslatedCommand": "DBQuery",
-		"Description": "Run a query on the database",
-		"SyntaxString": "<query>"
+		"Description": "データベースでクエリを実行します",
+		"SyntaxString": "<クエリ>"
 	},
 	{
 		"Command": "SCode",
 		"TranslatedCommand": "SCode",
-		"Description": "Execute server-side code",
-		"SyntaxString": "<code>"
+		"Description": "サーバー側のコードを実行します",
+		"SyntaxString": "<コード>"
 	},
 	{
 		"Command": "CCode",
 		"TranslatedCommand": "CCode",
-		"Description": "Execute client-side code for a player",
-		"SyntaxString": "<code>"
+		"Description": "プレイヤーのクライアント側でコードを実行します",
+		"SyntaxString": "<コード>"
 	},
 	{
 		"Command": "CCodeAll",
 		"TranslatedCommand": "CCodeAll",
-		"Description": "Execute client-side code for all players",
-		"SyntaxString": "<code>"
+		"Description": "全プレイヤーのクライアント側でコードを実行します",
+		"SyntaxString": "<コード>"
 	},
 	{
 		"Command": "GMX",
 		"TranslatedCommand": "GMX",
-		"Description": "Restart the gamemode",
+		"Description": "ゲームモードを再起動します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "SaveAll",
 		"TranslatedCommand": "SaveAll",
-		"Description": "Immediately save all data to database",
+		"Description": "すべてのデータを即座にデータベースに保存します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "DoCmd",
 		"TranslatedCommand": "DoCmd",
-		"Description": "Force a player to use a command",
-		"SyntaxString": "<player name/id> <command> [params]"
+		"Description": "プレイヤーに強制的にコマンドを使用させます",
+		"SyntaxString": "<プレイヤー名/ID> <コマンド> [パラメータ]"
 	},
 	{
 		"Command": "DoCmdAll",
 		"TranslatedCommand": "DoCmdAll",
-		"Description": "Force all players to use a command",
-		"SyntaxString": "<command> [params]"
+		"Description": "全プレイヤーに強制的にコマンドを使用させます",
+		"SyntaxString": "<コマンド> [パラメータ]"
 	},
 	{
 		"Command": "AddLogLevel",
 		"TranslatedCommand": "AddLogLevel",
-		"Description": "Enables a log level",
-		"SyntaxString": "<log level name>"
+		"Description": "ログレベルを有効にします",
+		"SyntaxString": "<ログレベル名>"
 	},
 	{
 		"Command": "DelLogLevel",
 		"TranslatedCommand": "DelLogLevel",
-		"Description": "Disables a log level",
-		"SyntaxString": "<log level name>"
+		"Description": "ログレベルを無効にします",
+		"SyntaxString": "<ログレベル名>"
 	},
 	{
 		"Command": "LogLevel",
 		"TranslatedCommand": "LogLevel",
-		"Description": "Gets the current log level",
+		"Description": "現在のログレベルを取得します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "NoSave",
 		"TranslatedCommand": "NoSave",
-		"Description": "Pauses saving to database (used for testing)",
+		"Description": "データベースへの保存を一時停止します (テスト用)",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "StreamURLAll",
 		"TranslatedCommand": "StreamURLAll",
-		"Description": "Plays a URL radio stream for all players",
-		"SyntaxString": "<url> <volume>"
+		"Description": "全プレイヤーにURLのラジオストリームを再生します",
+		"SyntaxString": "<URL> <音量>"
 	},
 	{
 		"Command": "StreamNameall",
 		"TranslatedCommand": "StreamNameall",
-		"Description": "Plays an audio file stream for all players",
-		"SyntaxString": "<name> <volume>"
+		"Description": "全プレイヤーに音声ファイルのストリームを再生します",
+		"SyntaxString": "<名前> <音量>"
 	},
 	{
 		"Command": "StreamStopAll",
 		"TranslatedCommand": "StreamStopAll",
-		"Description": "Stops the playing radio stream for all players",
+		"Description": "全プレイヤーの再生中のラジオストリームを停止します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "FixBlips",
 		"TranslatedCommand": "FixBlips",
-		"Description": "Clears and recreates all map blips",
+		"Description": "すべてのマップブリップを消去して再作成します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "FixPickups",
 		"TranslatedCommand": "FixPickups",
-		"Description": "Clears and recreates all pickups",
+		"Description": "すべてのピックアップを消去して再作成します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ResetAmbience",
 		"TranslatedCommand": "ResetAmbience",
-		"Description": "Clears all current server ambience elements (traffic, peds, etc)",
+		"Description": "現在のサーバー環境要素 (交通、歩行者など) をすべて消去します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "TestGUIPrompt",
 		"TranslatedCommand": "TestGUIPrompt",
-		"Description": "Shows a sample prompt GUI (two buttons) to a player for testing",
-		"SyntaxString": "<player name/id>"
+		"Description": "テスト用にプレイヤーにサンプルの確認GUI (ボタン2つ) を表示します",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "TestGUIInfo",
 		"TranslatedCommand": "TestGUIInfo",
-		"Description": "Shows a sample info dialog GUI to a player for testing",
-		"SyntaxString": "<player name/id>"
+		"Description": "テスト用にプレイヤーにサンプルの情報ダイアログGUIを表示します",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "TestGUIError",
 		"TranslatedCommand": "TestGUIError",
-		"Description": "Shows a sample error dialog GUI to a player for testing",
-		"SyntaxString": "<player name/id>"
+		"Description": "テスト用にプレイヤーにサンプルのエラーダイアログGUIを表示します",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "Tax",
@@ -1427,3316 +1427,3436 @@
 	{
 		"Command": "AutoDeposit",
 		"TranslatedCommand": "AutoDeposit",
-		"Description": "Sets how much percentage of your paycheck is automatically deposited into your bank account",
-		"SyntaxString": "<percentage of paycheck 0-100>"
+		"Description": "給料のうち銀行口座に自動で入金される割合を設定します",
+		"SyntaxString": "<給料の割合 0-100>"
 	},
 	{
 		"Command": "ForcePayday",
 		"TranslatedCommand": "ForcePayday",
-		"Description": "Gives a player an instant payday.",
-		"SyntaxString": "<player name/id>"
+		"Description": "プレイヤーに即座に給料日を与えます。",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "IncomeMultiplier",
 		"TranslatedCommand": "IncomeMultiplier",
-		"Description": "Multiplies gross pay by this amount. 100% adds nothing extra",
-		"SyntaxString": "<amount>"
+		"Description": "総支給額にこの値を掛けます。100%で追加なし",
+		"SyntaxString": "<金額>"
 	},
 	{
 		"Command": "Inflation",
 		"TranslatedCommand": "Inflation",
-		"Description": "Sets the server inflation (in percent). 100% is no inflation, prices are normal",
-		"SyntaxString": "<amount>"
+		"Description": "サーバーのインフレ率を設定します (パーセント)。100%でインフレなし、価格は通常どおりです",
+		"SyntaxString": "<金額>"
 	},
 	{
 		"Command": "Incomeinflation",
 		"TranslatedCommand": "Incomeinflation",
-		"Description": "Sets income inflation. 100% is no inflation, payday is normal",
-		"SyntaxString": "<amount>"
+		"Description": "収入のインフレ率を設定します。100%でインフレなし、給料は通常どおりです",
+		"SyntaxString": "<金額>"
 	},
 	{
 		"Command": "IncomeTax",
 		"TranslatedCommand": "IncomeTax",
-		"Description": "Sets the server income tax (in percent). Players will be taxed this much when getting pay",
-		"SyntaxString": "<amount>"
+		"Description": "サーバーの所得税率を設定します (パーセント)。給料を受け取る際にこの割合が課税されます",
+		"SyntaxString": "<金額>"
 	},
 	{
 		"Command": "HouseTaxAmount",
 		"TranslatedCommand": "HouseTaxAmount",
-		"Description": "Sets the base upkeep cost of a house",
-		"SyntaxString": "<amount>"
+		"Description": "家の基本維持費を設定します",
+		"SyntaxString": "<金額>"
 	},
 	{
 		"Command": "BizTaxAmount",
 		"TranslatedCommand": "BizTaxAmount",
-		"Description": "Sets the base upkeep cost of a business",
-		"SyntaxString": "<amount>"
+		"Description": "ビジネスの基本維持費を設定します",
+		"SyntaxString": "<金額>"
 	},
 	{
 		"Command": "VehTaxAmount",
 		"TranslatedCommand": "VehTaxAmount",
-		"Description": "Sets the base upkeep cost of a vehicle",
-		"SyntaxString": "<amount>"
+		"Description": "車両の基本維持費を設定します",
+		"SyntaxString": "<金額>"
 	},
 	{
 		"Command": "CurrencyString",
 		"TranslatedCommand": "CurrencyString",
-		"Description": "Sets the currency string",
-		"SyntaxString": "<string> MUST INCLUDE {AMOUNT}"
+		"Description": "通貨の文字列を設定します",
+		"SyntaxString": "<文字列> {AMOUNT} を必ず含めること"
 	},
 	{
 		"Command": "PassiveIncome",
 		"TranslatedCommand": "PassiveIncome",
-		"Description": "Sets the base upkeep cost of a vehicle",
-		"SyntaxString": "<amount>"
+		"Description": "給料日ごとに加算される受動的収入を表示または設定します",
+		"SyntaxString": "<金額>"
 	},
 	{
 		"Command": "PlrVehTax",
 		"TranslatedCommand": "PlrVehTax",
-		"Description": "Toggles tax/upkeep for player vehicles",
+		"Description": "プレイヤー車両の税金・維持費を切り替えます",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ClanVehTax",
 		"TranslatedCommand": "ClanVehTax",
-		"Description": "Toggles tax/upkeep for clan vehicles",
+		"Description": "クラン車両の税金・維持費を切り替えます",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizVehTax",
 		"TranslatedCommand": "BizVehTax",
-		"Description": "Toggles tax/upkeep for business-owned vehicles",
+		"Description": "ビジネス所有車両の税金・維持費を切り替えます",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "PlrHouseTax",
 		"TranslatedCommand": "PlrHouseTax",
-		"Description": "Toggles tax/upkeep for player houses",
+		"Description": "プレイヤーの家の税金・維持費を切り替えます",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ClanHouseTax",
 		"TranslatedCommand": "ClanHouseTax",
-		"Description": "Toggles tax/upkeep for clan houses",
+		"Description": "クランの家の税金・維持費を切り替えます",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizHouseTax",
 		"TranslatedCommand": "BizHouseTax",
-		"Description": "Toggles tax/upkeep for business-owned houses",
+		"Description": "ビジネス所有の家の税金・維持費を切り替えます",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "PlrBizTax",
 		"TranslatedCommand": "PlrBizTax",
-		"Description": "Toggles tax/upkeep for player businesses",
+		"Description": "プレイヤーのビジネスの税金・維持費を切り替えます",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ClanBizTax",
 		"TranslatedCommand": "ClanBizTax",
-		"Description": "Toggles tax/upkeep for clan businesses",
+		"Description": "クランのビジネスの税金・維持費を切り替えます",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizBiztax",
 		"TranslatedCommand": "BizBiztax",
-		"Description": "Toggles tax/upkeep for business-owned businesses",
+		"Description": "ビジネス所有のビジネスの税金・維持費を切り替えます",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "PayDay",
 		"TranslatedCommand": "PayDay",
-		"Description": "Shows information on your next pay check",
+		"Description": "次回の給料の情報を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "PayCheck",
 		"TranslatedCommand": "PayCheck",
-		"Description": "Shows information on your next pay check",
+		"Description": "次回の給料の情報を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "TestEmail",
 		"TranslatedCommand": "TestEmail",
-		"Description": "Allows a developer to test the email system",
-		"SyntaxString": "<email address>"
+		"Description": "開発者がメールシステムをテストできます",
+		"SyntaxString": "<メールアドレス>"
 	},
 	{
 		"Command": "Fish",
 		"TranslatedCommand": "Fish",
-		"Description": "Casts your fishing line into the water",
+		"Description": "釣り糸を水中に投げ入れます",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "CastLine",
 		"TranslatedCommand": "CastLine",
-		"Description": "Casts your fishing line into the water",
+		"Description": "釣り糸を水中に投げ入れます",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ResetLine",
 		"TranslatedCommand": "ResetLine",
-		"Description": "Casts your fishing line into the water",
+		"Description": "釣り糸を水中に投げ入れます",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Gate",
 		"TranslatedCommand": "Gate",
-		"Description": "Opens/closes the nearest gate",
+		"Description": "最寄りのゲートを開閉します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Door",
 		"TranslatedCommand": "Door",
-		"Description": "Opens/closes the nearest gate",
+		"Description": "最寄りのゲートを開閉します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "GateReloadAll",
 		"TranslatedCommand": "GateReloadAll",
-		"Description": "Reloads all gates",
+		"Description": "すべてのゲートを再読み込みします",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Help",
 		"TranslatedCommand": "Help",
-		"Description": "Shows help messages for information",
+		"Description": "情報のヘルプメッセージを表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Commands",
 		"TranslatedCommand": "Commands",
-		"Description": "Shows help messages for information",
+		"Description": "情報のヘルプメッセージを表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Cmds",
 		"TranslatedCommand": "Cmds",
-		"Description": "Shows help messages for information",
+		"Description": "情報のヘルプメッセージを表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Info",
 		"TranslatedCommand": "Info",
-		"Description": "Shows help messages for information",
+		"Description": "情報のヘルプメッセージを表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Veh",
 		"TranslatedCommand": "Veh",
-		"Description": "Explains how to get/buy a vehicle",
+		"Description": "車両の入手・購入方法を説明します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "V",
 		"TranslatedCommand": "V",
-		"Description": "Explains how to get/buy a vehicle",
+		"Description": "車両の入手・購入方法を説明します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Car",
 		"TranslatedCommand": "Car",
-		"Description": "Explains how to get/buy a vehicle",
+		"Description": "車両の入手・購入方法を説明します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Cars",
 		"TranslatedCommand": "Cars",
-		"Description": "Explains how to get/buy a vehicle",
+		"Description": "車両の入手・購入方法を説明します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "SpawnCar",
 		"TranslatedCommand": "SpawnCar",
-		"Description": "Explains how to get/buy a vehicle",
+		"Description": "車両の入手・購入方法を説明します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "SpawnVeh",
 		"TranslatedCommand": "SpawnVeh",
-		"Description": "Explains how to get/buy a vehicle",
+		"Description": "車両の入手・購入方法を説明します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Skin",
 		"TranslatedCommand": "Skin",
-		"Description": "Explains how to change your skin",
+		"Description": "スキンの変更方法を説明します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Skins",
 		"TranslatedCommand": "Skins",
-		"Description": "Explains how to change your skin",
+		"Description": "スキンの変更方法を説明します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Clothes",
 		"TranslatedCommand": "Clothes",
-		"Description": "Explains how to change your skin",
+		"Description": "スキンの変更方法を説明します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ChangeSkin",
 		"TranslatedCommand": "ChangeSkin",
-		"Description": "Explains how to change your skin",
+		"Description": "スキンの変更方法を説明します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "AddHouse",
 		"TranslatedCommand": "AddHouse",
-		"Description": "Creates a new house",
-		"SyntaxString": "<description>"
+		"Description": "新しい家を作成します",
+		"SyntaxString": "<説明>"
 	},
 	{
 		"Command": "DelHouse",
 		"TranslatedCommand": "DelHouse",
-		"Description": "Deletes a house",
+		"Description": "家を削除します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "HouseReloadAll",
 		"TranslatedCommand": "HouseReloadAll",
-		"Description": "Reloads all houses from the database",
+		"Description": "データベースからすべての家を再読み込みします",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "HouseInfo",
 		"TranslatedCommand": "HouseInfo",
-		"Description": "Shows a house's information",
+		"Description": "家の情報を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "HouseBuy",
 		"TranslatedCommand": "HouseBuy",
-		"Description": "Purchases a house",
+		"Description": "家を購入します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "HouseClan",
 		"TranslatedCommand": "HouseClan",
-		"Description": "Gives a house to your clan",
+		"Description": "家をクランに譲渡します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "HouseDesc",
 		"TranslatedCommand": "HouseDesc",
-		"Description": "Sets a house's description",
+		"Description": "家の説明を設定します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "HouseDelOwner",
 		"TranslatedCommand": "HouseDelOwner",
-		"Description": "Removes the owner of a house, making the house unowned",
+		"Description": "家のオーナーを削除し、所有者のいない状態にします",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "HouseOwner",
 		"TranslatedCommand": "HouseOwner",
-		"Description": "Gives a house to a player",
+		"Description": "家をプレイヤーに譲渡します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "HouseBuyprice",
 		"TranslatedCommand": "HouseBuyprice",
-		"Description": "Sets the purchase price of a house so people can buy it",
+		"Description": "家の購入価格を設定し、購入できるようにします",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "HouseRentprice",
 		"TranslatedCommand": "HouseRentprice",
-		"Description": "Sets the rent price of a house so people can rent it",
+		"Description": "家の家賃を設定し、賃貸できるようにします",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "HouseBlip",
 		"TranslatedCommand": "HouseBlip",
-		"Description": "Changes or removes a house's map icon",
-		"SyntaxString": "<type name/model id>"
+		"Description": "家のマップアイコンを変更または削除します",
+		"SyntaxString": "<タイプ名/モデルID>"
 	},
 	{
 		"Command": "HousePickup",
 		"TranslatedCommand": "HousePickup",
-		"Description": "Changes or removes a house's pickup",
-		"SyntaxString": "<type name/model id>"
+		"Description": "家のピックアップを変更または削除します",
+		"SyntaxString": "<タイプ名/モデルID>"
 	},
 	{
 		"Command": "HouseEntrance",
 		"TranslatedCommand": "HouseEntrance",
-		"Description": "Moves a house's entrance (outside/exterior location to enter the house)",
+		"Description": "家の入口 (家に入るための外側の地点) を移動します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "HouseExit",
 		"TranslatedCommand": "HouseExit",
-		"Description": "Moves a house's exit (inside/interior location to exit the house)",
+		"Description": "家の出口 (家から出るための内側の地点) を移動します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "HouseInttype",
 		"TranslatedCommand": "HouseInttype",
-		"Description": "Sets a house's interior to a pre-defined type",
-		"SyntaxString": "<interior template name/business id>"
+		"Description": "家のインテリアを定義済みのタイプに設定します",
+		"SyntaxString": "<インテリアテンプレート名/ビジネスID>"
 	},
 	{
 		"Command": "MyHouses",
 		"TranslatedCommand": "MyHouses",
-		"Description": "Shows all houses you own",
+		"Description": "所有しているすべての家を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "MyHouse",
 		"TranslatedCommand": "MyHouse",
-		"Description": "Shows all houses you own",
+		"Description": "所有しているすべての家を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ClanHouses",
 		"TranslatedCommand": "ClanHouses",
-		"Description": "Shows all houses owned by your clan",
+		"Description": "クランが所有するすべての家を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ClanHouse",
 		"TranslatedCommand": "ClanHouse",
-		"Description": "Shows all houses owned by your clan",
+		"Description": "クランが所有するすべての家を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "JobHouses",
 		"TranslatedCommand": "JobHouses",
-		"Description": "Shows all businesses owned by your job",
+		"Description": "職業が所有するすべてのビジネスを表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "JobHouse",
 		"TranslatedCommand": "JobHouse",
-		"Description": "Shows all businesses owned by your job",
+		"Description": "職業が所有するすべてのビジネスを表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "HouseScene",
 		"TranslatedCommand": "HouseScene",
-		"Description": "Sets a house's scene description (shows to player when they enter)",
-		"SyntaxString": "<new scene description>"
+		"Description": "家のシーン説明 (入場時にプレイヤーに表示) を設定します",
+		"SyntaxString": "<新しいシーンの説明>"
 	},
 	{
 		"Command": "HouseEntrancePickupDistance",
 		"TranslatedCommand": "HouseEntrancePickupDistance",
-		"Description": "Sets the distance a house's entrance pickup will be shown",
-		"SyntaxString": "<distance>"
+		"Description": "家の入口ピックアップが表示される距離を設定します",
+		"SyntaxString": "<距離>"
 	},
 	{
 		"Command": "HouseEntranceBlipDistance",
 		"TranslatedCommand": "HouseEntranceBlipDistance",
-		"Description": "Sets the distance a house's entrance blip will be shown",
-		"SyntaxString": "<distance>"
+		"Description": "家の入口ブリップが表示される距離を設定します",
+		"SyntaxString": "<距離>"
 	},
 	{
 		"Command": "I",
 		"TranslatedCommand": "I",
-		"Description": "Switches to the item in the specified slot of your inventory.",
-		"SyntaxString": "<slot id>"
+		"Description": "インベントリの指定したスロットのアイテムに切り替えます。",
+		"SyntaxString": "<スロットID>"
 	},
 	{
 		"Command": "Item",
 		"TranslatedCommand": "Item",
-		"Description": "Switches to the item in the specified slot of your inventory.",
-		"SyntaxString": "<slot id>"
+		"Description": "インベントリの指定したスロットのアイテムに切り替えます。",
+		"SyntaxString": "<スロットID>"
 	},
 	{
 		"Command": "AddGroundItem",
 		"TranslatedCommand": "AddGroundItem",
-		"Description": "Spawns a new item on the ground at your position.",
-		"SyntaxString": "<item name/id>"
+		"Description": "自分の位置の地面に新しいアイテムを出現させます。",
+		"SyntaxString": "<アイテム名/ID>"
 	},
 	{
 		"Command": "AddItem",
 		"TranslatedCommand": "AddItem",
-		"Description": "Spawns a new item in your hotbar inventory.",
-		"SyntaxString": "<item name/id>"
+		"Description": "ホットバーのインベントリに新しいアイテムを出現させます。",
+		"SyntaxString": "<アイテム名/ID>"
 	},
 	{
 		"Command": "AddCrateOfItems",
 		"TranslatedCommand": "AddCrateOfItems",
-		"Description": "Spawns a crate filled with items in your inventory.",
-		"SyntaxString": "<item name/id> <value> <amount>"
+		"Description": "インベントリにアイテムが詰まった木箱を出現させます。",
+		"SyntaxString": "<アイテム名/ID> <値> <数量>"
 	},
 	{
 		"Command": "DelGroundItem",
 		"TranslatedCommand": "DelGroundItem",
-		"Description": "Destroys the nearest item on the ground.",
+		"Description": "地面にある最寄りのアイテムを破棄します。",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Pickup",
 		"TranslatedCommand": "Pickup",
-		"Description": "Picks up the nearest item.",
+		"Description": "最寄りのアイテムを拾います。",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Drop",
 		"TranslatedCommand": "Drop",
-		"Description": "Drops your currently equipped item or the item in the specified slot",
-		"SyntaxString": "[slot]"
+		"Description": "現在装備中のアイテム、または指定したスロットのアイテムを捨てます",
+		"SyntaxString": "[スロット]"
 	},
 	{
 		"Command": "Put",
 		"TranslatedCommand": "Put",
-		"Description": "Puts an item from your inventory into the nearest item place (Vehicle trunk/dash, house, business, etc)",
-		"SyntaxString": "[slot]"
+		"Description": "インベントリのアイテムを最寄りの保管場所 (車両のトランク/ダッシュボード、家、ビジネスなど) に入れます",
+		"SyntaxString": "[スロット]"
 	},
 	{
 		"Command": "Take",
 		"TranslatedCommand": "Take",
-		"Description": "Takes an item from the nearest item place (Vehicle trunk, dash, house, business, etc)",
-		"SyntaxString": "[slot]"
+		"Description": "最寄りの保管場所 (車両のトランク、ダッシュボード、家、ビジネスなど) からアイテムを取り出します",
+		"SyntaxString": "[スロット]"
 	},
 	{
 		"Command": "Use",
 		"TranslatedCommand": "Use",
-		"Description": "Uses the currently equipped item",
+		"Description": "現在装備中のアイテムを使用します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Inv",
 		"TranslatedCommand": "Inv",
-		"Description": "Shows the items in your inventory",
+		"Description": "インベントリのアイテムを表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Inventory",
 		"TranslatedCommand": "Inventory",
-		"Description": "Shows the items in your inventory",
+		"Description": "インベントリのアイテムを表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ItemStorage",
 		"TranslatedCommand": "ItemStorage",
-		"Description": "Shows the items stored in a container item",
+		"Description": "コンテナアイテムに保管されているアイテムを表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehTrunk",
 		"TranslatedCommand": "VehTrunk",
-		"Description": "Shows the items in a vehicle's trunk",
+		"Description": "車両のトランクのアイテムを表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehDash",
 		"TranslatedCommand": "VehDash",
-		"Description": "Shows the items in a vehicle's dash compartment (inside)",
+		"Description": "車両のダッシュボード収納 (車内) のアイテムを表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "HouseItems",
 		"TranslatedCommand": "HouseItems",
-		"Description": "Shows the items in the house's storage",
+		"Description": "家の収納のアイテムを表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizStorage",
 		"TranslatedCommand": "BizStorage",
-		"Description": "Shows the items in the business's extra storage (not buyable)",
+		"Description": "ビジネスの追加倉庫 (購入不可) のアイテムを表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizFloor",
 		"TranslatedCommand": "BizFloor",
-		"Description": "Shows the items that can be bought from the business",
+		"Description": "ビジネスで購入できるアイテムを表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BusinessStorage",
 		"TranslatedCommand": "BusinessStorage",
-		"Description": "Shows the items in the business's extra storage (not buyable)",
+		"Description": "ビジネスの追加倉庫 (購入不可) のアイテムを表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BusinessFloor",
 		"TranslatedCommand": "BusinessFloor",
-		"Description": "Shows the items that can be bought from the business",
+		"Description": "ビジネスで購入できるアイテムを表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BuyList",
 		"TranslatedCommand": "BuyList",
-		"Description": "Shows the items that can be bought from the business",
+		"Description": "ビジネスで購入できるアイテムを表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Power",
 		"TranslatedCommand": "Power",
-		"Description": "Turns on or off an item",
+		"Description": "アイテムのオン/オフを切り替えます",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Radio",
 		"TranslatedCommand": "Radio",
-		"Description": "Chat over a radio (Vehicle radio or item)",
+		"Description": "無線 (車両無線またはアイテム) で会話します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "R",
 		"TranslatedCommand": "R",
-		"Description": "Chat over a radio (Vehicle radio or item)",
+		"Description": "無線 (車両無線またはアイテム) で会話します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ItemTypes",
 		"TranslatedCommand": "ItemTypes",
-		"Description": "Shows a list of all item types",
+		"Description": "すべてのアイテムタイプの一覧を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "AddItemType",
 		"TranslatedCommand": "AddItemType",
-		"Description": "Adds a new item type",
-		"SyntaxString": "<name>"
+		"Description": "新しいアイテムタイプを追加します",
+		"SyntaxString": "<名前>"
 	},
 	{
 		"Command": "ItemTypeInfo",
 		"TranslatedCommand": "ItemTypeInfo",
-		"Description": "Shows information about a type of item",
-		"SyntaxString": "<item type name/id>"
+		"Description": "アイテムタイプの情報を表示します",
+		"SyntaxString": "<アイテムタイプ名/ID>"
 	},
 	{
 		"Command": "ItemTypeName",
 		"TranslatedCommand": "ItemTypeName",
-		"Description": "Sets an item type's use-type (what kind of action is performed when using it)",
-		"SyntaxString": "<item type> <new name>"
+		"Description": "アイテムタイプの使用タイプ (使用時に実行されるアクションの種類) を設定します",
+		"SyntaxString": "<アイテムタイプ> <新しい名前>"
 	},
 	{
 		"Command": "ItemTypeUseType",
 		"TranslatedCommand": "ItemTypeUseType",
-		"Description": "Sets an item type's use-type (what kind of action is performed when using it)",
-		"SyntaxString": "<item type> <use type>"
+		"Description": "アイテムタイプの使用タイプ (使用時に実行されるアクションの種類) を設定します",
+		"SyntaxString": "<アイテムタイプ> <使用タイプ>"
 	},
 	{
 		"Command": "ItemTypeUseID",
 		"TranslatedCommand": "ItemTypeUseID",
-		"Description": "Sets an item type's use-id. Used for needed numbers like weapon IDs or other item types",
-		"SyntaxString": "<item type> <use id>"
+		"Description": "アイテムタイプの使用IDを設定します。武器IDや他のアイテムタイプなど、必要な数値に使用されます",
+		"SyntaxString": "<アイテムタイプ> <使用ID>"
 	},
 	{
 		"Command": "ItemTypeUseValue",
 		"TranslatedCommand": "ItemTypeUseValue",
-		"Description": "Sets an item type's use-value (how much gets subtracted when using it)",
-		"SyntaxString": "<item type> <use value>"
+		"Description": "アイテムタイプの使用値 (使用時に減る量) を設定します",
+		"SyntaxString": "<アイテムタイプ> <使用値>"
 	},
 	{
 		"Command": "ItemTypeUseVal",
 		"TranslatedCommand": "ItemTypeUseVal",
-		"Description": "Sets an item type's use-value (how much gets subtracted when using it)",
-		"SyntaxString": "<item type> <use value>"
+		"Description": "アイテムタイプの使用値 (使用時に減る量) を設定します",
+		"SyntaxString": "<アイテムタイプ> <使用値>"
 	},
 	{
 		"Command": "ItemTypeOrderPrice",
 		"TranslatedCommand": "ItemTypeOrderPrice",
-		"Description": "Sets an item type's order price (base price when ordering for a business",
-		"SyntaxString": "<item type> <order price>"
+		"Description": "アイテムタイプの発注価格 (ビジネスが発注する際の基本価格) を設定します",
+		"SyntaxString": "<アイテムタイプ> <発注価格>"
 	},
 	{
 		"Command": "ItemTypeOrderValue",
 		"TranslatedCommand": "ItemTypeOrderValue",
-		"Description": "Sets an item type's default value when being ordered by a business",
-		"SyntaxString": "<item type> <default value>"
+		"Description": "ビジネスが発注する際のアイテムタイプのデフォルト値を設定します",
+		"SyntaxString": "<アイテムタイプ> <デフォルト値>"
 	},
 	{
 		"Command": "ItemTypeOrderVal",
 		"TranslatedCommand": "ItemTypeOrderVal",
-		"Description": "Sets an item type's default value when being ordered by a business",
-		"SyntaxString": "<item type> <default value>"
+		"Description": "ビジネスが発注する際のアイテムタイプのデフォルト値を設定します",
+		"SyntaxString": "<アイテムタイプ> <デフォルト値>"
 	},
 	{
 		"Command": "ItemTypeRiskMultiplier",
 		"TranslatedCommand": "ItemTypeRiskMultiplier",
-		"Description": "Sets an item type's risk multiplayer (higher value for more dangerous or rare illegal items)",
-		"SyntaxString": "<item type> <risk multiplier>"
+		"Description": "アイテムタイプのリスク倍率を設定します (危険なアイテムや希少な違法アイテムほど高い値)",
+		"SyntaxString": "<アイテムタイプ> <リスク倍率>"
 	},
 	{
 		"Command": "ItemTypeRiskMult",
 		"TranslatedCommand": "ItemTypeRiskMult",
-		"Description": "Sets an item type's risk multiplayer (higher value for more dangerous or rare illegal items)",
-		"SyntaxString": "<item type> <risk multiplier>"
+		"Description": "アイテムタイプのリスク倍率を設定します (危険なアイテムや希少な違法アイテムほど高い値)",
+		"SyntaxString": "<アイテムタイプ> <リスク倍率>"
 	},
 	{
 		"Command": "ItemTypeEnabled",
 		"TranslatedCommand": "ItemTypeEnabled",
-		"Description": "Toggles an item type on or off (if off, any items with that type can't be interacted with)",
-		"SyntaxString": "<item type>"
+		"Description": "アイテムタイプのオン/オフを切り替えます (オフの場合、そのタイプのアイテムは操作できません)",
+		"SyntaxString": "<アイテムタイプ>"
 	},
 	{
 		"Command": "ItemTypeDropType",
 		"TranslatedCommand": "ItemTypeDropType",
-		"Description": "Sets an item type's type of drop. When dropping the item, the server creates: none, object, pickup, or destroys the item",
-		"SyntaxString": "<item type> <object name/id>"
+		"Description": "アイテムタイプのドロップ方式を設定します。アイテムを捨てた時、サーバーは none、object、pickup のいずれかを作成するか、アイテムを破棄します",
+		"SyntaxString": "<アイテムタイプ> <オブジェクト名/ID>"
 	},
 	{
 		"Command": "ItemTypeDropModel",
 		"TranslatedCommand": "ItemTypeDropModel",
-		"Description": "Sets the drop model for the object of an item type when dropped",
-		"SyntaxString": "<item type> <object name/id>"
+		"Description": "アイテムタイプを捨てた時のオブジェクトのドロップモデルを設定します",
+		"SyntaxString": "<アイテムタイプ> <オブジェクト名/ID>"
 	},
 	{
 		"Command": "ItemTypeDropPosition",
 		"TranslatedCommand": "ItemTypeDropPosition",
-		"Description": "Sets the offset position for the object of an item type when dropped",
-		"SyntaxString": "<item type> [x] [y] [z]"
+		"Description": "アイテムタイプを捨てた時のオブジェクトのオフセット位置を設定します",
+		"SyntaxString": "<アイテムタイプ> [x] [y] [z]"
 	},
 	{
 		"Command": "ItemTypeDropPos",
 		"TranslatedCommand": "ItemTypeDropPos",
-		"Description": "Sets the offset position for the object of an item type when dropped",
-		"SyntaxString": "<item type> [x] [y] [z]"
+		"Description": "アイテムタイプを捨てた時のオブジェクトのオフセット位置を設定します",
+		"SyntaxString": "<アイテムタイプ> [x] [y] [z]"
 	},
 	{
 		"Command": "ItemTypeDropRotation",
 		"TranslatedCommand": "ItemTypeDropRotation",
-		"Description": "Sets the rotation for the object of an item type when dropped",
-		"SyntaxString": "<item type> [x] [y] [z]"
+		"Description": "アイテムタイプを捨てた時のオブジェクトの回転を設定します",
+		"SyntaxString": "<アイテムタイプ> [x] [y] [z]"
 	},
 	{
 		"Command": "ItemTypeDropRot",
 		"TranslatedCommand": "ItemTypeDropRot",
-		"Description": "Sets the rotation for the object of an item type when dropped",
-		"SyntaxString": "<item type> [x] [y] [z]"
+		"Description": "アイテムタイプを捨てた時のオブジェクトの回転を設定します",
+		"SyntaxString": "<アイテムタイプ> [x] [y] [z]"
 	},
 	{
 		"Command": "ItemTypeDropScale",
 		"TranslatedCommand": "ItemTypeDropScale",
-		"Description": "Sets the scale for the object of an item type when dropped",
-		"SyntaxString": "<item type> [x] [y] [z]"
+		"Description": "アイテムタイプを捨てた時のオブジェクトのスケールを設定します",
+		"SyntaxString": "<アイテムタイプ> [x] [y] [z]"
 	},
 	{
 		"Command": "ItemTypeDropFrontDistance",
 		"TranslatedCommand": "ItemTypeDropFrontDistance",
-		"Description": "Sets how far in front of a player an item type will be dropped",
-		"SyntaxString": "<item type> <distance>"
+		"Description": "アイテムタイプをプレイヤーの前方どれくらいの距離に落とすかを設定します",
+		"SyntaxString": "<アイテムタイプ> <距離>"
 	},
 	{
 		"Command": "ItemTypeDropFrontDist",
 		"TranslatedCommand": "ItemTypeDropFrontDist",
-		"Description": "Sets how far in front of a player an item type will be dropped",
-		"SyntaxString": "<item type> <distance>"
+		"Description": "アイテムタイプをプレイヤーの前方どれくらいの距離に落とすかを設定します",
+		"SyntaxString": "<アイテムタイプ> <距離>"
 	},
 	{
 		"Command": "ItemTypeMaxValue",
 		"TranslatedCommand": "ItemTypeMaxValue",
-		"Description": "Sets the maximum value an item type can have",
-		"SyntaxString": "<item type> <max value>"
+		"Description": "アイテムタイプが持てる最大値を設定します",
+		"SyntaxString": "<アイテムタイプ> <最大値>"
 	},
 	{
 		"Command": "ItemTypeMaxVal",
 		"TranslatedCommand": "ItemTypeMaxVal",
-		"Description": "Sets the maximum value an item type can have",
-		"SyntaxString": "<item type> <max value>"
+		"Description": "アイテムタイプが持てる最大値を設定します",
+		"SyntaxString": "<アイテムタイプ> <最大値>"
 	},
 	{
 		"Command": "ItemTypeMass",
 		"TranslatedCommand": "ItemTypeMass",
-		"Description": "Sets the item type's size",
-		"SyntaxString": "<item type> <mass>"
+		"Description": "アイテムタイプのサイズを設定します",
+		"SyntaxString": "<アイテムタイプ> <質量>"
 	},
 	{
 		"Command": "ItemTypeCapacity",
 		"TranslatedCommand": "ItemTypeCapacity",
-		"Description": "Sets an item type's capacity (how much it can hold)",
-		"SyntaxString": "<item type> <capacity>"
+		"Description": "アイテムタイプの容量 (収納できる量) を設定します",
+		"SyntaxString": "<アイテムタイプ> <容量>"
 	},
 	{
 		"Command": "ItemTypeAnimUse",
 		"TranslatedCommand": "ItemTypeAnimUse",
-		"Description": "Sets which animation a player plays when using the item",
-		"SyntaxString": "<item type> <animation name/id>"
+		"Description": "アイテム使用時にプレイヤーが再生するアニメーションを設定します",
+		"SyntaxString": "<アイテムタイプ> <アニメーション名/ID>"
 	},
 	{
 		"Command": "ItemTypeAnimSwitch",
 		"TranslatedCommand": "ItemTypeAnimSwitch",
-		"Description": "Sets which animation a player plays when switching to the item",
-		"SyntaxString": "<item type> <animation name/id>"
+		"Description": "アイテムに切り替える時にプレイヤーが再生するアニメーションを設定します",
+		"SyntaxString": "<アイテムタイプ> <アニメーション名/ID>"
 	},
 	{
 		"Command": "ItemTypeAnimPut",
 		"TranslatedCommand": "ItemTypeAnimPut",
-		"Description": "Sets which animation a player plays when putting the item into something",
-		"SyntaxString": "<item type> <animation name/id>"
+		"Description": "アイテムを何かに入れる時にプレイヤーが再生するアニメーションを設定します",
+		"SyntaxString": "<アイテムタイプ> <アニメーション名/ID>"
 	},
 	{
 		"Command": "ItemTypeAnimTake",
 		"TranslatedCommand": "ItemTypeAnimTake",
-		"Description": "Sets which animation a player plays when taking the item out of something",
-		"SyntaxString": "<item type> <animation name/id>"
+		"Description": "アイテムを何かから取り出す時にプレイヤーが再生するアニメーションを設定します",
+		"SyntaxString": "<アイテムタイプ> <アニメーション名/ID>"
 	},
 	{
 		"Command": "ItemTypeAnimDrop",
 		"TranslatedCommand": "ItemTypeAnimDrop",
-		"Description": "Sets which animation a player plays when dropping the item",
-		"SyntaxString": "<item type> <animation name/id>"
+		"Description": "アイテムを捨てる時にプレイヤーが再生するアニメーションを設定します",
+		"SyntaxString": "<アイテムタイプ> <アニメーション名/ID>"
 	},
 	{
 		"Command": "ItemTypeAnimPickup",
 		"TranslatedCommand": "ItemTypeAnimPickup",
-		"Description": "Sets which animation a player plays when picking up the item",
-		"SyntaxString": "<item type> <animation name/id>"
+		"Description": "アイテムを拾う時にプレイヤーが再生するアニメーションを設定します",
+		"SyntaxString": "<アイテムタイプ> <アニメーション名/ID>"
 	},
 	{
 		"Command": "ItemTypeTimeUse",
 		"TranslatedCommand": "ItemTypeTimeUse",
-		"Description": "Sets how much time to use the item",
-		"SyntaxString": "<item type> <animation name/id>"
+		"Description": "アイテムの使用にかかる時間を設定します",
+		"SyntaxString": "<アイテムタイプ> <アニメーション名/ID>"
 	},
 	{
 		"Command": "ItemTypeTimeSwitch",
 		"TranslatedCommand": "ItemTypeTimeSwitch",
-		"Description": "Sets how much time to switch to the item",
-		"SyntaxString": "<item type> <animation name/id>"
+		"Description": "アイテムへの切り替えにかかる時間を設定します",
+		"SyntaxString": "<アイテムタイプ> <アニメーション名/ID>"
 	},
 	{
 		"Command": "ItemTypeTimePut",
 		"TranslatedCommand": "ItemTypeTimePut",
-		"Description": "Sets how much time to put the item into something",
-		"SyntaxString": "<item type> <animation name/id>"
+		"Description": "アイテムを何かに入れるのにかかる時間を設定します",
+		"SyntaxString": "<アイテムタイプ> <アニメーション名/ID>"
 	},
 	{
 		"Command": "ItemTypeTimeTake",
 		"TranslatedCommand": "ItemTypeTimeTake",
-		"Description": "Sets how much time to take the item out of something",
-		"SyntaxString": "<item type> <animation name/id>"
+		"Description": "アイテムを何かから取り出すのにかかる時間を設定します",
+		"SyntaxString": "<アイテムタイプ> <アニメーション名/ID>"
 	},
 	{
 		"Command": "ItemTypeTimeDrop",
 		"TranslatedCommand": "ItemTypeTimeDrop",
-		"Description": "Sets how much time to drop the item",
-		"SyntaxString": "<item type> <animation name/id>"
+		"Description": "アイテムを捨てるのにかかる時間を設定します",
+		"SyntaxString": "<アイテムタイプ> <アニメーション名/ID>"
 	},
 	{
 		"Command": "ItemTypeTimePickup",
 		"TranslatedCommand": "ItemTypeTimePickup",
-		"Description": "Sets how much time to pick up the item",
-		"SyntaxString": "<item type> <animation name/id>"
+		"Description": "アイテムを拾うのにかかる時間を設定します",
+		"SyntaxString": "<アイテムタイプ> <アニメーション名/ID>"
 	},
 	{
 		"Command": "ItemTypeAddIngredient",
 		"TranslatedCommand": "ItemTypeAddIngredient",
-		"Description": "Modifies the item type's recipe, adding a new ingredient required to craft the item",
-		"SyntaxString": "<item type> <ingredient item type name/id>"
+		"Description": "アイテムタイプのレシピを変更し、アイテムの作成に必要な材料を追加します",
+		"SyntaxString": "<アイテムタイプ> <材料アイテムタイプ名/ID>"
 	},
 	{
 		"Command": "DelPlrItem",
 		"TranslatedCommand": "DelPlrItem",
-		"Description": "Removes an item by slot from a player's personal inventory",
-		"SyntaxString": "<player name/id> <item slot>"
+		"Description": "プレイヤーの個人インベントリからスロット指定でアイテムを削除します",
+		"SyntaxString": "<プレイヤー名/ID> <アイテムスロット>"
 	},
 	{
 		"Command": "DelPlrItems",
 		"TranslatedCommand": "DelPlrItems",
-		"Description": "Removes all items from a player's personal inventory",
-		"SyntaxString": "<player name/id>"
+		"Description": "プレイヤーの個人インベントリからすべてのアイテムを削除します",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "TakeJob",
 		"TranslatedCommand": "TakeJob",
-		"Description": "Gives you the job",
+		"Description": "その職業に就きます",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "StartWork",
 		"TranslatedCommand": "StartWork",
-		"Description": "Start working at your job (use at a job location or near a job vehicle)",
+		"Description": "職業の勤務を開始します (職業の地点または職業車両の近くで使用)",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "StopWork",
 		"TranslatedCommand": "StopWork",
-		"Description": "Stop working at your job",
+		"Description": "職業の勤務を終了します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "StartJob",
 		"TranslatedCommand": "StartJob",
-		"Description": "Start working at your job (use at a job location or near a job vehicle)",
+		"Description": "職業の勤務を開始します (職業の地点または職業車両の近くで使用)",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "StopJob",
 		"TranslatedCommand": "StopJob",
-		"Description": "Stop working at your job",
+		"Description": "職業の勤務を終了します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "QuitJob",
 		"TranslatedCommand": "QuitJob",
-		"Description": "Leave your job and be unemployed",
+		"Description": "職業を辞めて無職になります",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Uniform",
 		"TranslatedCommand": "Uniform",
-		"Description": "Use a job uniform",
-		"SyntaxString": "[uniform]"
+		"Description": "職業の制服を着用します",
+		"SyntaxString": "[制服]"
 	},
 	{
 		"Command": "Equip",
 		"TranslatedCommand": "Equip",
-		"Description": "Get equipment for your job",
-		"SyntaxString": "[equipment]"
+		"Description": "職業の装備を受け取ります",
+		"SyntaxString": "[装備]"
 	},
 	{
 		"Command": "Jobs",
 		"TranslatedCommand": "Jobs",
-		"Description": "Shows a list of all jobs",
+		"Description": "すべての職業の一覧を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "JobList",
 		"TranslatedCommand": "JobList",
-		"Description": "Shows a list of all jobs",
+		"Description": "すべての職業の一覧を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Department",
 		"TranslatedCommand": "Department",
-		"Description": "Communicate with all emergency services (radio must be on and able to transmit)",
-		"SyntaxString": "<message>"
+		"Description": "すべての緊急サービスと交信します (無線がオンで送信可能である必要があります)",
+		"SyntaxString": "<メッセージ>"
 	},
 	{
 		"Command": "D",
 		"TranslatedCommand": "D",
-		"Description": "Communicate with all emergency services (radio must be on and able to transmit)",
-		"SyntaxString": "<message>"
+		"Description": "すべての緊急サービスと交信します (無線がオンで送信可能である必要があります)",
+		"SyntaxString": "<メッセージ>"
 	},
 	{
 		"Command": "Fine",
 		"TranslatedCommand": "Fine",
-		"Description": "Searches a person",
+		"Description": "人物を所持品検査します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "StartRoute",
 		"TranslatedCommand": "StartRoute",
-		"Description": "Starts a job route. A vehicle might be required.",
+		"Description": "職業ルートを開始します。車両が必要な場合があります。",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "StopRoute",
 		"TranslatedCommand": "StopRoute",
-		"Description": "Stops a job route.",
+		"Description": "職業ルートを終了します。",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "AddJob",
 		"TranslatedCommand": "AddJob",
-		"Description": "Creates a new job",
-		"SyntaxString": "<name>"
+		"Description": "新しい職業を作成します",
+		"SyntaxString": "<名前>"
 	},
 	{
 		"Command": "AddJobLoc",
 		"TranslatedCommand": "AddJobLoc",
-		"Description": "Creates a new job location",
-		"SyntaxString": "<job name/id>"
+		"Description": "新しい職業の地点を作成します",
+		"SyntaxString": "<職業名/ID>"
 	},
 	{
 		"Command": "AddJobLocation",
 		"TranslatedCommand": "AddJobLocation",
-		"Description": "Creates a new job location",
-		"SyntaxString": "<job name/id>"
+		"Description": "新しい職業の地点を作成します",
+		"SyntaxString": "<職業名/ID>"
 	},
 	{
 		"Command": "AddJobuniform",
 		"TranslatedCommand": "AddJobuniform",
-		"Description": "Creates a new job uniform",
-		"SyntaxString": "<job name/id> <skin name/id>"
+		"Description": "新しい職業の制服を作成します",
+		"SyntaxString": "<職業名/ID> <スキン名/ID>"
 	},
 	{
 		"Command": "DelJobLoc",
 		"TranslatedCommand": "DelJobLoc",
-		"Description": "Deletes a job location",
+		"Description": "職業の地点を削除します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "DelJobLocation",
 		"TranslatedCommand": "DelJobLocation",
-		"Description": "Deletes a job location",
+		"Description": "職業の地点を削除します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "DelJobUniform",
 		"TranslatedCommand": "DelJobUniform",
-		"Description": "Deletes a job uniform",
-		"SyntaxString": "<job name/id> <skin name/id>"
+		"Description": "職業の制服を削除します",
+		"SyntaxString": "<職業名/ID> <スキン名/ID>"
 	},
 	{
 		"Command": "AddJobRoute",
 		"TranslatedCommand": "AddJobRoute",
-		"Description": "Creates a new job route",
-		"SyntaxString": "<name>"
+		"Description": "新しい職業ルートを作成します",
+		"SyntaxString": "<名前>"
 	},
 	{
 		"Command": "AddJobRouteLoc",
 		"TranslatedCommand": "AddJobRouteLoc",
-		"Description": "Creates a new location on a job route",
-		"SyntaxString": "<name>"
+		"Description": "職業ルートに新しい地点を作成します",
+		"SyntaxString": "<名前>"
 	},
 	{
 		"Command": "AddJobRouteLocation",
 		"TranslatedCommand": "AddJobRouteLocation",
-		"Description": "Creates a new location on a job route",
-		"SyntaxString": "<name>"
+		"Description": "職業ルートに新しい地点を作成します",
+		"SyntaxString": "<名前>"
 	},
 	{
 		"Command": "DelJobRoute",
 		"TranslatedCommand": "DelJobRoute",
-		"Description": "Deletes a job route",
+		"Description": "職業ルートを削除します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "DelJobRouteLoc",
 		"TranslatedCommand": "DelJobRouteLoc",
-		"Description": "Deletes a location on a job route",
+		"Description": "職業ルートの地点を削除します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "DelJobRouteLocation",
 		"TranslatedCommand": "DelJobRouteLocation",
-		"Description": "Deletes a location on a job route",
+		"Description": "職業ルートの地点を削除します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "AddJobEquip",
 		"TranslatedCommand": "AddJobEquip",
-		"Description": "Creates a new job equipment loadout",
-		"SyntaxString": "<name>"
+		"Description": "新しい職業の装備セットを作成します",
+		"SyntaxString": "<名前>"
 	},
 	{
 		"Command": "DelJobEquip",
 		"TranslatedCommand": "DelJobEquip",
-		"Description": "Deletes a job equipment loadout",
-		"SyntaxString": "<name>"
+		"Description": "職業の装備セットを削除します",
+		"SyntaxString": "<名前>"
 	},
 	{
 		"Command": "AddJobEquipItem",
 		"TranslatedCommand": "AddJobEquipItem",
-		"Description": "Adds an item to a job equipment loadout",
-		"SyntaxString": "<item name>"
+		"Description": "職業の装備セットにアイテムを追加します",
+		"SyntaxString": "<アイテム名>"
 	},
 	{
 		"Command": "DelJobEquipItem",
 		"TranslatedCommand": "DelJobEquipItem",
-		"Description": "Removes an item from a job equipment loadout",
-		"SyntaxString": "<item slot>"
+		"Description": "職業の装備セットからアイテムを削除します",
+		"SyntaxString": "<アイテムスロット>"
 	},
 	{
 		"Command": "JobUniformName",
 		"TranslatedCommand": "JobUniformName",
-		"Description": "Sets a job uniform's name",
-		"SyntaxString": "<uniform id> <name>"
+		"Description": "職業の制服の名前を設定します",
+		"SyntaxString": "<制服ID> <名前>"
 	},
 	{
 		"Command": "JobUniformRank",
 		"TranslatedCommand": "JobUniformRank",
-		"Description": "Sets the minimum rank that can use the job uniform",
-		"SyntaxString": "<uniform id> <rank level>"
+		"Description": "職業の制服を使用できる最低ランクを設定します",
+		"SyntaxString": "<制服ID> <ランクレベル>"
 	},
 	{
 		"Command": "JobColour",
 		"TranslatedCommand": "JobColour",
-		"Description": "Sets a job's colour (for coloured names in chat and player list)",
-		"SyntaxString": "<job id/name> <red> <green> <blue>"
+		"Description": "職業の色を設定します (チャットとプレイヤーリストの名前の色)",
+		"SyntaxString": "<職業ID/名前> <赤> <緑> <青>"
 	},
 	{
 		"Command": "JobName",
 		"TranslatedCommand": "JobName",
-		"Description": "Sets a job's name",
-		"SyntaxString": "<new name>"
+		"Description": "職業の名前を設定します",
+		"SyntaxString": "<新しい名前>"
 	},
 	{
 		"Command": "JobBlip",
 		"TranslatedCommand": "JobBlip",
-		"Description": "Sets a job's map icon",
-		"SyntaxString": "<job id/name> <blip id/name>"
+		"Description": "職業のマップアイコンを設定します",
+		"SyntaxString": "<職業ID/名前> <ブリップID/名前>"
 	},
 	{
 		"Command": "JobPickup",
 		"TranslatedCommand": "JobPickup",
-		"Description": "Sets the type of world icon for a job",
-		"SyntaxString": "<job id/name> <pickup id/name>"
+		"Description": "職業のワールドアイコンのタイプを設定します",
+		"SyntaxString": "<職業ID/名前> <ピックアップID/名前>"
 	},
 	{
 		"Command": "JobWL",
 		"TranslatedCommand": "JobWL",
-		"Description": "Sets whether a job is whitelisted or not. Only players on the whitelist can use the job.",
-		"SyntaxString": "[job name/id]"
+		"Description": "職業をホワイトリスト制にするかを設定します。ホワイトリストに登録されたプレイヤーのみ職業を利用できます。",
+		"SyntaxString": "[職業名/ID]"
 	},
 	{
 		"Command": "JobWhiteList",
 		"TranslatedCommand": "JobWhiteList",
-		"Description": "Sets whether a job is whitelisted or not. Only players on the whitelist can use the job.",
-		"SyntaxString": "[job name/id]"
+		"Description": "職業をホワイトリスト制にするかを設定します。ホワイトリストに登録されたプレイヤーのみ職業を利用できます。",
+		"SyntaxString": "[職業名/ID]"
 	},
 	{
 		"Command": "JobBlackList",
 		"TranslatedCommand": "JobBlackList",
-		"Description": "Sets whether a job is blacklisted or not. Players on the blacklist can't use the job.",
-		"SyntaxString": "[job name/id]"
+		"Description": "職業をブラックリスト制にするかを設定します。ブラックリストに登録されたプレイヤーは職業を利用できません。",
+		"SyntaxString": "[職業名/ID]"
 	},
 	{
 		"Command": "JobBL",
 		"TranslatedCommand": "JobBL",
-		"Description": "Sets whether a job is blacklisted or not. Players on the blacklist can't use the job.",
-		"SyntaxString": "[job name/id]"
+		"Description": "職業をブラックリスト制にするかを設定します。ブラックリストに登録されたプレイヤーは職業を利用できません。",
+		"SyntaxString": "[職業名/ID]"
 	},
 	{
 		"Command": "JobEnabled",
 		"TranslatedCommand": "JobEnabled",
-		"Description": "Sets whether a job is enabled or not. If disabled, no players can use the job.",
-		"SyntaxString": "[job name/id]"
+		"Description": "職業を有効にするかを設定します。無効の場合、どのプレイヤーも職業を利用できません。",
+		"SyntaxString": "[職業名/ID]"
 	},
 	{
 		"Command": "JobAddPlayerWL",
 		"TranslatedCommand": "JobAddPlayerWL",
-		"Description": "Adds a player to a job's whitelist",
-		"SyntaxString": "<player name/id> [job id]"
+		"Description": "プレイヤーを職業のホワイトリストに追加します",
+		"SyntaxString": "<プレイヤー名/ID> [職業ID]"
 	},
 	{
 		"Command": "JobAddPlayerBL",
 		"TranslatedCommand": "JobAddPlayerBL",
-		"Description": "Adds a player to a job's blacklist",
-		"SyntaxString": "<player name/id> [job id]"
+		"Description": "プレイヤーを職業のブラックリストに追加します",
+		"SyntaxString": "<プレイヤー名/ID> [職業ID]"
 	},
 	{
 		"Command": "JobDelPlayerBL",
 		"TranslatedCommand": "JobDelPlayerBL",
-		"Description": "Removes a player from a job's blacklist",
-		"SyntaxString": "<player name/id> [job id]"
+		"Description": "プレイヤーを職業のブラックリストから削除します",
+		"SyntaxString": "<プレイヤー名/ID> [職業ID]"
 	},
 	{
 		"Command": "JobDelPlayerWL",
 		"TranslatedCommand": "JobDelPlayerWL",
-		"Description": "Removes a player from a job's whitelist",
-		"SyntaxString": "<player name/id> [job id]"
+		"Description": "プレイヤーを職業のホワイトリストから削除します",
+		"SyntaxString": "<プレイヤー名/ID> [職業ID]"
 	},
 	{
 		"Command": "JobAddPlrWL",
 		"TranslatedCommand": "JobAddPlrWL",
-		"Description": "Adds a player to a job's whitelist",
-		"SyntaxString": "<player name/id> [job id]"
+		"Description": "プレイヤーを職業のホワイトリストに追加します",
+		"SyntaxString": "<プレイヤー名/ID> [職業ID]"
 	},
 	{
 		"Command": "JobAddPlayerBL",
 		"TranslatedCommand": "JobAddPlayerBL",
-		"Description": "Adds a player to a job's blacklist",
-		"SyntaxString": "<player name/id> [job id]"
+		"Description": "プレイヤーを職業のブラックリストに追加します",
+		"SyntaxString": "<プレイヤー名/ID> [職業ID]"
 	},
 	{
 		"Command": "JobDelPlrBL",
 		"TranslatedCommand": "JobDelPlrBL",
-		"Description": "Removes a player from a job's blacklist",
-		"SyntaxString": "<player name/id> [job id]"
+		"Description": "プレイヤーを職業のブラックリストから削除します",
+		"SyntaxString": "<プレイヤー名/ID> [職業ID]"
 	},
 	{
 		"Command": "JobDelPlrWL",
 		"TranslatedCommand": "JobDelPlrWL",
-		"Description": "Removes a player from a job's whitelist",
-		"SyntaxString": "<player name/id> [job id]"
+		"Description": "プレイヤーを職業のホワイトリストから削除します",
+		"SyntaxString": "<プレイヤー名/ID> [職業ID]"
 	},
 	{
 		"Command": "JobReloadAll",
 		"TranslatedCommand": "JobReloadAll",
-		"Description": "Reloads all jobs",
+		"Description": "すべての職業を再読み込みします",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "JobInfo",
 		"TranslatedCommand": "JobInfo",
-		"Description": "Get info for nearest or specified job",
+		"Description": "最寄りまたは指定した職業の情報を取得します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "JobLocInfo",
 		"TranslatedCommand": "JobLocInfo",
-		"Description": "Get info for nearest or specified job location",
+		"Description": "最寄りまたは指定した職業の地点の情報を取得します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "JobLocHidden",
 		"TranslatedCommand": "JobLocHidden",
-		"Description": "Sets whether a job location is hidden or not",
+		"Description": "職業の地点を非表示にするかを設定します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "JobRoutes",
 		"TranslatedCommand": "JobRoutes",
-		"Description": "Shows a list of job routes for the nearest job location",
+		"Description": "最寄りの職業の地点の職業ルート一覧を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "JobRouteInfo",
 		"TranslatedCommand": "JobRouteInfo",
-		"Description": "Shows info about a job route",
+		"Description": "職業ルートの情報を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "JobRoutePay",
 		"TranslatedCommand": "JobRoutePay",
-		"Description": "Sets how much a job route pays",
-		"SyntaxString": "<amount>"
+		"Description": "職業ルートの報酬額を設定します",
+		"SyntaxString": "<金額>"
 	},
 	{
 		"Command": "JobRankPublic",
 		"TranslatedCommand": "JobRankPublic",
-		"Description": "Toggles whether a job rank is available to public",
-		"SyntaxString": "<rank name/id>"
+		"Description": "職業ランクを一般公開するかを切り替えます",
+		"SyntaxString": "<ランク名/ID>"
 	},
 	{
 		"Command": "JobRankFlags",
 		"TranslatedCommand": "JobRankFlags",
-		"Description": "Shows or sets a job rank's Flags",
-		"SyntaxString": "<rank name/id> [flag name/id]"
+		"Description": "職業ランクのフラグを表示または設定します",
+		"SyntaxString": "<ランク名/ID> [フラグ名/ID]"
 	},
 	{
 		"Command": "JobRankPay",
 		"TranslatedCommand": "JobRankPay",
-		"Description": "Sets a job rank's wage",
-		"SyntaxString": "<rank name/id> <amount per payday>"
+		"Description": "職業ランクの賃金を設定します",
+		"SyntaxString": "<ランク名/ID> <給料日ごとの金額>"
 	},
 	{
 		"Command": "JobRankName",
 		"TranslatedCommand": "JobRankName",
-		"Description": "Sets a job rank's name",
-		"SyntaxString": "<rank name/id> <new name>"
+		"Description": "職業ランクの名前を設定します",
+		"SyntaxString": "<ランク名/ID> <新しい名前>"
 	},
 	{
 		"Command": "JobRankLevel",
 		"TranslatedCommand": "JobRankLevel",
-		"Description": "Sets a job rank's level",
-		"SyntaxString": "<rank name/id> <level number>"
+		"Description": "職業ランクのレベルを設定します",
+		"SyntaxString": "<ランク名/ID> <レベル数値>"
 	},
 	{
 		"Command": "JobRankRoutesForPromotion",
 		"TranslatedCommand": "JobRankRoutesForPromotion",
-		"Description": "Sets how many job routes need to be completed for a player to rank up.",
-		"SyntaxString": "<rank name/id> <amount of routes>"
+		"Description": "プレイヤーがランクアップするために完了する必要がある職業ルートの数を設定します。",
+		"SyntaxString": "<ランク名/ID> <ルート数>"
 	},
 	{
 		"Command": "JobRankRoutePay",
 		"TranslatedCommand": "JobRankRoutePay",
-		"Description": "Sets the multiplier for route pay for a job Rank",
-		"SyntaxString": "<rank name/id> <pay multiplier>"
+		"Description": "職業ランクのルート報酬の倍率を設定します",
+		"SyntaxString": "<ランク名/ID> <給与倍率>"
 	},
 	{
 		"Command": "AddJobRank",
 		"TranslatedCommand": "AddJobRank",
-		"Description": "Creates a job Rank",
-		"SyntaxString": "<level> <name>"
+		"Description": "職業ランクを作成します",
+		"SyntaxString": "<レベル> <名前>"
 	},
 	{
 		"Command": "DelJobRank",
 		"TranslatedCommand": "DelJobRank",
-		"Description": "Removes a job Rank",
-		"SyntaxString": "<name>"
+		"Description": "職業ランクを削除します",
+		"SyntaxString": "<名前>"
 	},
 	{
 		"Command": "JobRank",
 		"TranslatedCommand": "JobRank",
-		"Description": "Sets a player's job Rank",
-		"SyntaxString": "<player name/id> <rank name/id>"
+		"Description": "プレイヤーの職業ランクを設定します",
+		"SyntaxString": "<プレイヤー名/ID> <ランク名/ID>"
 	},
 	{
 		"Command": "JobSetRank",
 		"TranslatedCommand": "JobSetRank",
-		"Description": "Sets a player's job Rank",
-		"SyntaxString": "<player name/id> <rank name/id>"
+		"Description": "プレイヤーの職業ランクを設定します",
+		"SyntaxString": "<プレイヤー名/ID> <ランク名/ID>"
 	},
 	{
 		"Command": "JobInvite",
 		"TranslatedCommand": "JobInvite",
-		"Description": "Invites a player to a job",
-		"SyntaxString": "<player name/id>"
+		"Description": "プレイヤーを職業に招待します",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "JobHire",
 		"TranslatedCommand": "JobHire",
-		"Description": "Invites a player to a job",
-		"SyntaxString": "<player name/id>"
+		"Description": "プレイヤーを職業に招待します",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "JobUninvite",
 		"TranslatedCommand": "JobUninvite",
-		"Description": "Removes a player from their job",
-		"SyntaxString": "<player name/id>"
+		"Description": "プレイヤーを職業から解雇します",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "JobFire",
 		"TranslatedCommand": "JobFire",
-		"Description": "Removes a player from their job",
-		"SyntaxString": "<player name/id>"
+		"Description": "プレイヤーを職業から解雇します",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "JobRanks",
 		"TranslatedCommand": "JobRanks",
-		"Description": "Shows a list of all ranks in your job",
+		"Description": "自分の職業のすべてのランクの一覧を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "JobMembers",
 		"TranslatedCommand": "JobMembers",
-		"Description": "Shows a list of all members with your job",
+		"Description": "自分と同じ職業のすべてのメンバーの一覧を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "JobRouteLocAttach",
 		"TranslatedCommand": "JobRouteLocAttach",
-		"Description": "Attaches a job route location to another so they start at the same time",
-		"SyntaxString": "<job route location name/id> <job route location name/id>"
+		"Description": "職業ルートの地点を別の地点に連結し、同時に開始させます",
+		"SyntaxString": "<職業ルート地点名/ID> <職業ルート地点名/ID>"
 	},
 	{
 		"Command": "JobRouteLocNexttype",
 		"TranslatedCommand": "JobRouteLocNexttype",
-		"Description": "Sets the location type for the next job route location",
-		"SyntaxString": "<type name/id>"
+		"Description": "次の職業ルート地点の地点タイプを設定します",
+		"SyntaxString": "<タイプ名/ID>"
 	},
 	{
 		"Command": "JobRouteVehColours",
 		"TranslatedCommand": "JobRouteVehColours",
-		"Description": "Sets the colours for a job route's vehicle",
-		"SyntaxString": "<colour 1> <colour 2> [colour 3] [colour 4]"
+		"Description": "職業ルートの車両の色を設定します",
+		"SyntaxString": "<色1> <色2> [色3] [色4]"
 	},
 	{
 		"Command": "BindKey",
 		"TranslatedCommand": "BindKey",
-		"Description": "Binds a key to a command and optional parameters",
-		"SyntaxString": "<key id/name> <command> [params]"
+		"Description": "キーにコマンドと任意のパラメータを割り当てます",
+		"SyntaxString": "<キーID/名前> <コマンド> [パラメータ]"
 	},
 	{
 		"Command": "UnbindKey",
 		"TranslatedCommand": "UnbindKey",
-		"Description": "Removes an existing keybind from your account",
-		"SyntaxString": "<key id/name>"
+		"Description": "既存のキー割り当てをアカウントから削除します",
+		"SyntaxString": "<キーID/名前>"
 	},
 	{
 		"Command": "KeyBinds",
 		"TranslatedCommand": "KeyBinds",
-		"Description": "Shows a list of all your current keybinds",
+		"Description": "現在のすべてのキー割り当ての一覧を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Lang",
 		"TranslatedCommand": "Lang",
-		"Description": "Sets your language",
-		"SyntaxString": "<language name>"
+		"Description": "言語を設定します",
+		"SyntaxString": "<言語名>"
 	},
 	{
 		"Command": "Language",
 		"TranslatedCommand": "Language",
-		"Description": "Sets your language",
-		"SyntaxString": "<language name>"
+		"Description": "言語を設定します",
+		"SyntaxString": "<言語名>"
 	},
 	{
 		"Command": "Locale",
 		"TranslatedCommand": "Locale",
-		"Description": "Sets your language",
-		"SyntaxString": "<language name>"
+		"Description": "言語を設定します",
+		"SyntaxString": "<言語名>"
 	},
 	{
 		"Command": "SetLang",
 		"TranslatedCommand": "SetLang",
-		"Description": "Sets your language",
-		"SyntaxString": "<language name>"
+		"Description": "言語を設定します",
+		"SyntaxString": "<言語名>"
 	},
 	{
 		"Command": "Locales",
 		"TranslatedCommand": "Locales",
-		"Description": "Shows a list of available languages",
+		"Description": "利用可能な言語の一覧を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Languages",
 		"TranslatedCommand": "Languages",
-		"Description": "Shows a list of available languages",
+		"Description": "利用可能な言語の一覧を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "AddLoc",
 		"TranslatedCommand": "AddLoc",
-		"Description": "Creates a location",
-		"SyntaxString": "<location type> <distance> <name>"
+		"Description": "地点を作成します",
+		"SyntaxString": "<地点タイプ> <距離> <名前>"
 	},
 	{
 		"Command": "DelLoc",
 		"TranslatedCommand": "DelLoc",
-		"Description": "Deletes a location",
-		"SyntaxString": "<location name>"
+		"Description": "地点を削除します",
+		"SyntaxString": "<地点名>"
 	},
 	{
 		"Command": "AddLocation",
 		"TranslatedCommand": "AddLocation",
-		"Description": "Creates a location",
-		"SyntaxString": "<location type> <distance> <name>"
+		"Description": "地点を作成します",
+		"SyntaxString": "<地点タイプ> <距離> <名前>"
 	},
 	{
 		"Command": "DelLocation",
 		"TranslatedCommand": "DelLocation",
-		"Description": "Deletes a location",
-		"SyntaxString": "<location name>"
+		"Description": "地点を削除します",
+		"SyntaxString": "<地点名>"
 	},
 	{
 		"Command": "LocJob",
 		"TranslatedCommand": "LocJob",
-		"Description": "Sets a location's owner to a job",
-		"SyntaxString": "<location name/id> <job name/id>"
+		"Description": "地点のオーナーを職業に設定します",
+		"SyntaxString": "<地点名/ID> <職業名/ID>"
 	},
 	{
 		"Command": "LocClan",
 		"TranslatedCommand": "LocClan",
-		"Description": "Sets a location's owner to a clan",
-		"SyntaxString": "<location name/id> <clan name/id>"
+		"Description": "地点のオーナーをクランに設定します",
+		"SyntaxString": "<地点名/ID> <クラン名/ID>"
 	},
 	{
 		"Command": "LocBiz",
 		"TranslatedCommand": "LocBiz",
-		"Description": "Sets a location's owner to a business",
-		"SyntaxString": "<location name/id> <business name/id>"
+		"Description": "地点のオーナーをビジネスに設定します",
+		"SyntaxString": "<地点名/ID> <ビジネス名/ID>"
 	},
 	{
 		"Command": "LocHouse",
 		"TranslatedCommand": "LocHouse",
-		"Description": "Sets a location's owner to a house",
-		"SyntaxString": "<location name/id> <house name/id>"
+		"Description": "地点のオーナーを家に設定します",
+		"SyntaxString": "<地点名/ID> <家名/ID>"
 	},
 	{
 		"Command": "LocPlr",
 		"TranslatedCommand": "LocPlr",
-		"Description": "Sets a location's owner to a player (character)",
-		"SyntaxString": "<location name/id> <player name/id>"
+		"Description": "地点のオーナーをプレイヤー (キャラクター) に設定します",
+		"SyntaxString": "<地点名/ID> <プレイヤー名/ID>"
 	},
 	{
 		"Command": "LocInfo",
 		"TranslatedCommand": "LocInfo",
-		"Description": "Shows information about a location",
-		"SyntaxString": "<location name/id>"
+		"Description": "地点の情報を表示します",
+		"SyntaxString": "<地点名/ID>"
 	},
 	{
 		"Command": "NearLoc",
 		"TranslatedCommand": "NearLoc",
-		"Description": "Shows locations within specified distance of your position",
-		"SyntaxString": "[distance]"
+		"Description": "自分の位置から指定した距離内の地点を表示します",
+		"SyntaxString": "[距離]"
 	},
 	{
 		"Command": "LocDistance",
 		"TranslatedCommand": "LocDistance",
-		"Description": "Sets a location's usable distance",
-		"SyntaxString": "<location name/id> [distance]"
+		"Description": "地点の使用可能距離を設定します",
+		"SyntaxString": "<地点名/ID> [距離]"
 	},
 	{
 		"Command": "LocIconDistance",
 		"TranslatedCommand": "LocIconDistance",
-		"Description": "Sets a location's icon render distance",
-		"SyntaxString": "<location name/id> [icon distance]"
+		"Description": "地点のアイコン描画距離を設定します",
+		"SyntaxString": "<地点名/ID> [アイコン表示距離]"
 	},
 	{
 		"Command": "LocLabelDistance",
 		"TranslatedCommand": "LocLabelDistance",
-		"Description": "Sets a location's label render distance",
-		"SyntaxString": "<location name/id> [label distance]"
+		"Description": "地点のラベル描画距離を設定します",
+		"SyntaxString": "<地点名/ID> [ラベル表示距離]"
 	},
 	{
 		"Command": "LocDetail",
 		"TranslatedCommand": "LocDetail",
-		"Description": "Sets a location's detail value",
-		"SyntaxString": "<location name/id> <detail/message> (use 'none' without quotes to remove)"
+		"Description": "地点の詳細値を設定します",
+		"SyntaxString": "<地点名/ID> <詳細/メッセージ> (削除するには 'none' を引用符なしで入力)"
 	},
 	{
 		"Command": "LocTitle",
 		"TranslatedCommand": "LocTitle",
-		"Description": "Sets a location's label title",
-		"SyntaxString": "<location name/id> <title> (use 'none' without quotes to remove)"
+		"Description": "地点のラベルタイトルを設定します",
+		"SyntaxString": "<地点名/ID> <タイトル> (削除するには 'none' を引用符なしで入力)"
+	},
+	{
+		"Command": "LocEventLimit",
+		"TranslatedCommand": "LocEventLimit",
+		"Description": "イベント地点から開始されたプレイヤーイベント (/EventHost) を同時にいくつ実行できるかを設定します",
+		"SyntaxString": "<地点名/ID> <数量> (0で無制限)"
+	},
+	{
+		"Command": "LocEventTask",
+		"TranslatedCommand": "LocEventTask",
+		"Description": "プレイヤーがタスク (/EventHost) をホストする際、最初のステップに最も近いイベント地点ではなく、今いるイベント地点から開始するかを切り替えます",
+		"SyntaxString": "<タスク名/ID>"
 	},
 	{
 		"Command": "Pos",
 		"TranslatedCommand": "Pos",
-		"Description": "Shows your current coordinates",
+		"Description": "現在の座標を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Idea",
 		"TranslatedCommand": "Idea",
-		"Description": "Sends an suggestion/idea to the developers",
-		"SyntaxString": "<message>"
+		"Description": "開発者に提案・アイデアを送信します",
+		"SyntaxString": "<メッセージ>"
 	},
 	{
 		"Command": "Bug",
 		"TranslatedCommand": "Bug",
-		"Description": "Submits a bug report",
-		"SyntaxString": "<message>"
+		"Description": "バグ報告を送信します",
+		"SyntaxString": "<メッセージ>"
 	},
 	{
 		"Command": "Enter",
 		"TranslatedCommand": "Enter",
-		"Description": "Enters or exists a house/business",
+		"Description": "家またはビジネスに出入りします",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Exit",
 		"TranslatedCommand": "Exit",
-		"Description": "Enters or exists a house/business",
+		"Description": "家またはビジネスに出入りします",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Cursor",
 		"TranslatedCommand": "Cursor",
-		"Description": "Toggles cursor visibility",
+		"Description": "カーソルの表示を切り替えます",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "MouseCam",
 		"TranslatedCommand": "MouseCam",
-		"Description": "Toggles vehicle mouse camera for games that don't have it",
+		"Description": "車両マウスカメラがないゲームで車両マウスカメラを切り替えます",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Yes",
 		"TranslatedCommand": "Yes",
-		"Description": "Answers a prompt with YES",
+		"Description": "プロンプトに「はい」で答えます",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "No",
 		"TranslatedCommand": "No",
-		"Description": "Answers a prompt with NO",
+		"Description": "プロンプトに「いいえ」で答えます",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Admins",
 		"TranslatedCommand": "Admins",
-		"Description": "Shows a list of online admins",
+		"Description": "オンラインの管理者の一覧を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Stuck",
 		"TranslatedCommand": "Stuck",
-		"Description": "Fixes your position and virtual world if bugged",
+		"Description": "不具合が起きた時に位置と仮想ワールドを修正します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "GPS",
 		"TranslatedCommand": "GPS",
-		"Description": "Shows you locations for special places or where to buy items",
-		"SyntaxString": "<name>"
+		"Description": "特別な場所やアイテムを購入できる場所を表示します",
+		"SyntaxString": "<名前>"
 	},
 	{
 		"Command": "Speak",
 		"TranslatedCommand": "Speak",
-		"Description": "Makes your ped say something in their game voice (IV only)",
-		"SyntaxString": "<speech name>"
+		"Description": "キャラクターにゲーム内の音声で何かを話させます (IVのみ)",
+		"SyntaxString": "<スピーチ名>"
 	},
 	{
 		"Command": "Lock",
 		"TranslatedCommand": "Lock",
-		"Description": "Locks and unlocks your vehicle, house, or business",
+		"Description": "車両、家、またはビジネスを施錠・解錠します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Locks",
 		"TranslatedCommand": "Locks",
-		"Description": "Locks and unlocks your vehicle, house, or business",
+		"Description": "車両、家、またはビジネスを施錠・解錠します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "DoorLock",
 		"TranslatedCommand": "DoorLock",
-		"Description": "Locks and unlocks your vehicle, house, or business",
+		"Description": "車両、家、またはビジネスを施錠・解錠します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "LockDoor",
 		"TranslatedCommand": "LockDoor",
-		"Description": "Locks and unlocks your vehicle, house, or business",
+		"Description": "車両、家、またはビジネスを施錠・解錠します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Lights",
 		"TranslatedCommand": "Lights",
-		"Description": "Turns on and off the lights for your vehicle, house, or business",
+		"Description": "車両、家、またはビジネスのライトをオン/オフします",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Light",
 		"TranslatedCommand": "Light",
-		"Description": "Turns on and off the lights for your vehicle, house, or business",
+		"Description": "車両、家、またはビジネスのライトをオン/オフします",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Kill",
 		"TranslatedCommand": "Kill",
-		"Description": "Kills yourself",
+		"Description": "自殺します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Suicide",
 		"TranslatedCommand": "Suicide",
-		"Description": "Kills yourself",
+		"Description": "自殺します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Scoreboard",
 		"TranslatedCommand": "Scoreboard",
-		"Description": "Shows the scoreboard (key press only)",
+		"Description": "スコアボードを表示します (キー入力のみ)",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Map",
 		"TranslatedCommand": "Map",
-		"Description": "Shows the map (key press only)",
+		"Description": "マップを表示します (キー入力のみ)",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Locate",
 		"TranslatedCommand": "Locate",
-		"Description": "Shows the distance and direction of another player",
-		"SyntaxString": "<player name/id>"
+		"Description": "他のプレイヤーとの距離と方向を表示します",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "Pay",
 		"TranslatedCommand": "Pay",
-		"Description": "Gives a player some of your money",
-		"SyntaxString": "<player name/id> <amount>"
+		"Description": "プレイヤーに所持金の一部を渡します",
+		"SyntaxString": "<プレイヤー名/ID> <金額>"
 	},
 	{
 		"Command": "Detain",
 		"TranslatedCommand": "Detain",
-		"Description": "Puts a handcuffed person in the back of your police vehicle",
+		"Description": "手錠をかけた人物をパトカーの後部座席に乗せます",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Drag",
 		"TranslatedCommand": "Drag",
-		"Description": "Drags a handcuffed person around",
+		"Description": "手錠をかけた人物を引きずって連れ回します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Search",
 		"TranslatedCommand": "Search",
-		"Description": "Searches a person",
+		"Description": "人物を所持品検査します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "AFK",
 		"TranslatedCommand": "AFK",
-		"Description": "Sets your AFK status",
+		"Description": "AFK状態を設定します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BRB",
 		"TranslatedCommand": "BRB",
-		"Description": "Sets your AFK status",
+		"Description": "AFK状態を設定します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Away",
 		"TranslatedCommand": "Away",
-		"Description": "Sets your AFK status",
+		"Description": "AFK状態を設定します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Faggio",
 		"TranslatedCommand": "Faggio",
-		"Description": "Creates a single use faggio rental",
+		"Description": "1回限りのfaggioレンタルを作成します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Buy",
 		"TranslatedCommand": "Buy",
-		"Description": "Buys an item from a business or NPC",
-		"SyntaxString": "<slot id>"
+		"Description": "ビジネスまたはNPCからアイテムを購入します",
+		"SyntaxString": "<スロットID>"
 	},
 	{
 		"Command": "Stats",
 		"TranslatedCommand": "Stats",
-		"Description": "Shows basic info on your account and current character",
+		"Description": "アカウントと現在のキャラクターの基本情報を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "RobBiz",
 		"TranslatedCommand": "RobBiz",
-		"Description": "Robs a business",
+		"Description": "ビジネスを強盗します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Arrest",
 		"TranslatedCommand": "Arrest",
-		"Description": "Puts a player in jail",
-		"SyntaxString": "<time in minutes>"
+		"Description": "プレイヤーを刑務所に入れます",
+		"SyntaxString": "<分数>"
 	},
 	{
 		"Command": "Jail",
 		"TranslatedCommand": "Jail",
-		"Description": "Puts a player in jail",
-		"SyntaxString": "<time in minutes>"
+		"Description": "プレイヤーを刑務所に入れます",
+		"SyntaxString": "<分数>"
 	},
 	{
 		"Command": "Random",
 		"TranslatedCommand": "Random",
-		"Description": "Chooses a random number and shows to nearby players",
-		"SyntaxString": "<minimum number> <maximum number>"
+		"Description": "ランダムな数字を選び、近くのプレイヤーに表示します",
+		"SyntaxString": "<最小値> <最大値>"
 	},
 	{
 		"Command": "ClearChat",
 		"TranslatedCommand": "ClearChat",
-		"Description": "Clears the chat",
+		"Description": "チャットを消去します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Ad",
 		"TranslatedCommand": "Ad",
-		"Description": "Shows an advertisement",
-		"SyntaxString": "<message>"
+		"Description": "広告を表示します",
+		"SyntaxString": "<メッセージ>"
 	},
 	{
 		"Command": "Adv",
 		"TranslatedCommand": "Adv",
-		"Description": "Shows an advertisement",
-		"SyntaxString": "<message>"
+		"Description": "広告を表示します",
+		"SyntaxString": "<メッセージ>"
 	},
 	{
 		"Command": "Advertise",
 		"TranslatedCommand": "Advertise",
-		"Description": "Shows an advertisement",
-		"SyntaxString": "<message>"
+		"Description": "広告を表示します",
+		"SyntaxString": "<メッセージ>"
 	},
 	{
 		"Command": "Advertisement",
 		"TranslatedCommand": "Advertisement",
-		"Description": "Shows an advertisement",
-		"SyntaxString": "<message>"
+		"Description": "広告を表示します",
+		"SyntaxString": "<メッセージ>"
 	},
 	{
 		"Command": "Blip",
 		"TranslatedCommand": "Blip",
-		"Description": "Shows a temporary RP blip on the map",
-		"SyntaxString": "<blip name/id>"
+		"Description": "マップに一時的なRPブリップを表示します",
+		"SyntaxString": "<ブリップ名/ID>"
 	},
 	{
 		"Command": "ServerStats",
 		"TranslatedCommand": "ServerStats",
-		"Description": "Shows server's statistics",
+		"Description": "サーバーの統計を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Sit",
 		"TranslatedCommand": "Sit",
-		"Description": "Sits at the closest registered seat",
-		"SyntaxString": "<animation name>"
+		"Description": "最寄りの登録済みの座席に座ります",
+		"SyntaxString": "<アニメーション名>"
 	},
 	{
 		"Command": "AddNPC",
 		"TranslatedCommand": "AddNPC",
-		"Description": "Creates an NPC with the specified skin",
-		"SyntaxString": "<skin id/name>"
+		"Description": "指定したスキンでNPCを作成します",
+		"SyntaxString": "<スキンID/名前>"
 	},
 	{
 		"Command": "DelNPC",
 		"TranslatedCommand": "DelNPC",
-		"Description": "Deletes the nearest NPC",
+		"Description": "最寄りのNPCを削除します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "NPCInfo",
 		"TranslatedCommand": "NPCInfo",
-		"Description": "Shows info about the nearest NPC",
+		"Description": "最寄りのNPCの情報を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "NPCAnim",
 		"TranslatedCommand": "NPCAnim",
-		"Description": "Plays the specified animation on the nearest NPC",
-		"SyntaxString": "<animation name>"
+		"Description": "最寄りのNPCに指定したアニメーションを再生させます",
+		"SyntaxString": "<アニメーション名>"
 	},
 	{
 		"Command": "NPCName",
 		"TranslatedCommand": "NPCName",
-		"Description": "Sets the name of the nearest NPC",
-		"SyntaxString": "<name>"
+		"Description": "最寄りのNPCの名前を設定します",
+		"SyntaxString": "<名前>"
 	},
 	{
 		"Command": "NPCLookatPlr",
 		"TranslatedCommand": "NPCLookatPlr",
-		"Description": "Makes the NPC look at the closest player",
-		"SyntaxString": "<name>"
+		"Description": "NPCに最寄りのプレイヤーの方を向かせます",
+		"SyntaxString": "<名前>"
 	},
 	{
 		"Command": "NPCScenario",
 		"TranslatedCommand": "NPCScenario",
-		"Description": "Sets an NPC to a scenario",
-		"SyntaxString": "<scenario>"
+		"Description": "NPCをシナリオに設定します",
+		"SyntaxString": "<シナリオ>"
 	},
 	{
 		"Command": "NPCWeapon",
 		"TranslatedCommand": "NPCWeapon",
-		"Description": "Gives an NPC a weapon",
-		"SyntaxString": "<weapon ID>"
+		"Description": "NPCに武器を与えます",
+		"SyntaxString": "<武器ID>"
 	},
 	{
 		"Command": "NPCDealer",
 		"TranslatedCommand": "NPCDealer",
-		"Description": "Sets an NPC as a drug dealer",
+		"Description": "NPCを麻薬の売人に設定します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "NPCProduceItem",
 		"TranslatedCommand": "NPCProduceItem",
-		"Description": "Sets the drug the NPC produces (has more stock of and is cheaper to buy)",
-		"SyntaxString": "<drug item name/ID>"
+		"Description": "NPCが生産するドラッグ (在庫が多く安く購入できる) を設定します",
+		"SyntaxString": "<ドラッグアイテム名/ID>"
 	},
 	{
 		"Command": "NPCDesiredItem",
 		"TranslatedCommand": "NPCDesiredItem",
-		"Description": "Sets the drug the NPC wants most (will have less stock of and is expensive to buy)",
-		"SyntaxString": "<drug item name/ID>"
+		"Description": "NPCが最も欲しがるドラッグ (在庫が少なく高価) を設定します",
+		"SyntaxString": "<ドラッグアイテム名/ID>"
 	},
 	{
 		"Command": "NPCSkin",
 		"TranslatedCommand": "NPCSkin",
-		"Description": "Sets the NPC skin and enters the skin customization if available",
-		"SyntaxString": "<skin name/ID>"
+		"Description": "NPCのスキンを設定し、可能であればスキンのカスタマイズを開きます",
+		"SyntaxString": "<スキン名/ID>"
 	},
 	{
 		"Command": "AddPayphone",
 		"TranslatedCommand": "AddPayphone",
-		"Description": "Creates an payphone with optional number (random number if not added)",
-		"SyntaxString": "[number]"
+		"Description": "任意の番号で公衆電話を作成します (指定しない場合はランダムな番号)",
+		"SyntaxString": "[番号]"
 	},
 	{
 		"Command": "DelPayphone",
 		"TranslatedCommand": "DelPayphone",
-		"Description": "Deleted a payphone with number (optional, will use closest payphone if no number)",
-		"SyntaxString": "[number]"
+		"Description": "番号を指定して公衆電話を削除します (任意。番号がない場合は最寄りの公衆電話を使用)",
+		"SyntaxString": "[番号]"
 	},
 	{
 		"Command": "Call",
 		"TranslatedCommand": "Call",
-		"Description": "Calls the player (nearest payphone or their cellphone if applicable",
-		"SyntaxString": "<player name/id>"
+		"Description": "プレイヤーに電話をかけます (最寄りの公衆電話、または該当する場合は携帯電話)",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "Hangup",
 		"TranslatedCommand": "Hangup",
-		"Description": "Ends a payphone call",
+		"Description": "公衆電話の通話を終了します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Answer",
 		"TranslatedCommand": "Answer",
-		"Description": "Answer's a ringing phone",
+		"Description": "鳴っている電話に出ます",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "GivePhone",
 		"TranslatedCommand": "GivePhone",
-		"Description": "Gives a phone to another player to talk on the call",
-		"SyntaxString": "<player name/id>"
+		"Description": "通話中の電話を他のプレイヤーに渡して話させます",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "PayPhone",
 		"TranslatedCommand": "PayPhone",
-		"Description": "Shows a phone's number",
+		"Description": "電話の番号を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Number",
 		"TranslatedCommand": "Number",
-		"Description": "Shows a phone's number",
+		"Description": "電話の番号を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "NearPayphone",
 		"TranslatedCommand": "NearPayphone",
-		"Description": "Shows a list of all nearby phones within certain range",
-		"SyntaxString": "[range]"
+		"Description": "一定範囲内にある近くのすべての電話の一覧を表示します",
+		"SyntaxString": "[範囲]"
 	},
 	{
 		"Command": "NearPayphones",
 		"TranslatedCommand": "NearPayphones",
-		"Description": "Shows a list of all nearby phones within certain range",
-		"SyntaxString": "[range]"
+		"Description": "一定範囲内にある近くのすべての電話の一覧を表示します",
+		"SyntaxString": "[範囲]"
 	},
 	{
 		"Command": "PayphoneInfo",
 		"TranslatedCommand": "PayphoneInfo",
-		"Description": "Shows info of nearest payphone (or of payphone with number)",
-		"SyntaxString": "[number]"
+		"Description": "最寄りの公衆電話 (または番号指定の公衆電話) の情報を表示します",
+		"SyntaxString": "[番号]"
 	},
 	{
 		"Command": "ResetPayphones",
 		"TranslatedCommand": "ResetPayphones",
-		"Description": "Resets all payphone states",
+		"Description": "すべての公衆電話の状態をリセットします",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "FixPayphones",
 		"TranslatedCommand": "FixPayphones",
-		"Description": "Resets all payphone states",
+		"Description": "すべての公衆電話の状態をリセットします",
+		"SyntaxString": ""
+	},
+	{
+		"Command": "Operator",
+		"TranslatedCommand": "Operator",
+		"Description": "最寄りの公衆電話から交換手に電話をかけます。交換手は緊急サービスや、名前で指定したプレイヤー・ビジネスにつないでくれます",
+		"SyntaxString": ""
+	},
+	{
+		"Command": "911",
+		"TranslatedCommand": "911",
+		"Description": "最寄りの公衆電話から緊急サービスに直接ダイヤルします (緊急番号への直通ダイヤルがある時代のみ利用可能)",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Countdown",
 		"TranslatedCommand": "Countdown",
-		"Description": "Starts a countdown for all players",
+		"Description": "全プレイヤーにカウントダウンを開始します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "RadioStation",
 		"TranslatedCommand": "RadioStation",
-		"Description": "Plays a radio station in your vehicle, house, or business (depending on which one you're in)",
-		"SyntaxString": "<radio station id>"
+		"Description": "車両、家、またはビジネス (今いる場所に応じて) でラジオ局を再生します",
+		"SyntaxString": "<ラジオ局ID>"
 	},
 	{
 		"Command": "RadioStations",
 		"TranslatedCommand": "RadioStations",
-		"Description": "Shows a list of all available radio stations",
+		"Description": "利用可能なすべてのラジオ局の一覧を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "RadioVolume",
 		"TranslatedCommand": "RadioVolume",
-		"Description": "Sets the radio streaming volume (for your game only).",
-		"SyntaxString": "<volume level 0-100>"
+		"Description": "ラジオのストリーミング音量を設定します (自分のゲームのみ)。",
+		"SyntaxString": "<音量 0-100>"
 	},
 	{
 		"Command": "RadioVol",
 		"TranslatedCommand": "RadioVol",
-		"Description": "Sets the radio streaming volume (for your game only).",
-		"SyntaxString": "<volume level 0-100>"
+		"Description": "ラジオのストリーミング音量を設定します (自分のゲームのみ)。",
+		"SyntaxString": "<音量 0-100>"
 	},
 	{
 		"Command": "RadioReloadAll",
 		"TranslatedCommand": "RadioReloadAll",
-		"Description": "Reloads all radio stations from database (use after making changes)",
+		"Description": "データベースからすべてのラジオ局を再読み込みします (変更後に使用)",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "AddScenario",
 		"TranslatedCommand": "AddScenario",
-		"Description": "Creates a scenario",
-		"SyntaxString": "<scenario name>"
+		"Description": "シナリオを作成します",
+		"SyntaxString": "<シナリオ名>"
 	},
 	{
 		"Command": "DelScenario",
 		"TranslatedCommand": "DelScenario",
-		"Description": "Deletes a scenario",
-		"SyntaxString": "<scenario name>"
+		"Description": "シナリオを削除します",
+		"SyntaxString": "<シナリオ名>"
 	},
 	{
 		"Command": "ScenarioEnable",
 		"TranslatedCommand": "ScenarioEnable",
-		"Description": "Enables a scenario",
-		"SyntaxString": "<scenario name>"
+		"Description": "シナリオを有効にします",
+		"SyntaxString": "<シナリオ名>"
 	},
 	{
 		"Command": "ScenarioDisable",
 		"TranslatedCommand": "ScenarioDisable",
-		"Description": "Disables a scenario",
-		"SyntaxString": "<scenario name>"
+		"Description": "シナリオを無効にします",
+		"SyntaxString": "<シナリオ名>"
 	},
 	{
 		"Command": "ScenarioEnableAll",
 		"TranslatedCommand": "ScenarioEnableAll",
-		"Description": "Enables all scenarios",
-		"SyntaxString": "<scenario name>"
+		"Description": "すべてのシナリオを有効にします",
+		"SyntaxString": "<シナリオ名>"
 	},
 	{
 		"Command": "ScenarioDisableAll",
 		"TranslatedCommand": "ScenarioDisableAll",
-		"Description": "Disables all scenarios",
-		"SyntaxString": "<scenario name>"
+		"Description": "すべてのシナリオを無効にします",
+		"SyntaxString": "<シナリオ名>"
 	},
 	{
 		"Command": "ScenarioChance",
 		"TranslatedCommand": "ScenarioChance",
-		"Description": "Sets the chance of a scenario being enabled when randomization is on",
-		"SyntaxString": "<scenario name> <0-100 percent>"
+		"Description": "ランダム化がオンの時にシナリオが有効になる確率を設定します",
+		"SyntaxString": "<シナリオ名> <0-100 パーセント>"
 	},
 	{
 		"Command": "ScenarioRandom",
 		"TranslatedCommand": "ScenarioRandom",
-		"Description": "Sets whether a scenarios can be randomly turned on or off",
-		"SyntaxString": "<scenario name>"
+		"Description": "シナリオをランダムにオン/オフできるかを設定します",
+		"SyntaxString": "<シナリオ名>"
 	},
 	{
 		"Command": "ScenarioRandomAll",
 		"TranslatedCommand": "ScenarioRandomAll",
-		"Description": "Sets whether all scenarios can be randomly turned on or off",
-		"SyntaxString": "<scenario name>"
+		"Description": "すべてのシナリオをランダムにオン/オフできるかを設定します",
+		"SyntaxString": "<シナリオ名>"
 	},
 	{
 		"Command": "ScenarioInfo",
 		"TranslatedCommand": "ScenarioInfo",
-		"Description": "Shows the information for a scenario",
-		"SyntaxString": "<scenario name>"
+		"Description": "シナリオの情報を表示します",
+		"SyntaxString": "<シナリオ名>"
 	},
 	{
 		"Command": "AdminChat",
 		"TranslatedCommand": "AdminChat",
-		"Description": "Sends an OOC chat message to other admins",
-		"SyntaxString": "<message>"
+		"Description": "他の管理者にOOCチャットメッセージを送信します",
+		"SyntaxString": "<メッセージ>"
 	},
 	{
 		"Command": "A",
 		"TranslatedCommand": "A",
-		"Description": "Sends an OOC chat message to other admins",
-		"SyntaxString": "<message>"
+		"Description": "他の管理者にOOCチャットメッセージを送信します",
+		"SyntaxString": "<メッセージ>"
 	},
 	{
 		"Command": "Achat",
 		"TranslatedCommand": "Achat",
-		"Description": "Sends an OOC chat message to other admins",
-		"SyntaxString": "<message>"
+		"Description": "他の管理者にOOCチャットメッセージを送信します",
+		"SyntaxString": "<メッセージ>"
 	},
 	{
 		"Command": "Kick",
 		"TranslatedCommand": "Kick",
-		"Description": "Kicks a player from the server",
-		"SyntaxString": "<player name/id> [reason]"
+		"Description": "プレイヤーをサーバーからキックします",
+		"SyntaxString": "<プレイヤー名/ID> [理由]"
 	},
 	{
 		"Command": "Mute",
 		"TranslatedCommand": "Mute",
-		"Description": "Mutes a player, preventing them from using any chat.",
-		"SyntaxString": "<player name/id> [reason]"
+		"Description": "プレイヤーをミュートし、チャットを使用できなくします。",
+		"SyntaxString": "<プレイヤー名/ID> [理由]"
 	},
 	{
 		"Command": "Freeze",
 		"TranslatedCommand": "Freeze",
-		"Description": "Freeze a player, preventing them from moving.",
-		"SyntaxString": "<player name/id> [reason]"
+		"Description": "プレイヤーをフリーズし、移動できなくします。",
+		"SyntaxString": "<プレイヤー名/ID> [理由]"
 	},
 	{
 		"Command": "UnMute",
 		"TranslatedCommand": "UnMute",
-		"Description": "Unmutes a player, allowing them to chat again.",
-		"SyntaxString": "<player name/id> [reason]"
+		"Description": "プレイヤーのミュートを解除し、再びチャットできるようにします。",
+		"SyntaxString": "<プレイヤー名/ID> [理由]"
 	},
 	{
 		"Command": "UnFreeze",
 		"TranslatedCommand": "UnFreeze",
-		"Description": "Unfreezes a player, allowing them to move again.",
-		"SyntaxString": "<player name/id> [reason]"
+		"Description": "プレイヤーのフリーズを解除し、再び移動できるようにします。",
+		"SyntaxString": "<プレイヤー名/ID> [理由]"
 	},
 	{
 		"Command": "Goto",
 		"TranslatedCommand": "Goto",
-		"Description": "Teleports you to a player.",
-		"SyntaxString": "<player name/id>"
+		"Description": "プレイヤーの元にテレポートします。",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "GetHere",
 		"TranslatedCommand": "GetHere",
-		"Description": "Teleports a player to you.",
-		"SyntaxString": "<player name/id>"
+		"Description": "プレイヤーを自分の元にテレポートさせます。",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "GetVeh",
 		"TranslatedCommand": "GetVeh",
-		"Description": "Teleports a vehicle to you.",
-		"SyntaxString": "<Vehicle id>"
+		"Description": "車両を自分の元にテレポートさせます。",
+		"SyntaxString": "<車両ID>"
 	},
 	{
 		"Command": "GotoBizExit",
 		"TranslatedCommand": "GotoBizExit",
-		"Description": "Teleports you to the exit of the current interior.",
+		"Description": "現在のインテリアの出口にテレポートします。",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "GotoHouseExit",
 		"TranslatedCommand": "GotoHouseExit",
-		"Description": "Teleports you to the exit of the current interior.",
+		"Description": "現在のインテリアの出口にテレポートします。",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "WarpInVeh",
 		"TranslatedCommand": "WarpInVeh",
-		"SyntaxString": "[Vehicle id]"
+		"SyntaxString": "[車両ID]"
 	},
 	{
 		"Command": "ReturnPlr",
 		"TranslatedCommand": "ReturnPlr",
-		"Description": "Returns a player to their previous position.",
-		"SyntaxString": "<player name/id>"
+		"Description": "プレイヤーを以前の位置に戻します。",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "ReturnPlayer",
 		"TranslatedCommand": "ReturnPlayer",
-		"Description": "Returns a player to their previous position.",
-		"SyntaxString": "<player name/id>"
+		"Description": "プレイヤーを以前の位置に戻します。",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "GotoPos",
 		"TranslatedCommand": "GotoPos",
-		"Description": "Teleports you to specific coordinates with optional interior and dimension.",
-		"SyntaxString": "<x> <y> <z> [int] [vw]"
+		"Description": "指定した座標にテレポートします (インテリアとディメンションは任意)。",
+		"SyntaxString": "<x> <y> <z> [インテリア] [仮想ワールド]"
 	},
 	{
 		"Command": "GotoVeh",
 		"TranslatedCommand": "GotoVeh",
-		"Description": "Teleports you to a vehicle by ID.",
-		"SyntaxString": "<Vehicle id>"
+		"Description": "IDで指定した車両にテレポートします。",
+		"SyntaxString": "<車両ID>"
 	},
 	{
 		"Command": "GotoVehicle",
 		"TranslatedCommand": "GotoVehicle",
-		"Description": "Teleports you to a vehicle by ID.",
-		"SyntaxString": "<Vehicle id>"
+		"Description": "IDで指定した車両にテレポートします。",
+		"SyntaxString": "<車両ID>"
 	},
 	{
 		"Command": "GotoPayPhone",
 		"TranslatedCommand": "GotoPayPhone",
-		"Description": "Teleports you to a payphone by ID or phone number.",
-		"SyntaxString": "<business id/number>"
+		"Description": "IDまたは電話番号で指定した公衆電話にテレポートします。",
+		"SyntaxString": "<ビジネスID/番号>"
 	},
 	{
 		"Command": "VehVW",
 		"TranslatedCommand": "VehVW",
-		"Description": "Sets a vehicle's virtual world",
-		"SyntaxString": "<Vehicle id> <virtual world id>"
+		"Description": "車両の仮想ワールドを設定します",
+		"SyntaxString": "<車両ID> <仮想ワールドID>"
 	},
 	{
 		"Command": "VehDimension",
 		"TranslatedCommand": "VehDimension",
-		"Description": "Sets a vehicle's virtual world",
-		"SyntaxString": "<Vehicle id> <virtual world id>"
+		"Description": "車両の仮想ワールドを設定します",
+		"SyntaxString": "<車両ID> <仮想ワールドID>"
 	},
 	{
 		"Command": "VehInt",
 		"TranslatedCommand": "VehInt",
-		"Description": "Sets a vehicle's interior ID",
-		"SyntaxString": "<Vehicle id> <interior id>"
+		"Description": "車両のインテリアIDを設定します",
+		"SyntaxString": "<車両ID> <インテリアID>"
 	},
 	{
 		"Command": "VehInterior",
 		"TranslatedCommand": "VehInterior",
-		"Description": "Sets a vehicle's interior ID",
-		"SyntaxString": "<Vehicle id> <interior id>"
+		"Description": "車両のインテリアIDを設定します",
+		"SyntaxString": "<車両ID> <インテリアID>"
 	},
 	{
 		"Command": "GotoBiz",
 		"TranslatedCommand": "GotoBiz",
-		"Description": "Teleports you to a business by ID or name.",
-		"SyntaxString": "<business id/name>"
+		"Description": "IDまたは名前で指定したビジネスにテレポートします。",
+		"SyntaxString": "<ビジネスID/名前>"
 	},
 	{
 		"Command": "GotoBusiness",
 		"TranslatedCommand": "GotoBusiness",
-		"Description": "Teleports you to a business by ID or name.",
-		"SyntaxString": "<business id/name>"
+		"Description": "IDまたは名前で指定したビジネスにテレポートします。",
+		"SyntaxString": "<ビジネスID/名前>"
 	},
 	{
 		"Command": "GotoHouse",
 		"TranslatedCommand": "GotoHouse",
-		"Description": "Teleports you to a house by ID or description.",
-		"SyntaxString": "<house id/name>"
+		"Description": "IDまたは説明で指定した家にテレポートします。",
+		"SyntaxString": "<家ID/名前>"
 	},
 	{
 		"Command": "GotoJob",
 		"TranslatedCommand": "GotoJob",
-		"Description": "Teleports you to a job location by name and location ID.",
-		"SyntaxString": "<job id/name> <location id>"
+		"Description": "名前と地点IDで指定した職業の地点にテレポートします。",
+		"SyntaxString": "<職業ID/名前> <地点ID>"
 	},
 	{
 		"Command": "GotoLoc",
 		"TranslatedCommand": "GotoLoc",
-		"Description": "Teleports you to a game location by name.",
-		"SyntaxString": "<location name>"
+		"Description": "名前で指定したゲーム内の場所にテレポートします。",
+		"SyntaxString": "<地点名>"
 	},
 	{
 		"Command": "GotoSpawn",
 		"TranslatedCommand": "GotoSpawn",
-		"Description": "Teleports you to the new player spawn location",
+		"Description": "新規プレイヤーのスポーン地点にテレポートします",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Front",
 		"TranslatedCommand": "Front",
-		"Description": "Teleports you forward a certain distance in meters.",
-		"SyntaxString": "[distance in meters]"
+		"Description": "指定した距離 (メートル) だけ前方にテレポートします。",
+		"SyntaxString": "[メートル単位の距離]"
 	},
 	{
 		"Command": "Back",
 		"TranslatedCommand": "Back",
-		"Description": "Teleports you backward a certain distance in meters.",
-		"SyntaxString": "[distance in meters]"
+		"Description": "指定した距離 (メートル) だけ後方にテレポートします。",
+		"SyntaxString": "[メートル単位の距離]"
 	},
 	{
 		"Command": "Left",
 		"TranslatedCommand": "Left",
-		"Description": "Teleports you to the left a certain distance in meters.",
-		"SyntaxString": "[distance in meters]"
+		"Description": "指定した距離 (メートル) だけ左にテレポートします。",
+		"SyntaxString": "[メートル単位の距離]"
 	},
 	{
 		"Command": "Right",
 		"TranslatedCommand": "Right",
-		"Description": "Teleports you to the right a certain distance in meters.",
-		"SyntaxString": "[distance in meters]"
+		"Description": "指定した距離 (メートル) だけ右にテレポートします。",
+		"SyntaxString": "[メートル単位の距離]"
 	},
 	{
 		"Command": "Up",
 		"TranslatedCommand": "Up",
-		"Description": "Teleports you upward a certain distance in meters.",
-		"SyntaxString": "[distance in meters]"
+		"Description": "指定した距離 (メートル) だけ上にテレポートします。",
+		"SyntaxString": "[メートル単位の距離]"
 	},
 	{
 		"Command": "Down",
 		"TranslatedCommand": "Down",
-		"Description": "Teleports you downward a certain distance in meters.",
-		"SyntaxString": "[distance in meters]"
+		"Description": "指定した距離 (メートル) だけ下にテレポートします。",
+		"SyntaxString": "[メートル単位の距離]"
 	},
 	{
 		"Command": "Int",
 		"TranslatedCommand": "Int",
-		"Description": "Gets or sets a player's game interior.",
-		"SyntaxString": "<player name/id> [interior id]"
+		"Description": "プレイヤーのゲームインテリアを取得または設定します。",
+		"SyntaxString": "<プレイヤー名/ID> [インテリアID]"
 	},
 	{
 		"Command": "VW",
 		"TranslatedCommand": "VW",
-		"Description": "Gets or sets a player's virtual world/dimension.",
-		"SyntaxString": "<player name/id> [virtual world id]"
+		"Description": "プレイヤーの仮想ワールド・ディメンションを取得または設定します。",
+		"SyntaxString": "<プレイヤー名/ID> [仮想ワールドID]"
 	},
 	{
 		"Command": "AddPlrStaffFlag",
 		"TranslatedCommand": "AddPlrStaffFlag",
-		"Description": "Gives a player a staff flag by name (this server only).",
-		"SyntaxString": "<player name/id> <flag name>"
+		"Description": "名前を指定してプレイヤーにスタッフフラグを付与します (このサーバーのみ)。",
+		"SyntaxString": "<プレイヤー名/ID> <フラグ名>"
 	},
 	{
 		"Command": "AddPlayerStaffFlag",
 		"TranslatedCommand": "AddPlayerStaffFlag",
-		"Description": "Gives a player a staff flag by name (this server only).",
-		"SyntaxString": "<player name/id> <flag name>"
+		"Description": "名前を指定してプレイヤーにスタッフフラグを付与します (このサーバーのみ)。",
+		"SyntaxString": "<プレイヤー名/ID> <フラグ名>"
 	},
 	{
 		"Command": "AddStaffFlag",
 		"TranslatedCommand": "AddStaffFlag",
-		"Description": "Gives a player a staff flag by name (this server only).",
-		"SyntaxString": "<player name/id> <flag name>"
+		"Description": "名前を指定してプレイヤーにスタッフフラグを付与します (このサーバーのみ)。",
+		"SyntaxString": "<プレイヤー名/ID> <フラグ名>"
 	},
 	{
 		"Command": "DelPlrStaffFlag",
 		"TranslatedCommand": "DelPlrStaffFlag",
-		"Description": "Takes a player's staff flag by name (this server only).",
-		"SyntaxString": "<player name/id> <flag name>"
+		"Description": "名前を指定してプレイヤーのスタッフフラグを剥奪します (このサーバーのみ)。",
+		"SyntaxString": "<プレイヤー名/ID> <フラグ名>"
 	},
 	{
 		"Command": "DelStaffFlag",
 		"TranslatedCommand": "DelStaffFlag",
-		"Description": "Takes a player's staff flag by name (this server only).",
-		"SyntaxString": "<player name/id> <flag name>"
+		"Description": "名前を指定してプレイヤーのスタッフフラグを剥奪します (このサーバーのみ)。",
+		"SyntaxString": "<プレイヤー名/ID> <フラグ名>"
 	},
 	{
 		"Command": "GetPlrStaffFlags",
 		"TranslatedCommand": "GetPlrStaffFlags",
-		"Description": "Shows a list of all staff flags a player has (this server only).",
-		"SyntaxString": "<player name/id>"
+		"Description": "プレイヤーが持つすべてのスタッフフラグの一覧を表示します (このサーバーのみ)。",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "DelPlrStaffFlags",
 		"TranslatedCommand": "DelPlrStaffFlags",
-		"Description": "Removes all staff flags for a player (this server only).",
-		"SyntaxString": "<player name/id>"
+		"Description": "プレイヤーのすべてのスタッフフラグを削除します (このサーバーのみ)。",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "DelStaffFlags",
 		"TranslatedCommand": "DelStaffFlags",
-		"Description": "Removes all staff flags for a player (this server only).",
-		"SyntaxString": "<player name/id>"
+		"Description": "プレイヤーのすべてのスタッフフラグを削除します (このサーバーのみ)。",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "AllStaffFlags",
 		"TranslatedCommand": "AllStaffFlags",
-		"Description": "Shows a list of all valid staff flag names.",
+		"Description": "有効なすべてのスタッフフラグ名の一覧を表示します。",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "StaffFlags",
 		"TranslatedCommand": "StaffFlags",
-		"Description": "Shows a list of all valid staff flag names.",
+		"Description": "有効なすべてのスタッフフラグ名の一覧を表示します。",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "PlrStaffTitle",
 		"TranslatedCommand": "PlrStaffTitle",
-		"Description": "Sets a player's staff title.",
-		"SyntaxString": "<player name/id> <new title>"
+		"Description": "プレイヤーのスタッフ肩書きを設定します。",
+		"SyntaxString": "<プレイヤー名/ID> <新しい称号>"
 	},
 	{
 		"Command": "PlayerStaffTitle",
 		"TranslatedCommand": "PlayerStaffTitle",
-		"Description": "Sets a player's staff title.",
-		"SyntaxString": "<player name/id> <new title>"
+		"Description": "プレイヤーのスタッフ肩書きを設定します。",
+		"SyntaxString": "<プレイヤー名/ID> <新しい称号>"
 	},
 	{
 		"Command": "StaffTitle",
 		"TranslatedCommand": "StaffTitle",
-		"Description": "Sets a player's staff title.",
-		"SyntaxString": "<player name/id> <new title>"
+		"Description": "プレイヤーのスタッフ肩書きを設定します。",
+		"SyntaxString": "<プレイヤー名/ID> <新しい称号>"
 	},
 	{
 		"Command": "GiveMoney",
 		"TranslatedCommand": "GiveMoney",
-		"SyntaxString": "<player name/id> <amount>"
+		"SyntaxString": "<プレイヤー名/ID> <金額>"
 	},
 	{
 		"Command": "NonRPName",
 		"TranslatedCommand": "NonRPName",
-		"Description": "Forces a player to change their current character's name.",
-		"SyntaxString": "<player name/id>"
+		"Description": "プレイヤーに現在のキャラクター名を強制的に変更させます。",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "SetName",
 		"TranslatedCommand": "SetName",
-		"Description": "Changes a character's name directly.",
-		"SyntaxString": "<player name/id> <first name> <last name>"
+		"Description": "キャラクターの名前を直接変更します。",
+		"SyntaxString": "<プレイヤー名/ID> <名> <姓>"
 	},
 	{
 		"Command": "SetSkin",
 		"TranslatedCommand": "SetSkin",
-		"Description": "Changes a character's skin.",
-		"SyntaxString": "<player name/id> <skin id/name>"
+		"Description": "キャラクターのスキンを変更します。",
+		"SyntaxString": "<プレイヤー名/ID> <スキンID/名前>"
 	},
 	{
 		"Command": "SetAccent",
 		"TranslatedCommand": "SetAccent",
-		"Description": "Changes a character's accent.",
-		"SyntaxString": "<player name/id> <accent name>"
+		"Description": "キャラクターのアクセントを変更します。",
+		"SyntaxString": "<プレイヤー名/ID> <アクセント名>"
 	},
 	{
 		"Command": "SetFightStyle",
 		"TranslatedCommand": "SetFightStyle",
-		"Description": "Changes a character's fight style.",
-		"SyntaxString": "<player name/id> <fight style name>"
+		"Description": "キャラクターの格闘スタイルを変更します。",
+		"SyntaxString": "<プレイヤー名/ID> <格闘スタイル名>"
 	},
 	{
 		"Command": "SetStars",
 		"TranslatedCommand": "SetStars",
-		"Description": "Forces a player to have a wanted level",
-		"SyntaxString": "<player name/id> <wanted level>"
+		"Description": "プレイヤーに手配レベルを強制的に設定します",
+		"SyntaxString": "<プレイヤー名/ID> <手配レベル>"
 	},
 	{
 		"Command": "PlrInfo",
 		"TranslatedCommand": "PlrInfo",
-		"Description": "Shows basic info about the specified player",
-		"SyntaxString": "<player name/id>"
+		"Description": "指定したプレイヤーの基本情報を表示します",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "PlayerInfo",
 		"TranslatedCommand": "PlayerInfo",
-		"Description": "Shows basic info about the specified player",
-		"SyntaxString": "<player name/id>"
+		"Description": "指定したプレイヤーの基本情報を表示します",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "GetPlrHouses",
 		"TranslatedCommand": "GetPlrHouses",
-		"Description": "Shows a list of all houses owned by the player",
-		"SyntaxString": "<player name/id>"
+		"Description": "プレイヤーが所有するすべての家の一覧を表示します",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "GetPlrBizs",
 		"TranslatedCommand": "GetPlrBizs",
-		"Description": "Shows a list of all businesses owned by the player",
-		"SyntaxString": "<player name/id>"
+		"Description": "プレイヤーが所有するすべてのビジネスの一覧を表示します",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "GetPlrBusinesses",
 		"TranslatedCommand": "GetPlrBusinesses",
-		"Description": "Shows a list of all businesses owned by the player",
-		"SyntaxString": "<player name/id>"
+		"Description": "プレイヤーが所有するすべてのビジネスの一覧を表示します",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "GetPlrVehs",
 		"TranslatedCommand": "GetPlrVehs",
-		"Description": "Shows a list of all vehicles owned by the player",
-		"SyntaxString": "<player name/id>"
+		"Description": "プレイヤーが所有するすべての車両の一覧を表示します",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "GetPlrVehicles",
 		"TranslatedCommand": "GetPlrVehicles",
-		"Description": "Shows a list of all vehicles owned by the player",
-		"SyntaxString": "<player name/id>"
+		"Description": "プレイヤーが所有するすべての車両の一覧を表示します",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "GetPlayerHouses",
 		"TranslatedCommand": "GetPlayerHouses",
-		"Description": "Shows a list of all houses owned by the player",
-		"SyntaxString": "<player name/id>"
+		"Description": "プレイヤーが所有するすべての家の一覧を表示します",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "GetPlayerBizs",
 		"TranslatedCommand": "GetPlayerBizs",
-		"Description": "Shows a list of all businesses owned by the player",
-		"SyntaxString": "<player name/id>"
+		"Description": "プレイヤーが所有するすべてのビジネスの一覧を表示します",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "GetPlayerBusinesses",
 		"TranslatedCommand": "GetPlayerBusinesses",
-		"Description": "Shows a list of all businesses owned by the player",
-		"SyntaxString": "<player name/id>"
+		"Description": "プレイヤーが所有するすべてのビジネスの一覧を表示します",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "GetPlayerVehs",
 		"TranslatedCommand": "GetPlayerVehs",
-		"Description": "Shows a list of all vehicles owned by the player",
-		"SyntaxString": "<player name/id>"
+		"Description": "プレイヤーが所有するすべての車両の一覧を表示します",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "GetPlayerVehicles",
 		"TranslatedCommand": "GetPlayerVehicles",
-		"Description": "Shows a list of all vehicles owned by the player",
-		"SyntaxString": "<player name/id>"
+		"Description": "プレイヤーが所有するすべての車両の一覧を表示します",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "GeoIP",
 		"TranslatedCommand": "GeoIP",
-		"Description": "Retrieves GeoIP information on a player (country & city)",
-		"SyntaxString": "<player name/id>"
+		"Description": "プレイヤーのGeoIP情報 (国と都市) を取得します",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "IP",
 		"TranslatedCommand": "IP",
-		"Description": "Retrieves IP information on a player",
-		"SyntaxString": "<player name/id>"
+		"Description": "プレイヤーのIP情報を取得します",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "GetGeoIP",
 		"TranslatedCommand": "GetGeoIP",
-		"Description": "Retrieves GeoIP information on a player (country & city)",
-		"SyntaxString": "<player name/id>"
+		"Description": "プレイヤーのGeoIP情報 (国と都市) を取得します",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "GetIP",
 		"TranslatedCommand": "GetIP",
-		"Description": "Retrieves IP information on a player",
-		"SyntaxString": "<player name/id>"
+		"Description": "プレイヤーのIP情報を取得します",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "PlrSync",
 		"TranslatedCommand": "PlrSync",
-		"Description": "Sets whether elements spawned by a player are synced (traffic, peds, etc)",
-		"SyntaxString": "<player name/id>"
+		"Description": "プレイヤーが出現させた要素 (交通、歩行者など) を同期するかを設定します",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "Health",
 		"TranslatedCommand": "Health",
-		"Description": "Sets a player's health",
-		"SyntaxString": "<player name/id> <health"
+		"Description": "プレイヤーの体力を設定します",
+		"SyntaxString": "<プレイヤー名/ID> <体力>"
 	},
 	{
 		"Command": "Armour",
 		"TranslatedCommand": "Armour",
-		"Description": "Sets a player's armour",
-		"SyntaxString": "<player name/id> <armour>"
+		"Description": "プレイヤーのアーマーを設定します",
+		"SyntaxString": "<プレイヤー名/ID> <アーマー>"
 	},
 	{
 		"Command": "SetHealth",
 		"TranslatedCommand": "SetHealth",
-		"Description": "Sets a player's health",
-		"SyntaxString": "<player name/id> <health"
+		"Description": "プレイヤーの体力を設定します",
+		"SyntaxString": "<プレイヤー名/ID> <体力>"
 	},
 	{
 		"Command": "SetArmour",
 		"TranslatedCommand": "SetArmour",
-		"Description": "Sets a player's armour",
-		"SyntaxString": "<player name/id> <armour>"
+		"Description": "プレイヤーのアーマーを設定します",
+		"SyntaxString": "<プレイヤー名/ID> <アーマー>"
 	},
 	{
 		"Command": "InfiniteRun",
 		"TranslatedCommand": "InfiniteRun",
-		"Description": "Toggles a player's infinite sprint",
-		"SyntaxString": "<player name/id> <state>"
+		"Description": "プレイヤーの無限ダッシュを切り替えます",
+		"SyntaxString": "<プレイヤー名/ID> <状態>"
 	},
 	{
 		"Command": "AtBiz",
 		"TranslatedCommand": "AtBiz",
-		"Description": "Gets which business a player is at/in",
-		"SyntaxString": "<player name/id>"
+		"Description": "プレイヤーがいるビジネスを取得します",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "AtBusiness",
 		"TranslatedCommand": "AtBusiness",
-		"Description": "Gets which business a player is at/in",
-		"SyntaxString": "<player name/id>"
+		"Description": "プレイヤーがいるビジネスを取得します",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "AtHouse",
 		"TranslatedCommand": "AtHouse",
-		"Description": "Gets which house a player is at/in",
-		"SyntaxString": "<player name/id>"
+		"Description": "プレイヤーがいる家を取得します",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "Biz",
 		"TranslatedCommand": "Biz",
-		"Description": "Gets which business a player is at/in",
-		"SyntaxString": "<player name/id>"
+		"Description": "プレイヤーがいるビジネスを取得します",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "Business",
 		"TranslatedCommand": "Business",
-		"Description": "Gets which business a player is at/in",
-		"SyntaxString": "<player name/id>"
+		"Description": "プレイヤーがいるビジネスを取得します",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "House",
 		"TranslatedCommand": "House",
-		"Description": "Gets which house a player is at/in",
-		"SyntaxString": "<player name/id>"
+		"Description": "プレイヤーがいる家を取得します",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "ForceResetPass",
 		"TranslatedCommand": "ForceResetPass",
-		"SyntaxString": "<player name/id>"
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "ChatType",
 		"TranslatedCommand": "ChatType",
-		"Description": "Sets the normal chat type for the server",
-		"SyntaxString": "<chat type name>"
+		"Description": "サーバーの通常のチャットタイプを設定します",
+		"SyntaxString": "<チャットタイプ名>"
 	},
 	{
 		"Command": "VehEngineAll",
 		"TranslatedCommand": "VehEngineAll",
-		"Description": "Sets the normal chat type for the server",
-		"SyntaxString": "<state 0/1/2>"
+		"Description": "すべての車両のエンジンを強制的にオンまたはオフにします (0 = 強制しない, 1 = オフ, 2 = オン)",
+		"SyntaxString": "<状態 0/1/2>"
 	},
 	{
 		"Command": "GodMode",
 		"TranslatedCommand": "GodMode",
-		"Description": "Toggles god-mode on/off for a player",
-		"SyntaxString": "<player id/name>"
+		"Description": "プレイヤーのゴッドモードをオン/オフします",
+		"SyntaxString": "<プレイヤーID/名前>"
 	},
 	{
 		"Command": "GetNPC",
 		"TranslatedCommand": "GetNPC",
-		"Description": "Moves an NPC to your position",
-		"SyntaxString": "<npc name/id>"
+		"Description": "NPCを自分の位置に移動させます",
+		"SyntaxString": "<NPC名/ID>"
 	},
 	{
 		"Command": "PlrAlias",
 		"TranslatedCommand": "PlrAlias",
-		"Description": "Sets an account as an alias of a player",
-		"SyntaxString": "<player name/id> <account name>"
+		"Description": "アカウントをプレイヤーのエイリアスに設定します",
+		"SyntaxString": "<プレイヤー名/ID> <アカウント名>"
 	},
 	{
 		"Command": "AcctAlias",
 		"TranslatedCommand": "AcctAlias",
-		"Description": "Sets an account as an alias of another account",
-		"SyntaxString": "<account name> <alias>"
+		"Description": "アカウントを別のアカウントのエイリアスに設定します",
+		"SyntaxString": "<アカウント名> <エイリアス>"
 	},
 	{
 		"Command": "ModFlags",
 		"TranslatedCommand": "ModFlags",
-		"Description": "Shows or sets the moderation flags for a player",
-		"SyntaxString": "<player name/id> <flag name>"
+		"Description": "プレイヤーのモデレーションフラグを表示または設定します",
+		"SyntaxString": "<プレイヤー名/ID> <フラグ名>"
 	},
 	{
 		"Command": "ClearPlrChat",
 		"TranslatedCommand": "ClearPlrChat",
-		"Description": "Clears another player's chat (leave blank to clear all players chat)",
-		"SyntaxString": "[player name/id]"
+		"Description": "他のプレイヤーのチャットを消去します (空欄の場合は全プレイヤーのチャットを消去)",
+		"SyntaxString": "[プレイヤー名/ID]"
 	},
 	{
 		"Command": "GlobalOOC",
 		"TranslatedCommand": "GlobalOOC",
-		"Description": "Turns global OOC chat on or off",
+		"Description": "グローバルOOCチャットをオン/オフします",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "SwitchChar",
 		"TranslatedCommand": "SwitchChar",
-		"Description": "Switches to another character",
+		"Description": "別のキャラクターに切り替えます",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "NewChar",
 		"TranslatedCommand": "NewChar",
-		"Description": "Creates a new character",
-		"SyntaxString": "<first name> <last name>"
+		"Description": "新しいキャラクターを作成します",
+		"SyntaxString": "<名> <姓>"
 	},
 	{
 		"Command": "UseChar",
 		"TranslatedCommand": "UseChar",
-		"Description": "Uses a character",
-		"SyntaxString": "<character id>"
+		"Description": "キャラクターを使用します",
+		"SyntaxString": "<キャラクターID>"
 	},
 	{
 		"Command": "CharDesc",
 		"TranslatedCommand": "CharDesc",
-		"Description": "Sets a character's description",
-		"SyntaxString": "<description>"
+		"Description": "キャラクターの説明を設定します",
+		"SyntaxString": "<説明>"
 	},
 	{
 		"Command": "ViewChar",
 		"TranslatedCommand": "ViewChar",
-		"Description": "Views a character's description",
-		"SyntaxString": "<player name/id>"
+		"Description": "キャラクターの説明を表示します",
+		"SyntaxString": "<プレイヤー名/ID>"
 	},
 	{
 		"Command": "AddTask",
 		"TranslatedCommand": "AddTask",
-		"Description": "Creates a new task",
-		"SyntaxString": "<name>"
+		"Description": "新しいタスクを作成します",
+		"SyntaxString": "<名前>"
 	},
 	{
 		"Command": "AddTaskStep",
 		"TranslatedCommand": "AddTaskStep",
-		"Description": "Creates a new task step",
-		"SyntaxString": "<name>"
+		"Description": "新しいタスクステップを作成します",
+		"SyntaxString": "<名前>"
 	},
 	{
 		"Command": "DelTask",
 		"TranslatedCommand": "DelTask",
-		"Description": "Deletes a task",
+		"Description": "タスクを削除します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "DelTaskStep",
 		"TranslatedCommand": "DelTaskStep",
-		"Description": "Deletes a task step",
+		"Description": "タスクステップを削除します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "TaskStepAttach",
 		"TranslatedCommand": "TaskStepAttach",
-		"Description": "Attaches a task step to another so they start at the same time",
-		"SyntaxString": "<task step name/id> <task step name/id>"
+		"Description": "タスクステップを別のステップに連結し、同時に開始させます",
+		"SyntaxString": "<タスクステップ名/ID> <タスクステップ名/ID>"
 	},
 	{
 		"Command": "TaskInfo",
 		"TranslatedCommand": "TaskInfo",
-		"Description": "Shows info about a task",
+		"Description": "タスクの情報を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "TaskStepPos",
 		"TranslatedCommand": "TaskStepPos",
-		"Description": "Sets the position of a task step",
+		"Description": "タスクステップの位置を設定します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "TaskName",
 		"TranslatedCommand": "TaskName",
-		"Description": "Sets the name of a task",
-		"SyntaxString": "<name>"
+		"Description": "タスクの名前を設定します",
+		"SyntaxString": "<名前>"
 	},
 	{
 		"Command": "TaskRespawnVeh",
 		"TranslatedCommand": "TaskRespawnVeh",
-		"Description": "Toggles whether a task vehicle respawns when destroyed",
+		"Description": "タスク車両が破壊された時にリスポーンするかを切り替えます",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "TaskPay",
 		"TranslatedCommand": "TaskPay",
-		"Description": "Sets the pay for a task",
-		"SyntaxString": "<amount>"
+		"Description": "タスクの報酬を設定します",
+		"SyntaxString": "<金額>"
 	},
 	{
 		"Command": "TaskStartMsg",
 		"TranslatedCommand": "TaskStartMsg",
-		"Description": "Sets the message shown when a task is started",
-		"SyntaxString": "<new message>"
+		"Description": "タスク開始時に表示されるメッセージを設定します",
+		"SyntaxString": "<新しいメッセージ>"
 	},
 	{
 		"Command": "TaskFinishMsg",
 		"TranslatedCommand": "TaskFinishMsg",
-		"Description": "Sets the message shown when a task is finished",
-		"SyntaxString": "<new message>"
+		"Description": "タスク完了時に表示されるメッセージを設定します",
+		"SyntaxString": "<新しいメッセージ>"
 	},
 	{
 		"Command": "TaskArriveMsg",
 		"TranslatedCommand": "TaskArriveMsg",
-		"Description": "Sets the message shown when a task step is arrived at",
-		"SyntaxString": "<new message>"
+		"Description": "タスクステップに到着した時に表示されるメッセージを設定します",
+		"SyntaxString": "<新しいメッセージ>"
 	},
 	{
 		"Command": "TaskNextMsg",
 		"TranslatedCommand": "TaskNextMsg",
-		"Description": "Sets the message shown when a task step is next",
-		"SyntaxString": "<new message>"
+		"Description": "タスクステップが次になった時に表示されるメッセージを設定します",
+		"SyntaxString": "<新しいメッセージ>"
 	},
 	{
 		"Command": "TaskStepStartMsg",
 		"TranslatedCommand": "TaskStepStartMsg",
-		"Description": "Sets the message shown when a task step is started",
-		"SyntaxString": "<new message>"
+		"Description": "タスクステップ開始時に表示されるメッセージを設定します",
+		"SyntaxString": "<新しいメッセージ>"
 	},
 	{
 		"Command": "TaskStepFinishMsg",
 		"TranslatedCommand": "TaskStepFinishMsg",
-		"Description": "Sets the message shown when a task step is finished",
-		"SyntaxString": "<new message>"
+		"Description": "タスクステップ完了時に表示されるメッセージを設定します",
+		"SyntaxString": "<新しいメッセージ>"
 	},
 	{
 		"Command": "TaskEnabled",
 		"TranslatedCommand": "TaskEnabled",
-		"Description": "Toggles whether a task is enabled or not",
+		"Description": "タスクを有効にするかを切り替えます",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "TaskVehColours",
 		"TranslatedCommand": "TaskVehColours",
-		"Description": "Sets the vehicle colours for a task",
-		"SyntaxString": "<colour 1> <colour 2>"
+		"Description": "タスクの車両の色を設定します",
+		"SyntaxString": "<色1> <色2>"
 	},
 	{
 		"Command": "TaskDelays",
 		"TranslatedCommand": "TaskDelays",
-		"Description": "Sets the delay for all task steps",
-		"SyntaxString": "<time in milliseconds>"
+		"Description": "すべてのタスクステップの遅延を設定します",
+		"SyntaxString": "<ミリ秒数>"
 	},
 	{
 		"Command": "TaskStepDelay",
 		"TranslatedCommand": "TaskStepDelay",
-		"Description": "Sets the delay for a task step",
-		"SyntaxString": "<time in milliseconds>"
+		"Description": "タスクステップの遅延を設定します",
+		"SyntaxString": "<ミリ秒数>"
 	},
 	{
 		"Command": "TaskStepType",
 		"TranslatedCommand": "TaskStepType",
-		"Description": "Sets the type of a task step",
-		"SyntaxString": "<type name>"
+		"Description": "タスクステップのタイプを設定します",
+		"SyntaxString": "<タイプ名>"
 	},
 	{
 		"Command": "TaskJob",
 		"TranslatedCommand": "TaskJob",
-		"Description": "Sets a task to be owned by a job",
-		"SyntaxString": "<task name/id> <job name/id>"
+		"Description": "タスクを職業の所有に設定します",
+		"SyntaxString": "<タスク名/ID> <職業名/ID>"
 	},
 	{
 		"Command": "AddVeh",
 		"TranslatedCommand": "AddVeh",
-		"Description": "Creates a permanent vehicle (saves to database)",
-		"SyntaxString": "<model id/name>"
+		"Description": "永続的な車両を作成します (データベースに保存)",
+		"SyntaxString": "<モデルID/名前>"
 	},
 	{
 		"Command": "TempVeh",
 		"TranslatedCommand": "TempVeh",
-		"Description": "Creates a temporary vehicle (does not save to database)",
-		"SyntaxString": "<model id/name>"
+		"Description": "一時的な車両を作成します (データベースに保存しない)",
+		"SyntaxString": "<モデルID/名前>"
 	},
 	{
 		"Command": "DelVeh",
 		"TranslatedCommand": "DelVeh",
-		"Description": "Deletes a vehicle",
+		"Description": "車両を削除します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "NearVeh",
 		"TranslatedCommand": "NearVeh",
-		"Description": "Shows a list of all vehicles within a distance",
+		"Description": "指定した距離内のすべての車両の一覧を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "OldVeh",
 		"TranslatedCommand": "OldVeh",
-		"Description": "Shows information for the last vehicle you were in",
+		"Description": "最後に乗っていた車両の情報を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "LastVeh",
 		"TranslatedCommand": "LastVeh",
-		"Description": "Shows information for last vehicle you were in",
+		"Description": "最後に乗っていた車両の情報を表示します。",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "OldCar",
 		"TranslatedCommand": "OldCar",
-		"Description": "Shows information for the last vehicle you were in",
+		"Description": "最後に乗っていた車両の情報を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "LastCar",
 		"TranslatedCommand": "LastCar",
-		"Description": "Shows information for last vehicle you were in",
+		"Description": "最後に乗っていた車両の情報を表示します。",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Engine",
 		"TranslatedCommand": "Engine",
-		"Description": "Toggle the engine of a vehicle",
+		"Description": "車両のエンジンを切り替えます",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Siren",
 		"TranslatedCommand": "Siren",
-		"Description": "Toggle the siren of a vehicle",
+		"Description": "車両のサイレンを切り替えます",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehInteriorLight",
 		"TranslatedCommand": "VehInteriorLight",
-		"Description": "Toggle the interior light of a vehicle",
+		"Description": "車両の室内灯を切り替えます",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehInsideLight",
 		"TranslatedCommand": "VehInsideLight",
-		"Description": "Toggle the interior light of a vehicle",
+		"Description": "車両の室内灯を切り替えます",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehRoofLight",
 		"TranslatedCommand": "VehRoofLight",
-		"Description": "Toggle the interior light of a vehicle",
+		"Description": "車両の室内灯を切り替えます",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehHazards",
 		"TranslatedCommand": "VehHazards",
-		"Description": "Toggle the hazard lights of a vehicle",
+		"Description": "車両のハザードランプを切り替えます",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehHazardLight",
 		"TranslatedCommand": "VehHazardLight",
-		"Description": "Toggle the hazard lights of a vehicle",
+		"Description": "車両のハザードランプを切り替えます",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehHazardLights",
 		"TranslatedCommand": "VehHazardLights",
-		"Description": "Toggle the hazard lights of a vehicle",
+		"Description": "車両のハザードランプを切り替えます",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehOwner",
 		"TranslatedCommand": "VehOwner",
-		"Description": "Sets a vehicle to be owned by a player",
-		"SyntaxString": "<player id/name>"
+		"Description": "車両をプレイヤーの所有に設定します",
+		"SyntaxString": "<プレイヤーID/名前>"
 	},
 	{
 		"Command": "VehPublic",
 		"TranslatedCommand": "VehPublic",
-		"Description": "Sets a vehicle to be public",
+		"Description": "車両を公共に設定します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehClan",
 		"TranslatedCommand": "VehClan",
-		"Description": "Sets a vehicle to be owned by a clan",
-		"SyntaxString": "<clan id/name>"
+		"Description": "車両をクランの所有に設定します",
+		"SyntaxString": "<クランID/名前>"
 	},
 	{
 		"Command": "VehBiz",
 		"TranslatedCommand": "VehBiz",
-		"Description": "Sets a vehicle to be owned by a business",
+		"Description": "車両をビジネスの所有に設定します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehJob",
 		"TranslatedCommand": "VehJob",
-		"Description": "Sets a vehicle to be owned by a job",
-		"SyntaxString": "[job id/name]"
+		"Description": "車両を職業の所有に設定します",
+		"SyntaxString": "[職業ID/名前]"
 	},
 	{
 		"Command": "VehDelOwner",
 		"TranslatedCommand": "VehDelOwner",
-		"Description": "Removes the owner of a vehicle",
+		"Description": "車両のオーナーを削除します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehRank",
 		"TranslatedCommand": "VehRank",
-		"Description": "Sets the minimum job/clan rank required to use a vehicle",
-		"SyntaxString": "<rank id/name>"
+		"Description": "車両の使用に必要な職業・クランの最低ランクを設定します",
+		"SyntaxString": "<ランクID/名前>"
 	},
 	{
 		"Command": "VehicleRank",
 		"TranslatedCommand": "VehicleRank",
-		"Description": "Sets the minimum job/clan rank required to use a vehicle",
-		"SyntaxString": "<rank id/name>"
+		"Description": "車両の使用に必要な職業・クランの最低ランクを設定します",
+		"SyntaxString": "<ランクID/名前>"
 	},
 	{
 		"Command": "VehInfo",
 		"TranslatedCommand": "VehInfo",
-		"Description": "Shows information about a vehicle",
+		"Description": "車両の情報を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehicleInfo",
 		"TranslatedCommand": "VehicleInfo",
-		"Description": "Shows information about a vehicle",
+		"Description": "車両の情報を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehPark",
 		"TranslatedCommand": "VehPark",
-		"Description": "Sets whether a vehicle will spawn at its current location or wherever a player leaves it",
+		"Description": "車両が現在の位置でスポーンするか、プレイヤーが降りた場所でスポーンするかを設定します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ParkVeh",
 		"TranslatedCommand": "ParkVeh",
-		"Description": "Sets whether a vehicle will spawn at its current location or wherever a player leaves it",
+		"Description": "車両が現在の位置でスポーンするか、プレイヤーが降りた場所でスポーンするかを設定します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehiclePark",
 		"TranslatedCommand": "VehiclePark",
-		"Description": "Sets whether a vehicle will spawn at its current location or wherever a player leaves it",
+		"Description": "車両が現在の位置でスポーンするか、プレイヤーが降りた場所でスポーンするかを設定します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ParkVehicle",
 		"TranslatedCommand": "ParkVehicle",
-		"Description": "Sets whether a vehicle will spawn at its current location or wherever a player leaves it",
+		"Description": "車両が現在の位置でスポーンするか、プレイヤーが降りた場所でスポーンするかを設定します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehRespawnAll",
 		"TranslatedCommand": "VehRespawnAll",
-		"Description": "Respawns all vehicles (also respawns all traffic vehicles)",
+		"Description": "すべての車両をリスポーンします (交通車両もリスポーンします)",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehRespawnEmpty",
 		"TranslatedCommand": "VehRespawnEmpty",
-		"Description": "Respawns all empty/unoccupied vehicles",
+		"Description": "空いているすべての車両をリスポーンします",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehRespawnJob",
 		"TranslatedCommand": "VehRespawnJob",
-		"Description": "Respawns all job vehicles",
+		"Description": "すべての職業車両をリスポーンします",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehRespawnPlr",
 		"TranslatedCommand": "VehRespawnPlr",
-		"Description": "Respawns all player-owned vehicles",
+		"Description": "プレイヤー所有のすべての車両をリスポーンします",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehRespawnClan",
 		"TranslatedCommand": "VehRespawnClan",
-		"Description": "Respawns all clan-owned vehicles",
+		"Description": "クラン所有のすべての車両をリスポーンします",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehRespawnPublic",
 		"TranslatedCommand": "VehRespawnPublic",
-		"Description": "Respawns all public vehicles",
+		"Description": "すべての公共車両をリスポーンします",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehRespawnBiz",
 		"TranslatedCommand": "VehRespawnBiz",
-		"Description": "Respawns all business-owned vehicles",
+		"Description": "ビジネス所有のすべての車両をリスポーンします",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehRespawn",
 		"TranslatedCommand": "VehRespawn",
-		"Description": "Respawns your current vehicle",
+		"Description": "現在の車両をリスポーンします",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehReloadAll",
 		"TranslatedCommand": "VehReloadAll",
-		"Description": "Deletes and reloads all vehicles from database",
+		"Description": "すべての車両を削除し、データベースから再読み込みします",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "CarRespawnAll",
 		"TranslatedCommand": "CarRespawnAll",
-		"Description": "Respawns all vehicles (also respawns all traffic vehicles)",
+		"Description": "すべての車両をリスポーンします (交通車両もリスポーンします)",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "CarRespawnEmpty",
 		"TranslatedCommand": "CarRespawnEmpty",
-		"Description": "Respawns all empty/unoccupied vehicles",
+		"Description": "空いているすべての車両をリスポーンします",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "CarRespawnJob",
 		"TranslatedCommand": "CarRespawnJob",
-		"Description": "Respawns all job vehicles",
+		"Description": "すべての職業車両をリスポーンします",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "CarRespawnPlr",
 		"TranslatedCommand": "CarRespawnPlr",
-		"Description": "Respawns all player-owned vehicles",
+		"Description": "プレイヤー所有のすべての車両をリスポーンします",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "CarRespawnClan",
 		"TranslatedCommand": "CarRespawnClan",
-		"Description": "Respawns all clan-owned vehicles",
+		"Description": "クラン所有のすべての車両をリスポーンします",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "CarRespawnPublic",
 		"TranslatedCommand": "CarRespawnPublic",
-		"Description": "Respawns all public vehicles",
+		"Description": "すべての公共車両をリスポーンします",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "CarRespawnBiz",
 		"TranslatedCommand": "CarRespawnBiz",
-		"Description": "Respawns all business-owned vehicles",
+		"Description": "ビジネス所有のすべての車両をリスポーンします",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "CarRespawn",
 		"TranslatedCommand": "CarRespawn",
-		"Description": "Respawns your current vehicle",
+		"Description": "現在の車両をリスポーンします",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "CarReloadAll",
 		"TranslatedCommand": "CarReloadAll",
-		"Description": "Deletes and reloads all vehicles from database",
+		"Description": "すべての車両を削除し、データベースから再読み込みします",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehRent",
 		"TranslatedCommand": "VehRent",
-		"Description": "Starts renting your current vehicle (if rentable)",
+		"Description": "現在の車両のレンタルを開始します (レンタル可能な場合)",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "RentVeh",
 		"TranslatedCommand": "RentVeh",
-		"Description": "Starts renting your current vehicle (if rentable)",
+		"Description": "現在の車両のレンタルを開始します (レンタル可能な場合)",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehicleRent",
 		"TranslatedCommand": "VehicleRent",
-		"Description": "Starts renting your current vehicle (if rentable)",
+		"Description": "現在の車両のレンタルを開始します (レンタル可能な場合)",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "RentVehicle",
 		"TranslatedCommand": "RentVehicle",
-		"Description": "Starts renting your current vehicle (if rentable)",
+		"Description": "現在の車両のレンタルを開始します (レンタル可能な場合)",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehRentprice",
 		"TranslatedCommand": "VehRentprice",
-		"Description": "Sets your vehicle's rent price",
-		"SyntaxString": ""
+		"Description": "車両のレンタル料金を設定します",
+		"SyntaxString": "<金額>"
 	},
 	{
 		"Command": "VehBuyprice",
 		"TranslatedCommand": "VehBuyprice",
-		"Description": "Sets your vehicle's rent price",
-		"SyntaxString": ""
+		"Description": "乗っている販売店車両の購入価格を設定します",
+		"SyntaxString": "<金額>"
 	},
 	{
 		"Command": "VehicleBuyprice",
 		"TranslatedCommand": "VehicleBuyprice",
-		"Description": "Sets your vehicle's rent price",
+		"Description": "車両のレンタル料金を設定します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehPrice",
 		"TranslatedCommand": "VehPrice",
-		"Description": "Sets your vehicle's rent price",
+		"Description": "車両のレンタル料金を設定します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehiclePrice",
 		"TranslatedCommand": "VehiclePrice",
-		"Description": "Sets your vehicle's rent price",
+		"Description": "車両のレンタル料金を設定します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "RentPriceVeh",
 		"TranslatedCommand": "RentPriceVeh",
-		"Description": "Sets your vehicle's rent price",
+		"Description": "車両のレンタル料金を設定します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BuyPriceVeh",
 		"TranslatedCommand": "BuyPriceVeh",
-		"Description": "Sets your vehicle's rent price",
+		"Description": "車両のレンタル料金を設定します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "StopRentVeh",
 		"TranslatedCommand": "StopRentVeh",
-		"Description": "Stops renting your vehicle",
+		"Description": "車両のレンタルを終了します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehStopRent",
 		"TranslatedCommand": "VehStopRent",
-		"Description": "Stops renting your vehicle",
+		"Description": "車両のレンタルを終了します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehicleRentPrice",
 		"TranslatedCommand": "VehicleRentPrice",
-		"Description": "Sets your vehicle's rent price",
+		"Description": "車両のレンタル料金を設定します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehicleStopRent",
 		"TranslatedCommand": "VehicleStopRent",
-		"Description": "Stops renting your vehicle",
+		"Description": "車両のレンタルを終了します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehBuy",
 		"TranslatedCommand": "VehBuy",
-		"Description": "Purchases your vehicle",
+		"Description": "車両を購入します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehicleBuy",
 		"TranslatedCommand": "VehicleBuy",
-		"Description": "Purchases your vehicle",
+		"Description": "車両を購入します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BuyVeh",
 		"TranslatedCommand": "BuyVeh",
-		"Description": "Purchases your vehicle",
+		"Description": "車両を購入します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BuyVehicle",
 		"TranslatedCommand": "BuyVehicle",
-		"Description": "Purchases your vehicle",
+		"Description": "車両を購入します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehColour",
 		"TranslatedCommand": "VehColour",
-		"Description": "Sets a vehicle's colour",
-		"SyntaxString": "<colour1> <colour2>"
+		"Description": "車両の色を設定します",
+		"SyntaxString": "<色1> <色2>"
 	},
 	{
 		"Command": "VehicleColour",
 		"TranslatedCommand": "VehicleColour",
-		"Description": "Sets a vehicle's colour",
-		"SyntaxString": "<colour1> <colour2>"
+		"Description": "車両の色を設定します",
+		"SyntaxString": "<色1> <色2>"
 	},
 	{
 		"Command": "VehicleUpgrade",
 		"TranslatedCommand": "VehicleUpgrade",
-		"Description": "Sets a vehicle's upgrades",
-		"SyntaxString": "<slot 0-13> <upgrade 0-2>"
+		"Description": "車両のアップグレードを設定します",
+		"SyntaxString": "<スロット 0-13> <アップグレード 0-2>"
 	},
 	{
 		"Command": "VehUpgrade",
 		"TranslatedCommand": "VehUpgrade",
-		"Description": "Sets a vehicle's upgrades",
-		"SyntaxString": "<slot 0-13> <upgrade 0-2>"
+		"Description": "車両のアップグレードを設定します",
+		"SyntaxString": "<スロット 0-13> <アップグレード 0-2>"
 	},
 	{
 		"Command": "VehLivery",
 		"TranslatedCommand": "VehLivery",
-		"Description": "Sets your vehicle's livery/paintjob",
-		"SyntaxString": "<livery id>"
+		"Description": "車両のラッピング・ペイントジョブを設定します",
+		"SyntaxString": "<ラッピングID>"
 	},
 	{
 		"Command": "VehicleLivery",
 		"TranslatedCommand": "VehicleLivery",
-		"Description": "Sets your vehicle's livery/paintjob",
-		"SyntaxString": "<livery id>"
+		"Description": "車両のラッピング・ペイントジョブを設定します",
+		"SyntaxString": "<ラッピングID>"
 	},
 	{
 		"Command": "VehRepair",
 		"TranslatedCommand": "VehRepair",
-		"Description": "Repairs your vehicle",
+		"Description": "車両を修理します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehicleRepair",
 		"TranslatedCommand": "VehicleRepair",
-		"Description": "Repairs your vehicle",
+		"Description": "車両を修理します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "RepairVeh",
 		"TranslatedCommand": "RepairVeh",
-		"Description": "Repairs your vehicle",
+		"Description": "車両を修理します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "RepairVehicle",
 		"TranslatedCommand": "RepairVehicle",
-		"Description": "Repairs your vehicle",
+		"Description": "車両を修理します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Passenger",
 		"TranslatedCommand": "Passenger",
-		"Description": "Enters a vehicle as passenger",
+		"Description": "助手席に乗り込みます",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "MyVehicles",
 		"TranslatedCommand": "MyVehicles",
-		"Description": "Shows all vehicles owned by you",
+		"Description": "所有しているすべての車両を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "MyVeh",
 		"TranslatedCommand": "MyVeh",
-		"Description": "Shows all vehicles owned by you",
+		"Description": "所有しているすべての車両を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "MyVehicle",
 		"TranslatedCommand": "MyVehicle",
-		"Description": "Shows all vehicles owned by you",
+		"Description": "所有しているすべての車両を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ClanVehicles",
 		"TranslatedCommand": "ClanVehicles",
-		"Description": "Shows all vehicles owned by your clan",
+		"Description": "クランが所有するすべての車両を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ClanVeh",
 		"TranslatedCommand": "ClanVeh",
-		"Description": "Shows all vehicles owned by your clan",
+		"Description": "クランが所有するすべての車両を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ClanVehicle",
 		"TranslatedCommand": "ClanVehicle",
-		"Description": "Shows all vehicles owned by your clan",
+		"Description": "クランが所有するすべての車両を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "JobVehicles",
 		"TranslatedCommand": "JobVehicles",
-		"Description": "Shows all vehicles owned by your job",
+		"Description": "職業が所有するすべての車両を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "JobVeh",
 		"TranslatedCommand": "JobVeh",
-		"Description": "Shows all vehicles owned by your job",
+		"Description": "職業が所有するすべての車両を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "JobVehicle",
 		"TranslatedCommand": "JobVehicle",
-		"Description": "Shows all vehicles owned by your job",
+		"Description": "職業が所有するすべての車両を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizVehicle",
 		"TranslatedCommand": "BizVehicle",
-		"Description": "Shows all vehicles owned by your business",
+		"Description": "ビジネスが所有するすべての車両を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "BizVeh",
 		"TranslatedCommand": "BizVeh",
-		"Description": "Shows all vehicles owned by your business",
+		"Description": "ビジネスが所有するすべての車両を表示します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehScenario",
 		"TranslatedCommand": "VehScenario",
-		"Description": "Sets your vehicle to a scenario",
-		"SyntaxString": "<scenario name/id>"
+		"Description": "車両をシナリオに設定します",
+		"SyntaxString": "<シナリオ名/ID>"
 	},
 	{
 		"Command": "VehExport",
 		"TranslatedCommand": "VehExport",
-		"Description": "Sells your vehicle to export service",
+		"Description": "車両を輸出業者に売却します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "ExportVeh",
 		"TranslatedCommand": "ExportVeh",
-		"Description": "Sells your vehicle to export service",
+		"Description": "車両を輸出業者に売却します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "Trunk",
 		"TranslatedCommand": "Trunk",
-		"Description": "Opens/closes your vehicle's trunk",
+		"Description": "車両のトランクを開閉します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "SellVehicle",
 		"TranslatedCommand": "SellVehicle",
-		"Description": "Sells your vehicle to another player",
+		"Description": "車両を他のプレイヤーに売却します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "SellVeh",
 		"TranslatedCommand": "SellVeh",
-		"Description": "Sells your vehicle to another player",
+		"Description": "車両を他のプレイヤーに売却します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "DriveToBiz",
 		"TranslatedCommand": "DriveToBiz",
-		"Description": "Drives your vehicle to a business",
+		"Description": "車両をビジネスまで運転します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "DriveToLoc",
 		"TranslatedCommand": "DriveToLoc",
-		"Description": "Drives your vehicle to a location",
+		"Description": "車両を地点まで運転します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehTypeMass",
 		"TranslatedCommand": "VehTypeMass",
-		"Description": "Sets the mass of a vehicle (used for towing)",
+		"Description": "車両の質量を設定します (牽引に使用)",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehTypeHorsePower",
 		"TranslatedCommand": "VehTypeHorsePower",
-		"Description": "Sets the horsepower of a vehicle (used for towing)",
+		"Description": "車両の馬力を設定します (牽引に使用)",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehTypeTrunkDistance",
 		"TranslatedCommand": "VehTypeTrunkDistance",
-		"Description": "Sets the distance to use a vehicle's trunk",
+		"Description": "車両のトランクを使用できる距離を設定します",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehTypeTrunkCapacity",
 		"TranslatedCommand": "VehTypeTrunkCapacity",
-		"Description": "Sets the capacity of a vehicle's trunk (in kilograms)",
+		"Description": "車両のトランクの容量を設定します (キログラム)",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehTypeDashCapacity",
 		"TranslatedCommand": "VehTypeDashCapacity",
-		"Description": "Sets the capacity of a vehicle's dash compartment (in kilograms)",
+		"Description": "車両のダッシュボード収納の容量を設定します (キログラム)",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehTypeFuelCapacity",
 		"TranslatedCommand": "VehTypeFuelCapacity",
-		"Description": "Sets the fuel capacity of a vehicle (in liters)",
+		"Description": "車両の燃料容量を設定します (リットル)",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehTypeFuelConsumption",
 		"TranslatedCommand": "VehTypeFuelConsumption",
-		"Description": "Sets the fuel consumption of a vehicle (in liters per 100km)",
+		"Description": "車両の燃費を設定します (100kmあたりのリットル数)",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "VehTypeLockable",
 		"TranslatedCommand": "VehTypeLockable",
-		"Description": "Sets whether a vehicle type can be locked (usually disabled for motorcycles)",
+		"Description": "車両タイプを施錠できるかを設定します (通常バイクでは無効)",
 		"SyntaxString": ""
+	},
+	{
+		"Command": "TaskLaps",
+		"TranslatedCommand": "TaskLaps",
+		"Description": "レースタスクでレーサーが完走する必要があるラップ数 (RaceFinish ステップの通過回数) を設定します",
+		"SyntaxString": "<金額>"
+	},
+	{
+		"Command": "TaskFlags",
+		"TranslatedCommand": "TaskFlags",
+		"Description": "タスクのフラグを設定します (StartableByPlayers でプレイヤーが /EventHost でホストできるようになります)",
+		"SyntaxString": "[フラグ名]"
+	},
+	{
+		"Command": "TaskOwnVehTypes",
+		"TranslatedCommand": "TaskOwnVehTypes",
+		"Description": "タスクでプレイヤーが自分の車両として持ち込める車両タイプを切り替えます (タスクフラグ AllowOwnVehicle が必要)。タイプ未指定の場合はすべての車両が使用可能",
+		"SyntaxString": "[車両タイプ名/ID | clear]"
+	},
+	{
+		"Command": "TaskRequireBizType",
+		"TranslatedCommand": "TaskRequireBizType",
+		"Description": "タスクを開始するためにプレイヤー (またはそのクラン) が所有する必要があるビジネスタイプを切り替えます (タスクフラグ RequireBusiness が必要)。タイプ未指定の場合はすべてのビジネスが対象",
+		"SyntaxString": "[ビジネスタイプ | clear]"
+	},
+	{
+		"Command": "EventList",
+		"TranslatedCommand": "EventList",
+		"Description": "今いるイベント地点で開催中のイベントを表示します",
+		"SyntaxString": ""
+	},
+	{
+		"Command": "EventHost",
+		"TranslatedCommand": "EventHost",
+		"Description": "今いるイベント地点でプレイヤーイベント (レースなど) をホストします",
+		"SyntaxString": "<名前>"
+	},
+	{
+		"Command": "EventJoin",
+		"TranslatedCommand": "EventJoin",
+		"Description": "今いるイベント地点で開催中のイベントに参加します",
+		"SyntaxString": ""
+	},
+	{
+		"Command": "EventLeave",
+		"TranslatedCommand": "EventLeave",
+		"Description": "参加中のイベントから退出します",
+		"SyntaxString": ""
+	},
+	{
+		"Command": "EventStart",
+		"TranslatedCommand": "EventStart",
+		"Description": "ホストしているイベントを参加者全員で開始します",
+		"SyntaxString": ""
+	},
+	{
+		"Command": "EventGo",
+		"TranslatedCommand": "EventGo",
+		"Description": "ホストしているイベントのレースのカウントダウンを開始します",
+		"SyntaxString": ""
+	},
+	{
+		"Command": "EventKick",
+		"TranslatedCommand": "EventKick",
+		"Description": "ホストしているイベントからプレイヤーを退出させます (ロビーのホストを退出させるとロビーはキャンセルされます)",
+		"SyntaxString": "<プレイヤー名/ID> [理由]"
+	},
+	{
+		"Command": "EventCancel",
+		"TranslatedCommand": "EventCancel",
+		"Description": "ホストしているイベントをキャンセルします",
+		"SyntaxString": ""
+	},
+	{
+		"Command": "TaskStepDistance",
+		"TranslatedCommand": "TaskStepDistance",
+		"Description": "タスクステップに到達するためにプレイヤーが近づく必要がある距離を設定します (現在のステップ、または指定したステップ)",
+		"SyntaxString": "<距離> [ステップ名/ID]"
+	},
+	{
+		"Command": "EventMinPlayers",
+		"TranslatedCommand": "EventMinPlayers",
+		"Description": "タスクのイベント開始に必要な最少プレイヤー数を設定します (現在のタスク、または指定したタスク)",
+		"SyntaxString": "<金額> [タスク名/ID]"
+	},
+	{
+		"Command": "EventMaxPlayers",
+		"TranslatedCommand": "EventMaxPlayers",
+		"Description": "タスクのイベントに参加できる最大プレイヤー数を設定します (現在のタスク、または指定したタスク)",
+		"SyntaxString": "<数量、0でスタートグリッドのサイズ> [タスク名/ID]"
+	},
+	{
+		"Command": "VehTask",
+		"TranslatedCommand": "VehTask",
+		"Description": "車両をタスクの所有に設定します (タスク・イベントの開始後は参加者のみ運転可能)",
+		"SyntaxString": "<タスク名/ID>"
 	}
 ]
