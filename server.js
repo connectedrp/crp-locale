@@ -13,11 +13,11 @@ let translatorConfig = null;
 let cachedTranslations = [];
 
 exportFunction("isTranslationCached", isTranslationCached);
-exportFunction("translateMessage", function (fromLocale, toLocale, messageText) {
-	translateMessage(messageText, fromLocale, toLocale, doNotTranslate).then(translatedMessage => { return translatedMessage });
+exportFunction("translateMessage", function (fromLocale, toLocale, messageText, doNotTranslate = false) {
+	return translateMessage(messageText, fromLocale, toLocale, doNotTranslate);
 });
-exportFunction("getTranslateURL", function () { return translatorConfig.translateURL; });
-exportFunction("getTranslateAPIEmail", function () { return translatorConfig.apiEmail; });
+exportFunction("getTranslateURL", function () { return (translatorConfig != null) ? translatorConfig.translateURL : ""; });
+exportFunction("getTranslateAPIEmail", function () { return (translatorConfig != null) ? translatorConfig.apiEmail : ""; });
 
 // ===========================================================================
 
@@ -124,7 +124,7 @@ function translateMissingTextStrings() {
 			if (typeof getLocaleStrings(locale.id)[key] == "string") {
 				if (getLocaleStrings(locale.id)[key] === getLocaleStrings(getDefaultLanguageId())[key] && getLocaleStrings(getDefaultLanguageId())[key].toUpperCase().indexOf("DO NOT TRANSLATE") == -1) {
 					translateMessage(getLocaleStrings(getDefaultLanguageId())[key], getLocaleData(getDefaultLanguageId()).isoCode, locale.isoCode).then((translatedText) => {
-						if (translatedMessage == null) {
+						if (translatedText == null) {
 							console.error(`[${thisResource.name}] Locale ${locale.name} string ${key} is still in English. Attempted translation returned NULL!`);
 						} else {
 							console.log(`[${thisResource.name}] Locale ${locale.name} string ${key} is still in English. Translated to '${translatedText}'`);
@@ -136,7 +136,7 @@ function translateMissingTextStrings() {
 				Object.keys(getLocaleStrings(locale.id)[key]).forEach(key2 => {
 					if (getLocaleStrings(locale.id)[key][key2] === getLocaleStrings(getDefaultLanguageId())[key][key2] && getLocaleStrings(getDefaultLanguageId())[key][key2].toUpperCase().indexOf("DO NOT TRANSLATE") == -1) {
 						translateMessage(getLocaleStrings(getDefaultLanguageId())[key][key2], getLocaleData(getDefaultLanguageId()).isoCode, locale.isoCode).then((translatedText) => {
-							if (translatedMessage == null) {
+							if (translatedText == null) {
 								console.error(`[${thisResource.name}] Locale ${locale.name} string ${key}/${key2} is still in English. Attempted translation returned NULL!`);
 							} else {
 								console.log(`[${thisResource.name}] Locale ${locale.name} string ${key}/${key2} is still in English. Translated to '${translatedText}'`);

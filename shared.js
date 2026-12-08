@@ -75,8 +75,7 @@ exportFunction("getDefaultLanguageId", getDefaultLanguageId);
 function getLocaleString(localeId, stringName, args) {
 	let tempString = getRawLocaleString(localeId, stringName);
 	if (tempString == "" || tempString == null || typeof tempString == "undefined") {
-		mainResource.exports.logToConsole(LOG_ERROR, `[${thisResource.name}] Locale string missing for ${stringName} on language ${getLocaleData(localeId).englishName}`);
-		mainResource.exports.submitBugReport(null, `(AUTOMATED REPORT) Locale string "${stringName}" is missing for "${getLocaleData(localeId).englishName}"`);
+		reportMissingLocaleString(localeId, stringName);
 		return `${getLocaleData(localeId).englishName} locale message missing for "${stringName}" (reported to developer)`;
 	}
 
@@ -94,8 +93,7 @@ function getLocaleString(localeId, stringName, args) {
 function getGroupedLocaleString(localeId, stringName, index, args) {
 	let tempString = getRawGroupedLocaleString(localeId, stringName, index);
 	if (tempString == "" || tempString == null || typeof tempString == "undefined") {
-		mainResource.exports.logToConsole(LOG_WARN, `[${thisResource.name}] Locale string missing for index ${index} of "${stringName}" on language ${getLocaleData(localeId).englishName}`);
-		mainResource.exports.submitBugReport(null, `(AUTOMATED REPORT) Locale string index ${index} of "${stringName}" is missing for "${getLocaleData(localeId).englishName}"`);
+		reportMissingLocaleString(localeId, stringName, index);
 		return `${getLocaleData(localeId).englishName} locale message missing for index "${index}" of "${stringName}" (reported to developer)`;
 	}
 
@@ -115,13 +113,51 @@ function getGroupedLocaleString(localeId, stringName, index, args) {
  * @returns {String} stringText
  */
 function getRawLocaleString(localeId, stringName) {
-	if (typeof getLocaleStrings(localeId)[stringName] == "undefined") {
-		mainResource.exports.logToConsole(LOG_WARN, `[${thisResource.name}] Locale string missing for ${getLocaleStrings(localeId)[stringName]} on language ${getLocaleData(localeId).englishName}[${localeId}]`);
-		mainResource.exports.submitBugReport(null, `(AUTOMATED REPORT) Locale string is missing for "${getLocaleStrings(localeId)[stringName]}" on language ${getLocaleData(localeId).englishName}[${localeId}]`);
+	let strings = getLocaleStrings(localeId);
+
+	// Locale isn't loaded (disabled, or needs unicode). Use the default language instead of throwing.
+	if (strings == null) {
+		strings = getLocaleStrings(getDefaultLanguageId());
+		localeId = getDefaultLanguageId();
+	}
+
+	if (strings == null || typeof strings[stringName] == "undefined") {
+		reportMissingLocaleString(localeId, stringName);
+
+		let defaultStrings = getLocaleStrings(getDefaultLanguageId());
+		if (localeId != getDefaultLanguageId() && defaultStrings != null && typeof defaultStrings[stringName] != "undefined") {
+			return defaultStrings[stringName];
+		}
+
 		return `${getLocaleData(localeId).englishName} locale message missing for "${stringName}" (reported to developer)`;
 	}
 
-	return getLocaleStrings(localeId)[stringName];
+	return strings[stringName];
+}
+
+// ===========================================================================
+
+// Each missing string is only reported once per resource start. Reporting on every lookup meant a database
+// insert and a Discord post for every player each time a common message was shown.
+let reportedMissingLocaleStrings = new Set();
+
+function reportMissingLocaleString(localeId, stringName, index = null) {
+	let reportKey = `${localeId}|${stringName}|${index}`;
+	if (reportedMissingLocaleStrings.has(reportKey)) {
+		return false;
+	}
+	reportedMissingLocaleStrings.add(reportKey);
+
+	let localeName = (getLocaleData(localeId) != null) ? getLocaleData(localeId).englishName : localeId;
+	let stringDisplay = (index != null) ? `index ${index} of "${stringName}"` : `"${stringName}"`;
+
+	console.warn(`[${thisResource.name}] Locale string ${stringDisplay} is missing for ${localeName}[${localeId}]`);
+
+	if (mainResource != null && mainResource.isStarted && typeof mainResource.exports.submitBugReport == "function") {
+		mainResource.exports.submitBugReport(`(AUTOMATED REPORT) Locale string ${stringDisplay} is missing for ${localeName}[${localeId}]`);
+	}
+
+	return true;
 }
 
 // ===========================================================================
@@ -136,18 +172,24 @@ function getRawLocaleString(localeId, stringName) {
 // ===========================================================================
 
 function getRawGroupedLocaleString(localeId, stringName, index) {
-	if (typeof getLocaleStrings(localeId)[stringName] == "undefined") {
-		mainResource.exports.logToConsole(LOG_ERROR, `[${thisResource.name}] Grouped locale string missing for string ${stringName} on language ${getLocaleData(localeId).englishName}[${localeId}]`);
-		mainResource.exports.submitBugReport(null, `(AUTOMATED REPORT) Grouped locale string is missing for string "${stringName}" on language ${getLocaleData(localeId).englishName}[${localeId}]`);
+	let strings = getLocaleStrings(localeId);
+	if (strings == null) {
+		strings = getLocaleStrings(getDefaultLanguageId());
+		localeId = getDefaultLanguageId();
 	}
 
-	if (typeof getLocaleStrings(localeId)[stringName][index] == "undefined") {
-		mainResource.exports.logToConsole(LOG_ERROR, `[${thisResource.name}] Grouped locale string missing for index ${index} of string ${stringName} on language ${getLocaleData(localeId).englishName}[${localeId}]`);
-		mainResource.exports.submitBugReport(null, `(AUTOMATED REPORT) Grouped locale string is missing for index ${index} of string "${stringName}" on language ${getLocaleData(localeId).englishName}[${localeId}]`);
+	if (strings == null || typeof strings[stringName] == "undefined" || strings[stringName] == null || typeof strings[stringName][index] == "undefined") {
+		reportMissingLocaleString(localeId, stringName, index);
+
+		let defaultStrings = getLocaleStrings(getDefaultLanguageId());
+		if (localeId != getDefaultLanguageId() && defaultStrings != null && defaultStrings[stringName] != null && typeof defaultStrings[stringName][index] != "undefined") {
+			return defaultStrings[stringName][index];
+		}
+
 		return `${getLocaleData(localeId).englishName} locale message missing for "${stringName}" (reported to developer)`;
 	}
 
-	return getLocaleStrings(localeId)[stringName][index];
+	return strings[stringName][index];
 }
 
 // ===========================================================================
