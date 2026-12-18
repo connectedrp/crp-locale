@@ -13,8 +13,8 @@ let translatorConfig = null;
 let cachedTranslations = [];
 
 exportFunction("isTranslationCached", isTranslationCached);
-exportFunction("translateMessage", function (fromLocale, toLocale, messageText, doNotTranslate = false) {
-	return translateMessage(messageText, fromLocale, toLocale, doNotTranslate);
+exportFunction("translateMessage", function (fromLocale, toLocale, messageText, doNotTranslate = false, callback) {
+	translateMessage(messageText, fromLocale, toLocale, doNotTranslate, callback);
 });
 exportFunction("getTranslateURL", function () { return (translatorConfig != null) ? translatorConfig.translateURL : ""; });
 exportFunction("getTranslateAPIEmail", function () { return (translatorConfig != null) ? translatorConfig.apiEmail : ""; });
@@ -123,7 +123,7 @@ function translateMissingTextStrings() {
 			//}
 			if (typeof getLocaleStrings(locale.id)[key] == "string") {
 				if (getLocaleStrings(locale.id)[key] === getLocaleStrings(getDefaultLanguageId())[key] && getLocaleStrings(getDefaultLanguageId())[key].toUpperCase().indexOf("DO NOT TRANSLATE") == -1) {
-					translateMessage(getLocaleStrings(getDefaultLanguageId())[key], getLocaleData(getDefaultLanguageId()).isoCode, locale.isoCode).then((translatedText) => {
+					translateMessage(getLocaleStrings(getDefaultLanguageId())[key], getLocaleData(getDefaultLanguageId()).isoCode, locale.isoCode, false, (translatedText) => {
 						if (translatedText == null) {
 							console.error(`[${thisResource.name}] Locale ${locale.name} string ${key} is still in English. Attempted translation returned NULL!`);
 						} else {
@@ -135,7 +135,7 @@ function translateMissingTextStrings() {
 			} else if (typeof getLocaleStrings(locale.id)[key] == "object") {
 				Object.keys(getLocaleStrings(locale.id)[key]).forEach(key2 => {
 					if (getLocaleStrings(locale.id)[key][key2] === getLocaleStrings(getDefaultLanguageId())[key][key2] && getLocaleStrings(getDefaultLanguageId())[key][key2].toUpperCase().indexOf("DO NOT TRANSLATE") == -1) {
-						translateMessage(getLocaleStrings(getDefaultLanguageId())[key][key2], getLocaleData(getDefaultLanguageId()).isoCode, locale.isoCode).then((translatedText) => {
+						translateMessage(getLocaleStrings(getDefaultLanguageId())[key][key2], getLocaleData(getDefaultLanguageId()).isoCode, locale.isoCode, false, (translatedText) => {
 							if (translatedText == null) {
 								console.error(`[${thisResource.name}] Locale ${locale.name} string ${key}/${key2} is still in English. Attempted translation returned NULL!`);
 							} else {
@@ -160,54 +160,53 @@ function saveMissingTranslations() {
 
 // ===========================================================================
 
-async function translateMessage(messageText, translateFrom = "en", translateTo = "en", doNotTranslate = false) {
-	return new Promise(resolve => {
-		if (translateFrom == translateTo) {
-			resolve(messageText);
+// Calls callback(translatedText) when done. No promise: the server never runs promise callbacks (.then), so they'd never fire
+function translateMessage(messageText, translateFrom = "en", translateTo = "en", doNotTranslate = false, callback) {
+	if (translateFrom == translateTo) {
+		callback(messageText);
+		return;
+	}
+
+	if (typeof cachedTranslations[translateFrom] == "undefined") {
+		cachedTranslations[translateFrom] = {};
+	}
+
+	if (typeof cachedTranslations[translateFrom][translateTo] == "undefined") {
+		cachedTranslations[translateFrom][translateTo] = [];
+	}
+
+	for (let i in cachedTranslations[translateFrom][translateTo]) {
+		if (cachedTranslations[translateFrom][translateTo][i][0] == messageText) {
+			console.warn(`[${thisResource.name}] Using existing translation for ${translateFrom} to ${translateTo}: ${messageText} (${cachedTranslations[translateFrom][translateTo][i][1]}`);
+			callback(cachedTranslations[translateFrom][translateTo][i][1]);
 			return;
 		}
+	}
 
-		if (typeof cachedTranslations[translateFrom] == "undefined") {
-			cachedTranslations[translateFrom] = {};
-		}
+	console.log(`[${thisResource.name}] Attempting translation (From: ${translateFrom}, To: ${translateTo}, Message: ${messageText}`);
 
-		if (typeof cachedTranslations[translateFrom][translateTo] == "undefined") {
-			cachedTranslations[translateFrom][translateTo] = [];
-		}
-
-		for (let i in cachedTranslations[translateFrom][translateTo]) {
-			if (cachedTranslations[translateFrom][translateTo][i][0] == messageText) {
-				console.warn(`[${thisResource.name}] Using existing translation for ${translateFrom} to ${translateTo}: ${messageText} (${cachedTranslations[translateFrom][translateTo][i][1]}`);
-				resolve(cachedTranslations[translateFrom][translateTo][i][1]);
+	let thisTranslationURL = translatorConfig.translateURL.format(encodeURI(messageText), translateFrom, translateTo, translatorConfig.apiEmail);
+	httpGet(
+		thisTranslationURL,
+		"",
+		function (data) {
+			data = arrayBufferToString(data);
+			//tdata = data.substr(0, data.lastIndexOf("}")+1);
+			let translationData = null;
+			try {
+				translationData = JSON.parse(data);
+			} catch (e) {
+				console.error(`[${thisResource.name}] Error parsing translation data (From: ${translateFrom}, To: ${translateTo}, Message: ${messageText}, URL: ${thisTranslationURL}). Error: ${e} in ${e.stack}`);
+				callback(messageText);
 				return;
 			}
+
+			cachedTranslations[translateFrom][translateTo].push([messageText, translationData.responseData.translatedText]);
+			console.log(`[${thisResource.name}] Translation complete: ${translationData.responseData.translatedText}`);
+			callback(translationData.responseData.translatedText == messageText ? null : translationData.responseData.translatedText);
+			return;
+		},
+		function (data) {
 		}
-
-		console.log(`[${thisResource.name}] Attempting translation (From: ${translateFrom}, To: ${translateTo}, Message: ${messageText}`);
-
-		let thisTranslationURL = translatorConfig.translateURL.format(encodeURI(messageText), translateFrom, translateTo, translatorConfig.apiEmail);
-		httpGet(
-			thisTranslationURL,
-			"",
-			function (data) {
-				data = arrayBufferToString(data);
-				//tdata = data.substr(0, data.lastIndexOf("}")+1);
-				let translationData = null;
-				try {
-					translationData = JSON.parse(data);
-				} catch (e) {
-					console.error(`[${thisResource.name}] Error parsing translation data (From: ${translateFrom}, To: ${translateTo}, Message: ${messageText}, URL: ${thisTranslationURL}). Error: ${e} in ${e.stack}`);
-					resolve(messageText);
-					return;
-				}
-
-				cachedTranslations[translateFrom][translateTo].push([messageText, translationData.responseData.translatedText]);
-				console.log(`[${thisResource.name}] Translation complete: ${translationData.responseData.translatedText}`);
-				resolve(translationData.responseData.translatedText == messageText ? null : translationData.responseData.translatedText);
-				return;
-			},
-			function (data) {
-			}
-		);
-	});
+	);
 }
