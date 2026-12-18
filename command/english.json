@@ -516,6 +516,12 @@
 		"SyntaxString": "[business id]"
 	},
 	{
+		"Command": "BizTaxExempt",
+		"TranslatedCommand": "BizTaxExempt",
+		"Description": "Toggles tax exemption for the business you're at, using your tax exemption points",
+		"SyntaxString": ""
+	},
+	{
 		"Command": "BizFloorItems",
 		"TranslatedCommand": "BizFloorItems",
 		"Description": "Shows all business floor items (for sale) to a player",
@@ -1707,6 +1713,12 @@
 		"SyntaxString": ""
 	},
 	{
+		"Command": "HouseTaxExempt",
+		"TranslatedCommand": "HouseTaxExempt",
+		"Description": "Toggles tax exemption for the house you're at, using your tax exemption points",
+		"SyntaxString": ""
+	},
+	{
 		"Command": "HouseBuy",
 		"TranslatedCommand": "HouseBuy",
 		"Description": "Purchases a house",
@@ -1877,20 +1889,32 @@
 	{
 		"Command": "Drop",
 		"TranslatedCommand": "Drop",
-		"Description": "Drops your currently equipped item or the item in the specified slot",
-		"SyntaxString": "[slot]"
+		"Description": "Drops your currently equipped item or the item in the specified slot. Add an amount to only drop part of it",
+		"SyntaxString": "[slot] [amount]"
 	},
 	{
 		"Command": "Put",
 		"TranslatedCommand": "Put",
-		"Description": "Puts an item from your inventory into the nearest item place (Vehicle trunk/dash, house, business, etc)",
-		"SyntaxString": "[slot]"
+		"Description": "Puts an item from your inventory into the nearest item place (Vehicle trunk/dash, house, business, etc). Add an amount to only put part of it",
+		"SyntaxString": "[slot] [amount]"
 	},
 	{
 		"Command": "Take",
 		"TranslatedCommand": "Take",
-		"Description": "Takes an item from the nearest item place (Vehicle trunk, dash, house, business, etc)",
-		"SyntaxString": "[slot]"
+		"Description": "Takes an item from the nearest item place (Vehicle trunk, dash, house, business, etc). Add an amount to only take part of it",
+		"SyntaxString": "[slot] [amount]"
+	},
+	{
+		"Command": "Give",
+		"TranslatedCommand": "Give",
+		"Description": "Gives a nearby player your currently equipped item or the item in the specified slot. Add an amount to only give part of it",
+		"SyntaxString": "<player name/id> [slot] [amount]"
+	},
+	{
+		"Command": "Split",
+		"TranslatedCommand": "Split",
+		"Description": "Splits an amount off of an item in your inventory into a new item",
+		"SyntaxString": "<slot> <amount>"
 	},
 	{
 		"Command": "Use",
@@ -2988,6 +3012,12 @@
 		"Command": "Suicide",
 		"TranslatedCommand": "Suicide",
 		"Description": "Kills yourself",
+		"SyntaxString": ""
+	},
+	{
+		"Command": "Respawn",
+		"TranslatedCommand": "Respawn",
+		"Description": "Respawns you at the hospital after you've been killed",
 		"SyntaxString": ""
 	},
 	{
@@ -4284,6 +4314,12 @@
 		"SyntaxString": ""
 	},
 	{
+		"Command": "VehTaxExempt",
+		"TranslatedCommand": "VehTaxExempt",
+		"Description": "Toggles tax exemption for the vehicle you're in, using your tax exemption points",
+		"SyntaxString": ""
+	},
+	{
 		"Command": "VehicleInfo",
 		"TranslatedCommand": "VehicleInfo",
 		"Description": "Shows information about a vehicle",
@@ -4764,6 +4800,12 @@
 		"SyntaxString": ""
 	},
 	{
+		"Command": "TaskType",
+		"TranslatedCommand": "TaskType",
+		"Description": "Sets a task's type, which decides the skins players can pick on it (your current task, or the named one)",
+		"SyntaxString": "<type name | auto> [task name/id]"
+	},
+	{
 		"Command": "TaskLaps",
 		"TranslatedCommand": "TaskLaps",
 		"Description": "Sets how many laps racers need to complete (crossing the RaceFinish step) for a race task",
@@ -4812,6 +4854,30 @@
 		"SyntaxString": ""
 	},
 	{
+		"Command": "EventSkin",
+		"TranslatedCommand": "EventSkin",
+		"Description": "Picks one of the skins for the event or task you're on, worn until you leave it (0 for your own skin)",
+		"SyntaxString": "[skin id/name]"
+	},
+	{
+		"Command": "TaskAddSkin",
+		"TranslatedCommand": "TaskAddSkin",
+		"Description": "Adds a skin players can pick on every task of a type (Race, Bootlegging, etc)",
+		"SyntaxString": "<task type> <skin name/id>"
+	},
+	{
+		"Command": "TaskRemoveSkin",
+		"TranslatedCommand": "TaskRemoveSkin",
+		"Description": "Removes a skin from a task type (Race, Bootlegging, etc)",
+		"SyntaxString": "<task type> [skin name/number]"
+	},
+	{
+		"Command": "TaskDelSkin",
+		"TranslatedCommand": "TaskDelSkin",
+		"Description": "Removes a skin from a task type (Race, Bootlegging, etc)",
+		"SyntaxString": "<task type> [skin name/number]"
+	},
+	{
 		"Command": "EventStart",
 		"TranslatedCommand": "EventStart",
 		"Description": "Starts the event you're hosting for everyone who joined",
@@ -4858,5 +4924,113 @@
 		"TranslatedCommand": "VehTask",
 		"Description": "Sets a vehicle to be owned by a task (only drivable by its participants once the task/event has started)",
 		"SyntaxString": "<task name/id>"
+	},
+	{
+		"Command": "Mail",
+		"TranslatedCommand": "Mail",
+		"Description": "Shows your letters. Use at a post office or a house you own",
+		"SyntaxString": "[page]"
+	},
+	{
+		"Command": "Letters",
+		"TranslatedCommand": "Letters",
+		"Description": "Shows your letters. Use at a post office or a house you own",
+		"SyntaxString": "[page]"
+	},
+	{
+		"Command": "ReadLetter",
+		"TranslatedCommand": "ReadLetter",
+		"Description": "Reads one of the letters in your mailbox, or the next unread one if you don't use a number",
+		"SyntaxString": "[letter number]"
+	},
+	{
+		"Command": "SendLetter",
+		"TranslatedCommand": "SendLetter",
+		"Description": "Mails the letter you're holding, or a new one, to another character (even if they're offline)",
+		"SyntaxString": "<first name> <last name> [message]"
+	},
+	{
+		"Command": "SendItem",
+		"TranslatedCommand": "SendItem",
+		"Description": "Mails the item you're holding in a package to another character (even if they're offline)",
+		"SyntaxString": "<first name> <last name>"
+	},
+	{
+		"Command": "DeleteLetter",
+		"TranslatedCommand": "DeleteLetter",
+		"Description": "Throws away one of the letters in your mailbox",
+		"SyntaxString": "<letter number>"
+	},
+	{
+		"Command": "WriteLetter",
+		"TranslatedCommand": "WriteLetter",
+		"Description": "Writes a letter to mail or keep",
+		"SyntaxString": "[first name] [last name]"
+	},
+	{
+		"Command": "AddBizTemplate",
+		"TranslatedCommand": "AddBizTemplate",
+		"Description": "Starts a property template with the business you're at as its base",
+		"SyntaxString": "<template name>"
+	},
+	{
+		"Command": "BizTemplate",
+		"TranslatedCommand": "BizTemplate",
+		"Description": "Adds the business you're at to a property template",
+		"SyntaxString": "<template name/id> (use 'none' without quotes to remove)"
+	},
+	{
+		"Command": "AddHouseTemplate",
+		"TranslatedCommand": "AddHouseTemplate",
+		"Description": "Starts a property template with the house you're at as its base",
+		"SyntaxString": "<template name>"
+	},
+	{
+		"Command": "HouseTemplate",
+		"TranslatedCommand": "HouseTemplate",
+		"Description": "Adds the house you're at to a property template",
+		"SyntaxString": "<template name/id> (use 'none' without quotes to remove)"
+	},
+	{
+		"Command": "LocTemplate",
+		"TranslatedCommand": "LocTemplate",
+		"Description": "Adds the nearest location to a property template",
+		"SyntaxString": "<template name/id> (use 'none' without quotes to remove)"
+	},
+	{
+		"Command": "NPCTemplate",
+		"TranslatedCommand": "NPCTemplate",
+		"Description": "Adds the nearest NPC to a property template",
+		"SyntaxString": "<template name/id> (use 'none' without quotes to remove)"
+	},
+	{
+		"Command": "SaveTemplate",
+		"TranslatedCommand": "SaveTemplate",
+		"Description": "Saves a property template and takes everything in it out of the game world",
+		"SyntaxString": "<template name/id>"
+	},
+	{
+		"Command": "EditTemplate",
+		"TranslatedCommand": "EditTemplate",
+		"Description": "Puts everything in a saved property template back in the game world to change it",
+		"SyntaxString": "<template name/id>"
+	},
+	{
+		"Command": "DelTemplate",
+		"TranslatedCommand": "DelTemplate",
+		"Description": "Deletes a property template",
+		"SyntaxString": "<template name/id>"
+	},
+	{
+		"Command": "UseTemplate",
+		"TranslatedCommand": "UseTemplate",
+		"Description": "Creates a property at your position from a template (use underscores for spaces in the template name)",
+		"SyntaxString": "<template name/id> [new property name]"
+	},
+	{
+		"Command": "Templates",
+		"TranslatedCommand": "Templates",
+		"Description": "Shows all property templates",
+		"SyntaxString": ""
 	}
 ]

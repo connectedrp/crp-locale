@@ -516,6 +516,12 @@
 		"SyntaxString": "[id biznesu]"
 	},
 	{
+		"Command": "BizTaxExempt",
+		"TranslatedCommand": "BizTaxExempt",
+		"Description": "Toggles tax exemption for the business you're at, using your tax exemption points",
+		"SyntaxString": ""
+	},
+	{
 		"Command": "BizFloorItems",
 		"TranslatedCommand": "BizFloorItems",
 		"Description": "Pokazuje graczowi wszystkie przedmioty na sprzedaż w biznesie",
@@ -1707,6 +1713,12 @@
 		"SyntaxString": ""
 	},
 	{
+		"Command": "HouseTaxExempt",
+		"TranslatedCommand": "HouseTaxExempt",
+		"Description": "Toggles tax exemption for the house you're at, using your tax exemption points",
+		"SyntaxString": ""
+	},
+	{
 		"Command": "HouseBuy",
 		"TranslatedCommand": "HouseBuy",
 		"Description": "Kupuje dom",
@@ -1878,19 +1890,31 @@
 		"Command": "Drop",
 		"TranslatedCommand": "Drop",
 		"Description": "Upuszcza trzymany przedmiot lub przedmiot z podanego slotu",
-		"SyntaxString": "[slot]"
+		"SyntaxString": "[slot] [amount]"
 	},
 	{
 		"Command": "Put",
 		"TranslatedCommand": "Put",
 		"Description": "Odkłada przedmiot z twojego ekwipunku do najbliższego schowka (bagażnik/schowek pojazdu, dom, biznes itp.)",
-		"SyntaxString": "[slot]"
+		"SyntaxString": "[slot] [amount]"
 	},
 	{
 		"Command": "Take",
 		"TranslatedCommand": "Take",
 		"Description": "Wyjmuje przedmiot z najbliższego schowka (bagażnik/schowek pojazdu, dom, biznes itp.)",
-		"SyntaxString": "[slot]"
+		"SyntaxString": "[slot] [amount]"
+	},
+	{
+		"Command": "Give",
+		"TranslatedCommand": "Give",
+		"Description": "Gives a nearby player your currently equipped item or the item in the specified slot. Add an amount to only give part of it",
+		"SyntaxString": "<player name/id> [slot] [amount]"
+	},
+	{
+		"Command": "Split",
+		"TranslatedCommand": "Split",
+		"Description": "Splits an amount off of an item in your inventory into a new item",
+		"SyntaxString": "<slot> <amount>"
 	},
 	{
 		"Command": "Use",
@@ -2988,6 +3012,12 @@
 		"Command": "Suicide",
 		"TranslatedCommand": "Suicide",
 		"Description": "Zabija twoją postać",
+		"SyntaxString": ""
+	},
+	{
+		"Command": "Respawn",
+		"TranslatedCommand": "Respawn",
+		"Description": "Odradza cię w szpitalu po śmierci",
 		"SyntaxString": ""
 	},
 	{
@@ -4284,6 +4314,12 @@
 		"SyntaxString": ""
 	},
 	{
+		"Command": "VehTaxExempt",
+		"TranslatedCommand": "VehTaxExempt",
+		"Description": "Toggles tax exemption for the vehicle you're in, using your tax exemption points",
+		"SyntaxString": ""
+	},
+	{
 		"Command": "VehicleInfo",
 		"TranslatedCommand": "VehicleInfo",
 		"Description": "Wyświetla informacje o pojeździe",
@@ -4764,6 +4800,12 @@
 		"SyntaxString": ""
 	},
 	{
+		"Command": "TaskType",
+		"TranslatedCommand": "TaskType",
+		"Description": "Sets a task's type, which decides the skins players can pick on it (your current task, or the named one)",
+		"SyntaxString": "<type name | auto> [task name/id]"
+	},
+	{
 		"Command": "TaskLaps",
 		"TranslatedCommand": "TaskLaps",
 		"Description": "Ustawia, ile okrążeń muszą pokonać uczestnicy (przekraczając krok RaceFinish) w zadaniu wyścigowym",
@@ -4812,6 +4854,30 @@
 		"SyntaxString": ""
 	},
 	{
+		"Command": "EventSkin",
+		"TranslatedCommand": "EventSkin",
+		"Description": "Picks one of the skins for the event or task you're on, worn until you leave it (0 for your own skin)",
+		"SyntaxString": "[skin id/name]"
+	},
+	{
+		"Command": "TaskAddSkin",
+		"TranslatedCommand": "TaskAddSkin",
+		"Description": "Adds a skin players can pick on every task of a type (Race, Bootlegging, etc)",
+		"SyntaxString": "<task type> <skin name/id>"
+	},
+	{
+		"Command": "TaskRemoveSkin",
+		"TranslatedCommand": "TaskRemoveSkin",
+		"Description": "Removes a skin from a task type (Race, Bootlegging, etc)",
+		"SyntaxString": "<task type> [skin name/number]"
+	},
+	{
+		"Command": "TaskDelSkin",
+		"TranslatedCommand": "TaskDelSkin",
+		"Description": "Removes a skin from a task type (Race, Bootlegging, etc)",
+		"SyntaxString": "<task type> [skin name/number]"
+	},
+	{
 		"Command": "EventStart",
 		"TranslatedCommand": "EventStart",
 		"Description": "Rozpoczyna organizowane przez ciebie wydarzenie dla wszystkich, którzy dołączyli",
@@ -4858,5 +4924,47 @@
 		"TranslatedCommand": "VehTask",
 		"Description": "Ustawia zadanie jako właściciela pojazdu (prowadzić mogą go tylko uczestnicy po rozpoczęciu zadania/wydarzenia)",
 		"SyntaxString": "<nazwa/id zadania>"
+	},
+	{
+		"Command": "Mail",
+		"TranslatedCommand": "Mail",
+		"Description": "Shows your letters. Use at a post office or a house you own",
+		"SyntaxString": "[page]"
+	},
+	{
+		"Command": "Letters",
+		"TranslatedCommand": "Letters",
+		"Description": "Shows your letters. Use at a post office or a house you own",
+		"SyntaxString": "[page]"
+	},
+	{
+		"Command": "ReadLetter",
+		"TranslatedCommand": "ReadLetter",
+		"Description": "Reads one of the letters in your mailbox, or the next unread one if you don't use a number",
+		"SyntaxString": "[letter number]"
+	},
+	{
+		"Command": "SendLetter",
+		"TranslatedCommand": "SendLetter",
+		"Description": "Mails the letter you're holding, or a new one, to another character (even if they're offline)",
+		"SyntaxString": "<first name> <last name> [message]"
+	},
+	{
+		"Command": "SendItem",
+		"TranslatedCommand": "SendItem",
+		"Description": "Mails the item you're holding in a package to another character (even if they're offline)",
+		"SyntaxString": "<first name> <last name>"
+	},
+	{
+		"Command": "DeleteLetter",
+		"TranslatedCommand": "DeleteLetter",
+		"Description": "Throws away one of the letters in your mailbox",
+		"SyntaxString": "<letter number>"
+	},
+	{
+		"Command": "WriteLetter",
+		"TranslatedCommand": "WriteLetter",
+		"Description": "Writes a letter to mail or keep",
+		"SyntaxString": "[first name] [last name]"
 	}
 ]
