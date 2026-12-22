@@ -3279,6 +3279,12 @@
 		"SyntaxString": "<jugador Nombre/id>"
 	},
 	{
+		"Command": "Speaker",
+		"TranslatedCommand": "Speaker",
+		"Description": "Turns speakerphone on or off for your cell phone, so nearby players can hear the whole call",
+		"SyntaxString": ""
+	},
+	{
 		"Command": "PayPhone",
 		"TranslatedCommand": "PayPhone",
 		"Description": "Muestra el número de un teléfono",

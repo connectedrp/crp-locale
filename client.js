@@ -41,7 +41,7 @@ bindEventHandler("OnResourceReady", thisResource, function (event, resource) {
 
 	// The gamemode may not exist yet (resources start in order, and this fires immediately when every file is cached),
 	// or may exist without having run its scripts yet. In both cases it pulls the locale itself in its own OnResourceReady.
-	let gamemodeResource = findResourceByName("crp-gamemode");
+	let gamemodeResource = findResourceByName("crp-gamemode") || findResourceByName("zs-gamemode");
 	if (gamemodeResource != null && gamemodeResource.isReady && typeof gamemodeResource.exports.localeResourceReady == "function") {
 		gamemodeResource.exports.localeResourceReady();
 	}

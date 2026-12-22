@@ -22,7 +22,7 @@ exportFunction("getTranslateAPIEmail", function () { return (translatorConfig !=
 // ===========================================================================
 
 bindEventHandler("OnResourceStart", thisResource, function (event, resource) {
-	mainResource = findResourceByName("crp-gamemode") || findResourceByName("crp-gamemode-test");
+	mainResource = findResourceByName("crp-gamemode") || findResourceByName("crp-gamemode-test") || findResourceByName("zs-gamemode");
 
 	try {
 		let configFile = loadTextFile("config/config.json");
@@ -41,7 +41,8 @@ bindEventHandler("OnResourceStart", thisResource, function (event, resource) {
 
 		localeStrings = loadAllLocaleStrings();
 		localeCommandStrings = loadAllLocaleCommandStrings();
-		console.log(`[${thisResource.name}] All locale text and command strings loaded!`);
+		localeAnimationStrings = loadAllLocaleAnimationStrings();
+		console.log(`[${thisResource.name}] All locale text, command and animation strings loaded!`);
 	} catch (e) {
 		console.error(`${e.message} in ${e.stack}`);
 	}

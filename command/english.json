@@ -3263,7 +3263,7 @@
 	{
 		"Command": "Hangup",
 		"TranslatedCommand": "Hangup",
-		"Description": "Ends a payphone call",
+		"Description": "Ends a phone call",
 		"SyntaxString": ""
 	},
 	{
@@ -3277,6 +3277,12 @@
 		"TranslatedCommand": "GivePhone",
 		"Description": "Gives a phone to another player to talk on the call",
 		"SyntaxString": "<player name/id>"
+	},
+	{
+		"Command": "Speaker",
+		"TranslatedCommand": "Speaker",
+		"Description": "Turns speakerphone on or off for your cell phone, so nearby players can hear the whole call",
+		"SyntaxString": ""
 	},
 	{
 		"Command": "PayPhone",
@@ -3323,13 +3329,13 @@
 	{
 		"Command": "Operator",
 		"TranslatedCommand": "Operator",
-		"Description": "Calls the switchboard operator from the nearest payphone, who can connect you to emergency services or a player/business by name",
+		"Description": "Calls the switchboard operator from your cell phone or the nearest payphone, who can connect you to emergency services or a player/business by name",
 		"SyntaxString": ""
 	},
 	{
 		"Command": "911",
 		"TranslatedCommand": "911",
-		"Description": "Directly dials emergency services from the nearest payphone (only available in eras with direct emergency dialing)",
+		"Description": "Directly dials emergency services from your cell phone or the nearest payphone (only available in eras with direct emergency dialing)",
 		"SyntaxString": ""
 	},
 	{
@@ -3874,6 +3880,18 @@
 		"Command": "PlrSync",
 		"TranslatedCommand": "PlrSync",
 		"Description": "Sets whether elements spawned by a player are synced (traffic, peds, etc)",
+		"SyntaxString": "<player name/id>"
+	},
+	{
+		"Command": "ForceRevive",
+		"TranslatedCommand": "ForceRevive",
+		"Description": "Forces a player in the revive state, to be immediately revived",
+		"SyntaxString": "<player name/id>"
+	},
+	{
+		"Command": "ForceRespawn",
+		"TranslatedCommand": "ForceRespawn",
+		"Description": "Forces a player in the revive state, to be immediately respawned at the hospital",
 		"SyntaxString": "<player name/id>"
 	},
 	{

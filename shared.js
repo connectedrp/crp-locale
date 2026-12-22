@@ -47,6 +47,10 @@ exportFunction("code", function (code) {
 let scriptConfig = null;
 let localeStrings = {};
 let localeCommandStrings = {};
+let localeAnimationStrings = {};
+
+// Folder with the animation name files: english name as key, translated name as value. Server only: the client doesn't need them
+let localeAnimationStringsFolder = "anim";
 let mainResource = null;
 
 exportFunction("getLocaleString", getLocaleString);
@@ -57,10 +61,13 @@ exportFunction("getLocaleData", getLocaleData);
 exportFunction("getLocaleEnglishName", function (localeId) { return getLocaleData(localeId).englishName });
 exportFunction("getLocaleStrings", getLocaleStrings);
 exportFunction("getLocaleCommandStrings", getLocaleCommandStrings);
+exportFunction("getLocaleAnimationStrings", getLocaleAnimationStrings);
+exportFunction("getLocaleAnimationName", getLocaleAnimationName);
 exportFunction("getLocaleName", getLocaleName);
 exportFunction("getLocaleISO", getLocaleISO);
 exportFunction("loadAllLocaleStrings", loadAllLocaleStrings);
 exportFunction("loadAllLocaleCommandStrings", loadAllLocaleCommandStrings);
+exportFunction("loadAllLocaleAnimationStrings", loadAllLocaleAnimationStrings);
 exportFunction("getLocaleFromParams", getLocaleFromParams);
 exportFunction("getLocaleList", getLocaleList);
 exportFunction("getLocaleFromCountryISO", getLocaleFromCountryISO);
@@ -278,6 +285,39 @@ function loadAllLocaleCommandStrings() {
 
 // ===========================================================================
 
+function loadAllLocaleAnimationStrings() {
+	let tempLocaleStrings = {};
+
+	let locales = getLocales();
+	for (let i in locales) {
+		try {
+			let localeData = locales[i];
+			console.log(`[${thisResource.name}] Loading animation names for ${localeData.englishName} from ${localeAnimationStringsFolder}/${localeData.stringsFile}`);
+			let textFile = loadTextFile(`${localeAnimationStringsFolder}/${localeData.stringsFile}`);
+			if (textFile == "" || textFile == null) {
+				console.error(`[${thisResource.name}] File for animation names for ${localeData.englishName} missing`);
+				continue;
+			}
+
+			// Keys are matched without case
+			let tempStrings = {};
+			let fileStrings = JSON.parse(textFile);
+			for (let englishName in fileStrings) {
+				tempStrings[englishName.toLowerCase()] = fileStrings[englishName];
+			}
+
+			tempLocaleStrings[localeData.id] = tempStrings;
+			console.log(`[${thisResource.name}] ${Object.keys(tempStrings).length} animation names loaded for ${localeData.englishName}!`);
+		} catch (err) {
+			console.error(`[${thisResource.name}] Error loading animation names for ${locales[i].englishName}: ${err.message} in ${err.stack}`);
+		}
+	}
+
+	return tempLocaleStrings;
+}
+
+// ===========================================================================
+
 function getLocaleStrings(localeId = -1) {
 	if (typeof localeStrings[localeId] == "undefined") {
 		return null;
@@ -292,6 +332,32 @@ function getLocaleCommandStrings(localeId = -1) {
 		return null;
 	}
 	return localeCommandStrings[localeId];
+}
+
+// ===========================================================================
+
+function getLocaleAnimationStrings(localeId = -1) {
+	if (typeof localeAnimationStrings[localeId] == "undefined") {
+		return null;
+	}
+	return localeAnimationStrings[localeId];
+}
+
+// ===========================================================================
+
+// Untranslated or missing names stay in English. Not reported as missing, since most locales don't have them yet
+function getLocaleAnimationName(animationName, localeId = 0) {
+	let animationStrings = getLocaleAnimationStrings(localeId);
+	if (animationStrings == null) {
+		return animationName;
+	}
+
+	let translatedName = animationStrings[String(animationName).toLowerCase()];
+	if (typeof translatedName != "string" || translatedName == "") {
+		return animationName;
+	}
+
+	return translatedName;
 }
 
 // ===========================================================================
