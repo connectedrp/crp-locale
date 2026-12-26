@@ -51,7 +51,7 @@
 		"Command": "2FA",
 		"TranslatedCommand": "2FA",
 		"Description": "Zwei-Faktor-Authentifizierung (2FA) einrichten und verwenden.",
-		"SyntaxString": ""
+		"SyntaxString": "[app <password>/save/code]"
 	},
 	{
 		"Command": "SetEmail",

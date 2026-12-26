@@ -50,8 +50,8 @@
 	{
 		"Command": "2FA",
 		"TranslatedCommand": "2FA",
-		"Description": "Set up and use two-factor authentication.",
-		"SyntaxString": ""
+		"Description": "Toggles emailed login codes, sets up an authenticator app, or enters a code",
+		"SyntaxString": "[app <password>/save/code]"
 	},
 	{
 		"Command": "SetEmail",
@@ -422,14 +422,26 @@
 	{
 		"Command": "BizStock",
 		"TranslatedCommand": "BizStock",
-		"Description": "Uses storage items to restock the business with.",
-		"SyntaxString": "<item name> <amount> <sell price>"
+		"Description": "Puts an item from the business's storage up for sale",
+		"SyntaxString": "<storage slot> [sell price]"
 	},
 	{
 		"Command": "BizStore",
 		"TranslatedCommand": "BizStore",
-		"Description": "Moves items from the business to the business storage",
-		"SyntaxString": "<item name> <amount>"
+		"Description": "Moves a for-sale item to the business's storage",
+		"SyntaxString": "<item slot>"
+	},
+	{
+		"Command": "BizProduce",
+		"TranslatedCommand": "BizProduce",
+		"Description": "Sets what your business makes (distilleries, etc), or shows how far along it is",
+		"SyntaxString": "[item name/stop]"
+	},
+	{
+		"Command": "BizRecipe",
+		"TranslatedCommand": "BizRecipe",
+		"Description": "Shows what your business can make, and the ingredients for it",
+		"SyntaxString": "[item name]"
 	},
 	{
 		"Command": "BizOrder",
@@ -1915,6 +1927,18 @@
 		"TranslatedCommand": "Split",
 		"Description": "Splits an amount off of an item in your inventory into a new item",
 		"SyntaxString": "<slot> <amount>"
+	},
+	{
+		"Command": "Craft",
+		"TranslatedCommand": "Craft",
+		"Description": "Crafts an item from ingredients in your inventory",
+		"SyntaxString": "<item name> [amount]"
+	},
+	{
+		"Command": "Recipes",
+		"TranslatedCommand": "Recipes",
+		"Description": "Shows what you can craft, and the ingredients for it",
+		"SyntaxString": "[item name]"
 	},
 	{
 		"Command": "Use",

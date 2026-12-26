@@ -51,7 +51,7 @@
 		"Command": "2FA",
 		"TranslatedCommand": "2FA",
 		"Description": "二段階認証 (2FA) を設定・使用します。",
-		"SyntaxString": ""
+		"SyntaxString": "[app <password>/save/code]"
 	},
 	{
 		"Command": "SetEmail",
