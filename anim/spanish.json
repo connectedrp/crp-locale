@@ -183,5 +183,7 @@
 	"cough": "toser",
 	"hattip": "toque_de_sombrero",
 	"nod": "asentir",
-	"foreheadtouch": "toque_en_la_frente"
+	"foreheadtouch": "toque_en_la_frente",
+	"showbadge": "mostrar_placa",
+	"detectivebadge": "placa_detective"
 }

@@ -183,5 +183,7 @@
 	"cough": "cough",
 	"hattip": "帽子に手を添える",
 	"nod": "会釈",
-	"foreheadtouch": "額に指を添える"
+	"foreheadtouch": "額に指を添える",
+	"showbadge": "バッジを見せる",
+	"detectivebadge": "刑事バッジを見せる"
 }

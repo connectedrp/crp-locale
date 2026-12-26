@@ -183,5 +183,7 @@
 	"cough": "cough",
 	"hattip": "coup_de_chapeau",
 	"nod": "hochement",
-	"foreheadtouch": "salut_au_front"
+	"foreheadtouch": "salut_au_front",
+	"showbadge": "montrer_insigne",
+	"detectivebadge": "insigne_détective"
 }

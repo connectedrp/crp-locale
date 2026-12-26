@@ -183,5 +183,7 @@
 	"cough": "yskä",
 	"hattip": "hatunnosto",
 	"nod": "nyökkäys",
-	"foreheadtouch": "otsatervehdys"
+	"foreheadtouch": "otsatervehdys",
+	"showbadge": "näytä_virkamerkki",
+	"detectivebadge": "etsivän_virkamerkki"
 }

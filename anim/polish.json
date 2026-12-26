@@ -183,5 +183,7 @@
 	"cough": "kaszel",
 	"hattip": "uchylenie_kapelusza",
 	"nod": "skinienie",
-	"foreheadtouch": "dotknięcie_czoła"
+	"foreheadtouch": "dotknięcie_czoła",
+	"showbadge": "pokaż_odznakę",
+	"detectivebadge": "odznaka_detektywa"
 }

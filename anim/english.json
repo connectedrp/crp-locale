@@ -183,5 +183,7 @@
 	"cough": "cough",
 	"hattip": "hattip",
 	"nod": "nod",
-	"foreheadtouch": "foreheadtouch"
+	"foreheadtouch": "foreheadtouch",
+	"showbadge": "showbadge",
+	"detectivebadge": "detectivebadge"
 }

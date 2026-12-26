@@ -183,5 +183,7 @@
 	"cough": "кашель",
 	"hattip": "приподнять_шляпу",
 	"nod": "кивок",
-	"foreheadtouch": "коснуться_лба"
+	"foreheadtouch": "коснуться_лба",
+	"showbadge": "показать_значок",
+	"detectivebadge": "значок_детектива"
 }

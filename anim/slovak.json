@@ -183,5 +183,7 @@
 	"cough": "cough",
 	"hattip": "nadvihnutie_klobúka",
 	"nod": "prikývnutie",
-	"foreheadtouch": "dotyk_čela"
+	"foreheadtouch": "dotyk_čela",
+	"showbadge": "ukázať_odznak",
+	"detectivebadge": "odznak_detektíva"
 }

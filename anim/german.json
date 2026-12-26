@@ -183,5 +183,7 @@
 	"cough": "husten",
 	"hattip": "hutgruss",
 	"nod": "nicken",
-	"foreheadtouch": "stirngruss"
+	"foreheadtouch": "stirngruss",
+	"showbadge": "marke_zeigen",
+	"detectivebadge": "kripomarke_zeigen"
 }

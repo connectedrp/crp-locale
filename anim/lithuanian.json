@@ -183,5 +183,7 @@
 	"cough": "cough",
 	"hattip": "kepurės_kilstelėjimas",
 	"nod": "linktelėjimas",
-	"foreheadtouch": "prisilietimas_prie_kaktos"
+	"foreheadtouch": "prisilietimas_prie_kaktos",
+	"showbadge": "parodyti_ženklelį",
+	"detectivebadge": "detektyvo_ženklelis"
 }

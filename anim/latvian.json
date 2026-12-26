@@ -183,5 +183,7 @@
 	"cough": "cough",
 	"hattip": "cepures_pacelšana",
 	"nod": "mājiens",
-	"foreheadtouch": "pieskaršanās_pierei"
+	"foreheadtouch": "pieskaršanās_pierei",
+	"showbadge": "parādīt_žetonu",
+	"detectivebadge": "detektīva_žetons"
 }

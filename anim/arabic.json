@@ -183,5 +183,7 @@
 	"cough": "cough",
 	"hattip": "رفع_القبعة",
 	"nod": "إيماءة",
-	"foreheadtouch": "لمس_الجبين"
+	"foreheadtouch": "لمس_الجبين",
+	"showbadge": "إظهار_الشارة",
+	"detectivebadge": "شارة_المحقق"
 }

@@ -183,5 +183,7 @@
 	"cough": "cough",
 	"hattip": "脱帽致意",
 	"nod": "点头",
-	"foreheadtouch": "触额致意"
+	"foreheadtouch": "触额致意",
+	"showbadge": "出示警徽",
+	"detectivebadge": "侦探出示警徽"
 }
