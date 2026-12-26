@@ -282,6 +282,12 @@
 		"SyntaxString": ""
 	},
 	{
+		"Command": "AnimWith",
+		"TranslatedCommand": "AnimWith",
+		"Description": "Asks a player or NPC to do an animation with you, in sync",
+		"SyntaxString": "<player name/id or NPC name> <animation name>"
+	},
+	{
 		"Command": "ABan",
 		"TranslatedCommand": "ABan",
 		"Description": "Bans a player's account.",
@@ -3217,6 +3223,12 @@
 		"TranslatedCommand": "NPCAnim",
 		"Description": "Plays the specified animation on the nearest NPC",
 		"SyntaxString": "<animation name>"
+	},
+	{
+		"Command": "NPCAnimWith",
+		"TranslatedCommand": "NPCAnimWith",
+		"Description": "Makes the nearest NPC and another one do an animation together, in sync",
+		"SyntaxString": "<other npc name/id> <animation name>"
 	},
 	{
 		"Command": "NPCName",

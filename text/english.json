@@ -1721,5 +1721,11 @@
 	"PhoneSpeakerEnabled": "Speakerphone is now on. Players near you can hear both sides of the call.",
 	"PhoneSpeakerDisabled": "Speakerphone is now off",
 	"PhoneSpeakerNotSupported": "This phone doesn't have a speaker!",
-	"EmergencyCallLocationCellPhoneBusiness": "a cell phone near {1}"
+	"EmergencyCallLocationCellPhoneBusiness": "a cell phone near {1}",
+	"CantPairAnimationWithSelf": "You can't do that with yourself!",
+	"AnimationNotPairable": "That animation can't be done with someone else",
+	"PairedAnimationRequestSent": "You asked {1} to do an animation with you",
+	"PairedAnimationRequestDeclined": "{1} declined your animation request",
+	"PromptPairedAnimation": "{1} would like to do an animation with you ({2}). Do you accept?",
+	"PromptTitlePairedAnimation": "Animation Request"
 }
