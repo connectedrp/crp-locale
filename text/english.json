@@ -1409,7 +1409,7 @@
 	"TaxExemptPoints": "You're using {1} of your {2} tax exemption points. {3} left.",
 	"TaxExemptPatreonTier": "Your Patreon tier is {1}, which gives you {2} tax exemption points.",
 	"TaxExemptNotSubscribed": "You don't have an active Patreon subscription.",
-	"TaxExemptDiscordNotLinked": "Use {1} to link your Discord account, so your Patreon subscription can be checked.",
+	"TaxExemptPatreonNotLinked": "Link your Patreon account at {1} to get tax exemption points.",
 	"TaxExemptPatreonCheckFailed": "Your Patreon subscription can't be checked right now.",
 	"TaxExemptNotOwner": "You can only do that if your current character owns it, or can manage it for your clan!",
 	"TaxExemptSetByStaff": "This is already tax exempt, and it isn't using any of your points.",
