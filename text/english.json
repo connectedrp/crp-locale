@@ -1422,6 +1422,8 @@
 	"TaxExemptionsRemoved": "Your tax exemption points went down, so your assets are being taxed again. If you have points left, choose which ones to keep tax exempt at {1}.",
 	"ViewPosterInfoLabel": "Use {1} to view the poster",
 	"ViewPosterLabel": "Poster",
+	"NewsStandTitleLabel": "News Stand",
+	"NewsStandInfoLabel": "Use {1} to buy a newspaper",
 	"WaitForJobRouteStart": "You need to wait {1} before starting another job route!",
 	"Winners": "Winner: {1}",
 	"YouCannotMuteThisPerson": "You can't mute this person!",

@@ -1385,6 +1385,8 @@
 	"VehicleTaxExemptStateChanged": "Tämän ajoneuvon verovapaus on nyt {1}",
 	"ViewPosterInfoLabel": "Käytä {1} katsoaksesi julistetta",
 	"ViewPosterLabel": "Juliste",
+	"NewsStandTitleLabel": "News Stand",
+	"NewsStandInfoLabel": "Use {1} to buy a newspaper",
 	"WaitForJobRouteStart": "Sinun täytyy odottaa {1} ennen kuin aloitat uuden työreitin!",
 	"Winners": "Voittaja: {1}",
 	"YouCannotMuteThisPerson": "Et voi mykistää tätä henkilöä!",

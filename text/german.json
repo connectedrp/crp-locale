@@ -1385,6 +1385,8 @@
 	"VehicleTaxExemptStateChanged": "Die Steuerbefreiung für dieses Fahrzeug ist jetzt {1}",
 	"ViewPosterInfoLabel": "Benutze {1}, um das Plakat anzusehen",
 	"ViewPosterLabel": "Plakat",
+	"NewsStandTitleLabel": "News Stand",
+	"NewsStandInfoLabel": "Use {1} to buy a newspaper",
 	"WaitForJobRouteStart": "Du musst {1} warten, bevor du eine weitere Job-Route startest!",
 	"Winners": "Gewinner: {1}",
 	"YouCannotMuteThisPerson": "Du kannst diese Person nicht stummschalten!",

@@ -1383,6 +1383,8 @@
 	"VehicleTaxExemptStateChanged": "Oslobodenie od dane pre toto vozidlo je teraz {1}",
 	"ViewPosterInfoLabel": "Použi {1} na zobrazenie plagátu",
 	"ViewPosterLabel": "Plagát",
+	"NewsStandTitleLabel": "News Stand",
+	"NewsStandInfoLabel": "Use {1} to buy a newspaper",
 	"WaitForJobRouteStart": "Pred začatím ďalšej pracovnej trasy musíš počkať {1}!",
 	"Winners": "Víťaz: {1}",
 	"YouCannotMuteThisPerson": "Túto osobu nemôžeš umlčať!",

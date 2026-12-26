@@ -1383,6 +1383,8 @@
 	"VehicleTaxExemptStateChanged": "L'exonération d'impôts de ce véhicule est maintenant {1}",
 	"ViewPosterInfoLabel": "Utilise {1} pour voir l'affiche",
 	"ViewPosterLabel": "Affiche",
+	"NewsStandTitleLabel": "News Stand",
+	"NewsStandInfoLabel": "Use {1} to buy a newspaper",
 	"WaitForJobRouteStart": "Tu dois attendre {1} avant de commencer une autre tournée!",
 	"Winners": "Gagnant : {1}",
 	"YouCannotMuteThisPerson": "Tu ne peux pas réduire cette personne au silence!",
