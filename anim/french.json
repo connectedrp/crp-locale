@@ -180,5 +180,8 @@
 	"write": "write",
 	"cleanwindow": "cleanwindow",
 	"trash": "trash",
-	"cough": "cough"
+	"cough": "cough",
+	"hattip": "coup_de_chapeau",
+	"nod": "hochement",
+	"foreheadtouch": "salut_au_front"
 }

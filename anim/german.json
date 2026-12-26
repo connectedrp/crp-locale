@@ -180,5 +180,8 @@
 	"write": "schreiben",
 	"cleanwindow": "fenster_putzen",
 	"trash": "müll",
-	"cough": "husten"
+	"cough": "husten",
+	"hattip": "hutgruss",
+	"nod": "nicken",
+	"foreheadtouch": "stirngruss"
 }

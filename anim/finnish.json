@@ -180,5 +180,8 @@
 	"write": "kirjoita",
 	"cleanwindow": "pese_ikkuna",
 	"trash": "roskat",
-	"cough": "yskä"
+	"cough": "yskä",
+	"hattip": "hatunnosto",
+	"nod": "nyökkäys",
+	"foreheadtouch": "otsatervehdys"
 }

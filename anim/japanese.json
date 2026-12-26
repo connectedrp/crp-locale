@@ -180,5 +180,8 @@
 	"write": "write",
 	"cleanwindow": "cleanwindow",
 	"trash": "trash",
-	"cough": "cough"
+	"cough": "cough",
+	"hattip": "帽子に手を添える",
+	"nod": "会釈",
+	"foreheadtouch": "額に指を添える"
 }

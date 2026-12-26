@@ -180,5 +180,8 @@
 	"write": "write",
 	"cleanwindow": "cleanwindow",
 	"trash": "trash",
-	"cough": "cough"
+	"cough": "cough",
+	"hattip": "kepurės_kilstelėjimas",
+	"nod": "linktelėjimas",
+	"foreheadtouch": "prisilietimas_prie_kaktos"
 }

@@ -288,6 +288,12 @@
 		"SyntaxString": "<player name/id or NPC name> <animation name>"
 	},
 	{
+		"Command": "TipHat",
+		"TranslatedCommand": "TipHat",
+		"Description": "Tips your hat, or nods without one. NPCs nearby return it",
+		"SyntaxString": ""
+	},
+	{
 		"Command": "ABan",
 		"TranslatedCommand": "ABan",
 		"Description": "Bans a player's account.",
@@ -3456,6 +3462,36 @@
 		"Command": "ScenarioRandom",
 		"TranslatedCommand": "ScenarioRandom",
 		"Description": "Sets whether a scenarios can be randomly turned on or off",
+		"SyntaxString": "<scenario name>"
+	},
+	{
+		"Command": "ScenarioEnableTime",
+		"TranslatedCommand": "ScenarioEnableTime",
+		"Description": "Enables a scenario at a date/time",
+		"SyntaxString": "<scenario name> <time|none>"
+	},
+	{
+		"Command": "ScenarioDisableTime",
+		"TranslatedCommand": "ScenarioDisableTime",
+		"Description": "Disables a scenario at a date/time",
+		"SyntaxString": "<scenario name> <time|none>"
+	},
+	{
+		"Command": "ScenarioInterval",
+		"TranslatedCommand": "ScenarioInterval",
+		"Description": "Enables a scenario on a repeating interval",
+		"SyntaxString": "<scenario name> <every|none> <on for> [start time]"
+	},
+	{
+		"Command": "ScenarioCron",
+		"TranslatedCommand": "ScenarioCron",
+		"Description": "Enables or disables a scenario on a crontab schedule",
+		"SyntaxString": "<scenario name> <enable|disable> <cron|none>"
+	},
+	{
+		"Command": "ScenarioScheduleClear",
+		"TranslatedCommand": "ScenarioScheduleClear",
+		"Description": "Removes all schedules from a scenario",
 		"SyntaxString": "<scenario name>"
 	},
 	{

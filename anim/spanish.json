@@ -180,5 +180,8 @@
 	"write": "escribir",
 	"cleanwindow": "limpiar_ventana",
 	"trash": "basura",
-	"cough": "toser"
+	"cough": "toser",
+	"hattip": "toque_de_sombrero",
+	"nod": "asentir",
+	"foreheadtouch": "toque_en_la_frente"
 }

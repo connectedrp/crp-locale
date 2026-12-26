@@ -180,5 +180,8 @@
 	"write": "write",
 	"cleanwindow": "cleanwindow",
 	"trash": "trash",
-	"cough": "cough"
+	"cough": "cough",
+	"hattip": "nadvihnutie_klobúka",
+	"nod": "prikývnutie",
+	"foreheadtouch": "dotyk_čela"
 }
