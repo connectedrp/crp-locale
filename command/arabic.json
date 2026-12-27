@@ -2175,8 +2175,14 @@
 		"SyntaxString": "<نوع العنصر> <اسم/معرّف الحركة>"
 	},
 	{
-		"Command": "ItemTypeAnimSwitch",
-		"TranslatedCommand": "ItemTypeAnimSwitch",
+		"Command": "ItemTypeAnimSwitchTo",
+		"TranslatedCommand": "ItemTypeAnimSwitchTo",
+		"Description": "يحدد الحركة التي يؤديها اللاعب عند الانتقال إلى العنصر",
+		"SyntaxString": "<نوع العنصر> <اسم/معرّف الحركة>"
+	},
+	{
+		"Command": "ItemTypeAnimSwitchFrom",
+		"TranslatedCommand": "ItemTypeAnimSwitchFrom",
 		"Description": "يحدد الحركة التي يؤديها اللاعب عند الانتقال إلى العنصر",
 		"SyntaxString": "<نوع العنصر> <اسم/معرّف الحركة>"
 	},

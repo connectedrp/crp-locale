@@ -2175,8 +2175,14 @@
 		"SyntaxString": "<type d'objet> <nom/id de l'animation>"
 	},
 	{
-		"Command": "ItemTypeAnimSwitch",
-		"TranslatedCommand": "ItemTypeAnimSwitch",
+		"Command": "ItemTypeAnimSwitchTo",
+		"TranslatedCommand": "ItemTypeAnimSwitchTo",
+		"Description": "Définit l'animation jouée par le joueur en prenant l'objet en main",
+		"SyntaxString": "<type d'objet> <nom/id de l'animation>"
+	},
+	{
+		"Command": "ItemTypeAnimSwitchFrom",
+		"TranslatedCommand": "ItemTypeAnimSwitchFrom",
 		"Description": "Définit l'animation jouée par le joueur en prenant l'objet en main",
 		"SyntaxString": "<type d'objet> <nom/id de l'animation>"
 	},

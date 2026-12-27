@@ -2175,8 +2175,14 @@
 		"SyntaxString": "<daikto tipas> <animacijos pavadinimas/id>"
 	},
 	{
-		"Command": "ItemTypeAnimSwitch",
-		"TranslatedCommand": "ItemTypeAnimSwitch",
+		"Command": "ItemTypeAnimSwitchTo",
+		"TranslatedCommand": "ItemTypeAnimSwitchTo",
+		"Description": "Nustato, kokią animaciją žaidėjas atlieka persijungdamas į daiktą",
+		"SyntaxString": "<daikto tipas> <animacijos pavadinimas/id>"
+	},
+	{
+		"Command": "ItemTypeAnimSwitchFrom",
+		"TranslatedCommand": "ItemTypeAnimSwitchFrom",
 		"Description": "Nustato, kokią animaciją žaidėjas atlieka persijungdamas į daiktą",
 		"SyntaxString": "<daikto tipas> <animacijos pavadinimas/id>"
 	},

@@ -2175,8 +2175,14 @@
 		"SyntaxString": "<typ predmetu> <názov/id animácie>"
 	},
 	{
-		"Command": "ItemTypeAnimSwitch",
-		"TranslatedCommand": "ItemTypeAnimSwitch",
+		"Command": "ItemTypeAnimSwitchTo",
+		"TranslatedCommand": "ItemTypeAnimSwitchTo",
+		"Description": "Nastaví, akú animáciu hráč prehrá pri prepnutí na predmet",
+		"SyntaxString": "<typ predmetu> <názov/id animácie>"
+	},
+	{
+		"Command": "ItemTypeAnimSwitchFrom",
+		"TranslatedCommand": "ItemTypeAnimSwitchFrom",
 		"Description": "Nastaví, akú animáciu hráč prehrá pri prepnutí na predmet",
 		"SyntaxString": "<typ predmetu> <názov/id animácie>"
 	},

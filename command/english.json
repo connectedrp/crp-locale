@@ -2211,8 +2211,14 @@
 		"SyntaxString": "<item type> <animation name/id>"
 	},
 	{
-		"Command": "ItemTypeAnimSwitch",
-		"TranslatedCommand": "ItemTypeAnimSwitch",
+		"Command": "ItemTypeAnimSwitchTo",
+		"TranslatedCommand": "ItemTypeAnimSwitchTo",
+		"Description": "Sets which animation a player plays when switching to the item",
+		"SyntaxString": "<item type> <animation name/id>"
+	},
+	{
+		"Command": "ItemTypeAnimSwitchFrom",
+		"TranslatedCommand": "ItemTypeAnimSwitchFrom",
 		"Description": "Sets which animation a player plays when switching to the item",
 		"SyntaxString": "<item type> <animation name/id>"
 	},

@@ -2175,8 +2175,14 @@
 		"SyntaxString": "<typ przedmiotu> <nazwa/id animacji>"
 	},
 	{
-		"Command": "ItemTypeAnimSwitch",
-		"TranslatedCommand": "ItemTypeAnimSwitch",
+		"Command": "ItemTypeAnimSwitchTo",
+		"TranslatedCommand": "ItemTypeAnimSwitchTo",
+		"Description": "Ustawia animację odtwarzaną przez gracza podczas przełączania na przedmiot",
+		"SyntaxString": "<typ przedmiotu> <nazwa/id animacji>"
+	},
+	{
+		"Command": "ItemTypeAnimSwitchFrom",
+		"TranslatedCommand": "ItemTypeAnimSwitchFrom",
 		"Description": "Ustawia animację odtwarzaną przez gracza podczas przełączania na przedmiot",
 		"SyntaxString": "<typ przedmiotu> <nazwa/id animacji>"
 	},

@@ -2175,8 +2175,14 @@
 		"SyntaxString": "<esinetyyppi> <animaation nimi/id>"
 	},
 	{
-		"Command": "ItemTypeAnimSwitch",
-		"TranslatedCommand": "ItemTypeAnimSwitch",
+		"Command": "ItemTypeAnimSwitchTo",
+		"TranslatedCommand": "ItemTypeAnimSwitchTo",
+		"Description": "Asettaa animaation, jonka pelaaja suorittaa vaihtaessaan esineeseen",
+		"SyntaxString": "<esinetyyppi> <animaation nimi/id>"
+	},
+	{
+		"Command": "ItemTypeAnimSwitchFrom",
+		"TranslatedCommand": "ItemTypeAnimSwitchFrom",
 		"Description": "Asettaa animaation, jonka pelaaja suorittaa vaihtaessaan esineeseen",
 		"SyntaxString": "<esinetyyppi> <animaation nimi/id>"
 	},

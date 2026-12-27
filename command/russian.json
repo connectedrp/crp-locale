@@ -2175,8 +2175,14 @@
 		"SyntaxString": "<тип предмета> <название/id анимации>"
 	},
 	{
-		"Command": "ItemTypeAnimSwitch",
-		"TranslatedCommand": "ItemTypeAnimSwitch",
+		"Command": "ItemTypeAnimSwitchTo",
+		"TranslatedCommand": "ItemTypeAnimSwitchTo",
+		"Description": "Устанавливает анимацию игрока при переключении на предмет",
+		"SyntaxString": "<тип предмета> <название/id анимации>"
+	},
+	{
+		"Command": "ItemTypeAnimSwitchFrom",
+		"TranslatedCommand": "ItemTypeAnimSwitchFrom",
 		"Description": "Устанавливает анимацию игрока при переключении на предмет",
 		"SyntaxString": "<тип предмета> <название/id анимации>"
 	},

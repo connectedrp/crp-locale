@@ -2175,8 +2175,14 @@
 		"SyntaxString": "<priekšmeta tips> <animācijas nosaukums/ID>"
 	},
 	{
-		"Command": "ItemTypeAnimSwitch",
-		"TranslatedCommand": "ItemTypeAnimSwitch",
+		"Command": "ItemTypeAnimSwitchTo",
+		"TranslatedCommand": "ItemTypeAnimSwitchTo",
+		"Description": "Iestata, kādu animāciju spēlētājs izpilda, pārslēdzoties uz priekšmetu",
+		"SyntaxString": "<priekšmeta tips> <animācijas nosaukums/ID>"
+	},
+	{
+		"Command": "ItemTypeAnimSwitchFrom",
+		"TranslatedCommand": "ItemTypeAnimSwitchFrom",
 		"Description": "Iestata, kādu animāciju spēlētājs izpilda, pārslēdzoties uz priekšmetu",
 		"SyntaxString": "<priekšmeta tips> <animācijas nosaukums/ID>"
 	},

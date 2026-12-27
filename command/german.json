@@ -2175,8 +2175,14 @@
 		"SyntaxString": "<Gegenstandstyp> <Animationsname/-ID>"
 	},
 	{
-		"Command": "ItemTypeAnimSwitch",
-		"TranslatedCommand": "ItemTypeAnimSwitch",
+		"Command": "ItemTypeAnimSwitchTo",
+		"TranslatedCommand": "ItemTypeAnimSwitchTo",
+		"Description": "Legt fest, welche Animation ein Spieler beim Wechseln zum Gegenstand abspielt",
+		"SyntaxString": "<Gegenstandstyp> <Animationsname/-ID>"
+	},
+	{
+		"Command": "ItemTypeAnimSwitchFrom",
+		"TranslatedCommand": "ItemTypeAnimSwitchFrom",
 		"Description": "Legt fest, welche Animation ein Spieler beim Wechseln zum Gegenstand abspielt",
 		"SyntaxString": "<Gegenstandstyp> <Animationsname/-ID>"
 	},

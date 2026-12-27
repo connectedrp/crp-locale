@@ -2175,8 +2175,14 @@
 		"SyntaxString": "<物品类型> <动画名称/ID>"
 	},
 	{
-		"Command": "ItemTypeAnimSwitch",
-		"TranslatedCommand": "ItemTypeAnimSwitch",
+		"Command": "ItemTypeAnimSwitchTo",
+		"TranslatedCommand": "ItemTypeAnimSwitchTo",
+		"Description": "设置玩家切换到该物品时播放的动画",
+		"SyntaxString": "<物品类型> <动画名称/ID>"
+	},
+	{
+		"Command": "ItemTypeAnimSwitchFrom",
+		"TranslatedCommand": "ItemTypeAnimSwitchFrom",
 		"Description": "设置玩家切换到该物品时播放的动画",
 		"SyntaxString": "<物品类型> <动画名称/ID>"
 	},

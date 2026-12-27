@@ -2175,8 +2175,14 @@
 		"SyntaxString": "<アイテムタイプ> <アニメーション名/ID>"
 	},
 	{
-		"Command": "ItemTypeAnimSwitch",
-		"TranslatedCommand": "ItemTypeAnimSwitch",
+		"Command": "ItemTypeAnimSwitchTo",
+		"TranslatedCommand": "ItemTypeAnimSwitchTo",
+		"Description": "アイテムに切り替える時にプレイヤーが再生するアニメーションを設定します",
+		"SyntaxString": "<アイテムタイプ> <アニメーション名/ID>"
+	},
+	{
+		"Command": "ItemTypeAnimSwitchFrom",
+		"TranslatedCommand": "ItemTypeAnimSwitchFrom",
 		"Description": "アイテムに切り替える時にプレイヤーが再生するアニメーションを設定します",
 		"SyntaxString": "<アイテムタイプ> <アニメーション名/ID>"
 	},
