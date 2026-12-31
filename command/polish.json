@@ -36,9 +36,15 @@
 		"SyntaxString": "<stare hasło> <nowe hasło>"
 	},
 	{
+		"Command": "AutoLogin",
+		"TranslatedCommand": "AutoLogin",
+		"Description": "Przełącza automatyczne logowanie, gdy dołączasz z tego samego IP co ostatnio",
+		"SyntaxString": ""
+	},
+	{
 		"Command": "IPLogin",
 		"TranslatedCommand": "IPLogin",
-		"Description": "Przełącza automatyczne logowanie, gdy dołączasz z tego samego IP co ostatnio",
+		"Description": "Shows that this command is now /AutoLogin",
 		"SyntaxString": ""
 	},
 	{

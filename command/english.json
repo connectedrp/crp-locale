@@ -36,9 +36,15 @@
 		"SyntaxString": "<old password> <new password>"
 	},
 	{
+		"Command": "AutoLogin",
+		"TranslatedCommand": "AutoLogin",
+		"Description": "Toggle whether to automatically login when you join from this computer",
+		"SyntaxString": ""
+	},
+	{
 		"Command": "IPLogin",
 		"TranslatedCommand": "IPLogin",
-		"Description": "Toggle whether to automatically login if you join with the same IP as your last join",
+		"Description": "Shows that this command is now /AutoLogin",
 		"SyntaxString": ""
 	},
 	{

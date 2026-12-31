@@ -36,9 +36,15 @@
 		"SyntaxString": "<старый пароль> <новый пароль>"
 	},
 	{
+		"Command": "AutoLogin",
+		"TranslatedCommand": "AutoLogin",
+		"Description": "Включает или выключает автоматический вход, если вы заходите с того же IP, что и в прошлый раз",
+		"SyntaxString": ""
+	},
+	{
 		"Command": "IPLogin",
 		"TranslatedCommand": "IPLogin",
-		"Description": "Включает или выключает автоматический вход, если вы заходите с того же IP, что и в прошлый раз",
+		"Description": "Shows that this command is now /AutoLogin",
 		"SyntaxString": ""
 	},
 	{

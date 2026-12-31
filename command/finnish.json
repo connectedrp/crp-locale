@@ -36,9 +36,15 @@
 		"SyntaxString": "<vanha salasana> <uusi salasana>"
 	},
 	{
+		"Command": "AutoLogin",
+		"TranslatedCommand": "AutoLogin",
+		"Description": "Määrittää, kirjaudutaanko automaattisesti, jos liityt samasta IP-osoitteesta kuin viimeksi",
+		"SyntaxString": ""
+	},
+	{
 		"Command": "IPLogin",
 		"TranslatedCommand": "IPLogin",
-		"Description": "Määrittää, kirjaudutaanko automaattisesti, jos liityt samasta IP-osoitteesta kuin viimeksi",
+		"Description": "Shows that this command is now /AutoLogin",
 		"SyntaxString": ""
 	},
 	{

@@ -36,9 +36,15 @@
 		"SyntaxString": "<ancien mot de passe> <nouveau mot de passe>"
 	},
 	{
+		"Command": "AutoLogin",
+		"TranslatedCommand": "AutoLogin",
+		"Description": "Active/désactive la connexion automatique si vous rejoignez avec la même IP que lors de votre dernière connexion",
+		"SyntaxString": ""
+	},
+	{
 		"Command": "IPLogin",
 		"TranslatedCommand": "IPLogin",
-		"Description": "Active/désactive la connexion automatique si vous rejoignez avec la même IP que lors de votre dernière connexion",
+		"Description": "Shows that this command is now /AutoLogin",
 		"SyntaxString": ""
 	},
 	{

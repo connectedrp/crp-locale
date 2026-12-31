@@ -36,9 +36,15 @@
 		"SyntaxString": "<كلمة المرور القديمة> <كلمة المرور الجديدة>"
 	},
 	{
+		"Command": "AutoLogin",
+		"TranslatedCommand": "AutoLogin",
+		"Description": "يحدد ما إذا كان سيتم تسجيل الدخول تلقائيًا عند الانضمام بنفس IP الذي استخدمته في آخر انضمام",
+		"SyntaxString": ""
+	},
+	{
 		"Command": "IPLogin",
 		"TranslatedCommand": "IPLogin",
-		"Description": "يحدد ما إذا كان سيتم تسجيل الدخول تلقائيًا عند الانضمام بنفس IP الذي استخدمته في آخر انضمام",
+		"Description": "Shows that this command is now /AutoLogin",
 		"SyntaxString": ""
 	},
 	{

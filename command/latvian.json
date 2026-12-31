@@ -36,9 +36,15 @@
 		"SyntaxString": "<vecā parole> <jaunā parole>"
 	},
 	{
+		"Command": "AutoLogin",
+		"TranslatedCommand": "AutoLogin",
+		"Description": "Ieslēdz/izslēdz automātisku pieslēgšanos, ja pievienojies ar to pašu IP kā iepriekšējo reizi",
+		"SyntaxString": ""
+	},
+	{
 		"Command": "IPLogin",
 		"TranslatedCommand": "IPLogin",
-		"Description": "Ieslēdz/izslēdz automātisku pieslēgšanos, ja pievienojies ar to pašu IP kā iepriekšējo reizi",
+		"Description": "Shows that this command is now /AutoLogin",
 		"SyntaxString": ""
 	},
 	{

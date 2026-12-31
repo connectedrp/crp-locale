@@ -36,9 +36,15 @@
 		"SyntaxString": "<旧密码> <新密码>"
 	},
 	{
+		"Command": "AutoLogin",
+		"TranslatedCommand": "AutoLogin",
+		"Description": "切换当你使用与上次相同的 IP 加入时是否自动登录",
+		"SyntaxString": ""
+	},
+	{
 		"Command": "IPLogin",
 		"TranslatedCommand": "IPLogin",
-		"Description": "切换当你使用与上次相同的 IP 加入时是否自动登录",
+		"Description": "Shows that this command is now /AutoLogin",
 		"SyntaxString": ""
 	},
 	{

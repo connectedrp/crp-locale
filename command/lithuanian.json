@@ -36,9 +36,15 @@
 		"SyntaxString": "<senas slaptažodis> <naujas slaptažodis>"
 	},
 	{
+		"Command": "AutoLogin",
+		"TranslatedCommand": "AutoLogin",
+		"Description": "Įjungia/išjungia automatinį prisijungimą, jei jungiatės iš to paties IP kaip ir paskutinį kartą",
+		"SyntaxString": ""
+	},
+	{
 		"Command": "IPLogin",
 		"TranslatedCommand": "IPLogin",
-		"Description": "Įjungia/išjungia automatinį prisijungimą, jei jungiatės iš to paties IP kaip ir paskutinį kartą",
+		"Description": "Shows that this command is now /AutoLogin",
 		"SyntaxString": ""
 	},
 	{

@@ -36,9 +36,15 @@
 		"SyntaxString": "<staré heslo> <nové heslo>"
 	},
 	{
+		"Command": "AutoLogin",
+		"TranslatedCommand": "AutoLogin",
+		"Description": "Prepne automatické prihlásenie, ak sa pripojíš z rovnakej IP ako naposledy",
+		"SyntaxString": ""
+	},
+	{
 		"Command": "IPLogin",
 		"TranslatedCommand": "IPLogin",
-		"Description": "Prepne automatické prihlásenie, ak sa pripojíš z rovnakej IP ako naposledy",
+		"Description": "Shows that this command is now /AutoLogin",
 		"SyntaxString": ""
 	},
 	{

@@ -36,9 +36,15 @@
 		"SyntaxString": "<旧パスワード> <新パスワード>"
 	},
 	{
+		"Command": "AutoLogin",
+		"TranslatedCommand": "AutoLogin",
+		"Description": "前回と同じIPで接続した場合に自動ログインするかを切り替えます",
+		"SyntaxString": ""
+	},
+	{
 		"Command": "IPLogin",
 		"TranslatedCommand": "IPLogin",
-		"Description": "前回と同じIPで接続した場合に自動ログインするかを切り替えます",
+		"Description": "Shows that this command is now /AutoLogin",
 		"SyntaxString": ""
 	},
 	{
